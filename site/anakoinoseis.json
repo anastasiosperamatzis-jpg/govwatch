@@ -1,6 +1,6 @@
 [
  {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "foreas": "Επιδόματα Τώρα",
   "title": "Συντάξεις: Ημερομηνίες Πληρωμών",
   "url": "/syntaxeis-pliromes.html",
@@ -8,6 +8,70 @@
   "auto": false,
   "top": false,
   "cat": "syntaxeis"
+ },
+ {
+  "date": "2026-12-04",
+  "foreas": "ΟΠΕΚΑ",
+  "title": "Αύριο Τετάρτη 2 Δεκεμβρίου η πρώτη καταβολή των χρηματικών βραβείων – Υποτροφιών 1.000 ευρώ σε επιτυχόντες/-ούσες μαθητές/-τριες στις Πανελλαδικές Εξετάσεις 2026 δικαιούχους του Λογαριασμού Αγροτικής Εστίας",
+  "url": "https://opeka.gov.gr/ayrio-tetarti-2-dekemvrioy-i-proti-katavoli-ton-chrimatikon-vraveion-ypotrofion-1-000-eyro-se-epitychontes-oyses-mathites-tries-stis-panelladikes-exetaseis-2026-dikaioychoys-toy-loga/",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
+ },
+ {
+  "date": "2026-12-04",
+  "foreas": "ΟΠΕΚΑ",
+  "title": "Κλείνει Παρασκευή 4/12/2026 η πλατφόρμα Α21- Επίδομα Παιδιού",
+  "url": "https://opeka.gov.gr/kleinei-paraskeyi-4-12-2026-i-platforma-a21-epidoma-paidioy/",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
+ },
+ {
+  "date": "2026-12-04",
+  "foreas": "Υπουργείο Ανάπτυξης",
+  "title": "Τάκης Θεοδωρικάκος: “Διατηρείται και το 2027 το πλαφόν 3% στις αυξήσεις εμπορικών μισθωμάτων – Στηρίζουμε με πράξεις τις μικρομεσαίες επιχειρήσεις”",
+  "url": "https://www.mindev.gov.gr/takis-theodorikakos-diathreitai-kai-to-2027-to-plafon-3-stis-auxhseis-emporikwn-misthwmatwn-sthrizoume-me-praxeis-tis-mikromesaies-epixeirhseis/",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
+ },
+ {
+  "date": "2026-12-04",
+  "foreas": "Υπουργείο Ανάπτυξης",
+  "title": "Τάκης Θεοδωρικάκος: Η ενίσχυση της παραγωγικότητας προϋπόθεση για την ευημερία και την ασφάλεια της πατρίδας μας",
+  "url": "https://www.mindev.gov.gr/takis-theodorikakos-i-enisxysi-tis-paragogikotitas-proipothesi-gia-tin-evimeria-kai-tin-asfaleia-tis-patridas-mas/",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
+ },
+ {
+  "date": "2026-12-04",
+  "foreas": "Υπουργείο Υγείας",
+  "title": "Επανεκκίνηση του Εθνικού Προγράμματος «ΠΡΟΛΑΜΒΑΝΩ» για τα καρδιαγγειακά νοσήματα. Σήμερα η αποστολή SMS σε 1.800.000 δικαιούχους",
+  "url": "https://www.moh.gov.gr/articles/ministry/grafeio-typoy/press-releases/15007-epanekkinhsh-toy-ethnikoy-programmatos-laquo-prolambanw-raquo-gia-ta-kardiaggeiaka-noshmata-shmera-h-apostolh-sms-se-1-800-000-dikaioyxoys",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
+ },
+ {
+  "date": "2026-12-04",
+  "foreas": "Υπουργείο Υγείας",
+  "title": "«Μην αγνοείτε το SMS για τις δωρεάν εξετάσεις» το μήνυμα της Ειρήνης Αγαπηδάκη",
+  "url": "https://www.moh.gov.gr/articles/ministry/grafeio-typoy/press-releases/15008-laquo-mhn-agnoeite-to-sms-gia-tis-dwrean-eksetaseis-raquo-to-mhnyma-ths-eirhnhs-agaphdakh",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
+ },
+ {
+  "date": "2026-12-04",
+  "foreas": "Υπουργείο Υγείας",
+  "title": "Ειρήνη Αγαπηδάκη: Τα αποτελέσματα του προγράμματος «Προλαμβάνω», η ενίσχυση της Πρωτοβάθμιας Φροντίδας Υγείας και τα επόμενα βήματα στην πρόληψη",
+  "url": "https://www.moh.gov.gr/articles/ministry/grafeio-typoy/press-releases/15012-eirhnh-agaphdakh-ta-apotelesmata-toy-programmatos-laquo-prolambanw-raquo-h-enisxysh-ths-prwtobathmias-frontidas-ygeias-kai-ta-epomena-bhmata-sthn-prolhpsh",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
+ },
+ {
+  "date": "2026-12-04",
+  "foreas": "Υπουργείο Παιδείας",
+  "title": "04-12-26 Σοφία Ζαχαράκη: «Επενδύουμε στην αυτοπεποίθηση και τα όνειρα κάθε φοιτητή» – Εγκρίθηκε επιχορήγηση 2.926.000 ευρώ στο Πανεπιστήμιο Μακεδονίας για το στεγαστικό επίδομα",
+  "url": "https://www.minedu.gov.gr/?view=article&id=71281:04-12-26-sophia-zacharake-ependyoume-sten-autopepoithese-kai-ta-oneira-kathe-phoitete-enkritheke-epichoregese-2-926-000-euro-sto-panepistemio-makedonias-gia-to-stegastiko-epidoma&catid=1183",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
  },
  {
   "date": "2026-12-02",
