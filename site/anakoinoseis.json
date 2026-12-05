@@ -1,6 +1,6 @@
 [
  {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "foreas": "Επιδόματα Τώρα",
   "title": "Συντάξεις: Ημερομηνίες Πληρωμών",
   "url": "/syntaxeis-pliromes.html",
@@ -8,6 +8,24 @@
   "auto": false,
   "top": false,
   "cat": "syntaxeis"
+ },
+ {
+  "date": "2026-12-05",
+  "foreas": "Επιδόματα Τώρα",
+  "title": "Επίδομα Παιδιού Α21 — Νέα & Ανακοινώσεις",
+  "url": "/epidoma-paidiou-a21.html",
+  "text": "Όλες οι επίσημες ανακοινώσεις ΟΠΕΚΑ για το Επίδομα Παιδιού Α21: αιτήσεις, πληρωμές, προθεσμίες. Ενημερώνεται αυτόματα. (2 ανακοινώσεις ως τώρα.)",
+  "auto": false,
+  "top": false,
+  "cat": "paroxes"
+ },
+ {
+  "date": "2026-12-05",
+  "foreas": "Υπουργείο Παιδείας",
+  "title": "05-12-26 Χρηματοδότηση 89.000 ευρώ για τη συντήρηση και αναβάθμιση των υποδομών του Πανεπιστημίου Αιγαίου στη Σύρο",
+  "url": "https://www.minedu.gov.gr/?view=article&id=71285:05-12-26-chrematodotese-89-000-euro-gia-te-synterese-kai-anabathmise-ton-ypodomon-tou-panepistemiou-aigaiou-ste-syro&catid=1183",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
  },
  {
   "date": "2026-12-04",
@@ -120,16 +138,6 @@
   "url": "https://www.minedu.gov.gr/deltia-typoy-2/71248-28-11-26-sophia-zacharake-4-43-ekat-euro-sto-diethnes-panepistemio-tes-ellados-gia-to-phoitetiko-stegastiko-epidoma-ependyoume-emprakta-ste-demosia-anotate-ekpaideuse-kai-tis-ises-eukairies",
   "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
   "auto": true
- },
- {
-  "date": "2026-11-28",
-  "foreas": "Επιδόματα Τώρα",
-  "title": "Επίδομα Παιδιού Α21 — Νέα & Ανακοινώσεις",
-  "url": "/epidoma-paidiou-a21.html",
-  "text": "Όλες οι επίσημες ανακοινώσεις ΟΠΕΚΑ για το Επίδομα Παιδιού Α21: αιτήσεις, πληρωμές, προθεσμίες. Ενημερώνεται αυτόματα. (3 ανακοινώσεις ως τώρα.)",
-  "auto": false,
-  "top": false,
-  "cat": "paroxes"
  },
  {
   "date": "2026-11-26",
