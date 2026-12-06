@@ -563,6 +563,60 @@ def netlify_config():
     return None, DEFAULT_SITE
 
 
+_GREEK_MONTHS = {
+    "ιανουαρίου": 1, "φεβρουαρίου": 2, "μαρτίου": 3, "απριλίου": 4,
+    "μαΐου": 5, "μαιου": 5, "ιουνίου": 6, "ιουλίου": 7, "αυγούστου": 8,
+    "σεπτεμβρίου": 9, "οκτωβρίου": 10, "νοεμβρίου": 11, "δεκεμβρίου": 12,
+}
+_RELATIVE_DAY_RE = re.compile(r"^(Αύριο|Σήμερα|Χθες)\s+")
+_WEEKDAY_WORDS = ("Δευτέρα", "Τρίτη", "Τετάρτη", "Πέμπτη", "Παρασκευή", "Σάββατο", "Κυριακή")
+
+
+def absolutize_relative_title(title):
+    """06/12: τίτλοι σαν «Αύριο Τετάρτη 2 Δεκεμβρίου ...» παραμένουν έτσι στο site
+    ακόμα και αφού περάσει η «αύριο» — μπερδεύουν τον αναγνώστη. Αν μετά τη σχετική
+    λέξη (Αύριο/Σήμερα/Χθες) ακολουθεί ήδη απόλυτη ημερομηνία μέσα στον ίδιο τίτλο
+    (π.χ. «Τετάρτη 2 Δεκεμβρίου» ή «02/12»), αφαιρούμε μόνο τη σχετική λέξη — δεν
+    μαντεύουμε τίποτα, η απόλυτη ημερομηνία υπήρχε ήδη στο κείμενο της πηγής."""
+    if not title:
+        return title
+    m = _RELATIVE_DAY_RE.match(title)
+    if not m:
+        return title
+    rest = title[m.end():]
+    starts_with_weekday = rest.startswith(_WEEKDAY_WORDS)
+    starts_with_date = re.match(r"\d{1,2}[/.]\d{1,2}", rest)
+    if starts_with_weekday or starts_with_date:
+        return rest[0].upper() + rest[1:] if rest else title
+    return title
+
+
+def extract_source_date(title, ingested_iso):
+    """Προσπαθεί να βρει ρητή ημερομηνία πηγής μέσα στον τίτλο (π.χ. 'Τετάρτη 2
+    Δεκεμβρίου'), ξεχωριστή από την ημερομηνία εισαγωγής (πότε το είδε το GovWatch).
+    Αν δεν υπάρχει σαφής ημερομηνία στον τίτλο, επιστρέφει None — δεν μαντεύουμε."""
+    m = re.search(r"\b(\d{1,2})\s+([Α-Ωα-ωίϊΐόάέύϋΰήώ]+)\b", title or "")
+    if not m:
+        return None
+    day = int(m.group(1))
+    month = _GREEK_MONTHS.get(m.group(2).lower())
+    if not month or not (1 <= day <= 31):
+        return None
+    year = int(ingested_iso[:4])
+    try:
+        d = datetime(year, month, day)
+        ingested = datetime.fromisoformat(ingested_iso)
+    except ValueError:
+        return None
+    # Αν η ημερομηνία πέφτει πολύ μακριά από την εισαγωγή, προσαρμόζουμε το έτος
+    # (π.χ. ανακοίνωση Ιανουαρίου που εισήχθη τον Δεκέμβριο προηγούμενου έτους).
+    if (d - ingested).days > 180:
+        d = datetime(year - 1, month, day)
+    elif (ingested - d).days > 180:
+        d = datetime(year + 1, month, day)
+    return d.strftime("%Y-%m-%d")
+
+
 def write_site_json():
     """Γράφει site/anakoinoseis.json με τις πράσινες/κίτρινες ανακοινώσεις 45 ημερών.
     Επιστρέφει True αν άλλαξε κάτι."""
@@ -593,8 +647,19 @@ def write_site_json():
             continue
         kept.append((*r, tk))
     rows = [k[:4] for k in kept][:80]
-    data = [{"date": fs[:10], "foreas": s, "title": t, "url": u, "text": AUTO_TEXT, "auto": True}
-            for s, t, u, fs in rows]
+    data = []
+    for s, t, u, fs in rows:
+        ingested = fs[:10]
+        title = absolutize_relative_title(t)
+        entry = {
+            "date": ingested,  # ημερομηνία εισαγωγής (ίδιο πεδίο/μορφή με πριν, για συμβατότητα)
+            "ingested_date": ingested,  # ρητή ετικέτα: πότε το είδε το GovWatch (06/12)
+            "foreas": s, "title": title, "url": u, "text": AUTO_TEXT, "auto": True,
+        }
+        source_date = extract_source_date(title, ingested)
+        if source_date:
+            entry["source_date"] = source_date  # ρητή ετικέτα: ημερομηνία πηγής, αν είναι σαφής στον τίτλο (06/12)
+        data.append(entry)
     # Χειροκίνητες ανακοινώσεις (manual.json στον φάκελο govwatch): σημαντικά θέματα με δικό τους κείμενο,
     # ΜΟΝΟ με επίσημη πηγή. Μπαίνουν πρώτα, ταξινομημένα με ημερομηνία.
     mpath = os.path.join(HERE, "manual.json")

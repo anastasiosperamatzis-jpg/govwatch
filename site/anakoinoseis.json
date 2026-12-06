@@ -21,6 +21,7 @@
  },
  {
   "date": "2026-12-05",
+  "ingested_date": "2026-12-05",
   "foreas": "Υπουργείο Παιδείας",
   "title": "05-12-26 Χρηματοδότηση 89.000 ευρώ για τη συντήρηση και αναβάθμιση των υποδομών του Πανεπιστημίου Αιγαίου στη Σύρο",
   "url": "https://www.minedu.gov.gr/?view=article&id=71285:05-12-26-chrematodotese-89-000-euro-gia-te-synterese-kai-anabathmise-ton-ypodomon-tou-panepistemiou-aigaiou-ste-syro&catid=1183",
@@ -29,14 +30,17 @@
  },
  {
   "date": "2026-12-04",
+  "ingested_date": "2026-12-04",
   "foreas": "Υπουργείο Υγείας",
   "title": "Από τις 11 Ιανουαρίου 2027 συνεχίζεται το πρόγραμμα αντιμετώπισης της παχυσαρκίας – Με επίκεντρο τον πολίτη και την προστασία του δημόσιου συμφέροντος",
   "url": "https://www.moh.gov.gr/articles/ministry/grafeio-typoy/press-releases/15028-apo-tis-10-ianoyarioy-2027-synexizetai-to-programma-antimetwpishs-ths-paxysarkias-ndash-me-epikentro-ton-polith-kai-thn-prostasia-toy-dhmosioy-symferontos",
   "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
+  "auto": true,
+  "source_date": "2027-01-11"
  },
  {
   "date": "2026-12-04",
+  "ingested_date": "2026-12-04",
   "foreas": "Υπουργείο Παιδείας",
   "title": "04-12-26 Σοφία Ζαχαράκη: Ένα όραμα 50 ετών γίνεται πραγματικότητα – Οι παραστατικές τέχνες αποκτούν τη θέση που δικαιούνται στην ανώτατη εκπαίδευση",
   "url": "https://www.minedu.gov.gr/?view=article&id=71283:04-12-26&catid=1183",
@@ -45,6 +49,7 @@
  },
  {
   "date": "2026-12-04",
+  "ingested_date": "2026-12-04",
   "foreas": "Υπουργείο Παιδείας",
   "title": "04-12-26 Σοφία Ζαχαράκη στη Βουλή: «Είμαστε εδώ και για το ένα παιδί που χρειάζεται προστασία» – Νέες εγγυήσεις στήριξης των μαθητών, δωρεάν πιστοποιήσεις και ακαδημαϊκή προοπτική για την ΑΣΠΑΙΤΕ",
   "url": "https://www.minedu.gov.gr/deltia-typoy-2/71284-04-12-26-sophia-zacharake-ste-boule-eimaste-edo-kai-gia-to-ena-paidi-pou-chreiazetai-prostasia-nees-engyeseis-sterixes-ton-matheton-dorean-pistopoieseis-kai-akademaike-prooptike-gia-ten-aspaite",
@@ -53,14 +58,17 @@
  },
  {
   "date": "2026-12-04",
+  "ingested_date": "2026-12-04",
   "foreas": "ΟΠΕΚΑ",
-  "title": "Αύριο Τετάρτη 2 Δεκεμβρίου η πρώτη καταβολή των χρηματικών βραβείων – Υποτροφιών 1.000 ευρώ σε επιτυχόντες/-ούσες μαθητές/-τριες στις Πανελλαδικές Εξετάσεις 2026 δικαιούχους του Λογαριασμού Αγροτικής Εστίας",
+  "title": "Τετάρτη 2 Δεκεμβρίου η πρώτη καταβολή των χρηματικών βραβείων – Υποτροφιών 1.000 ευρώ σε επιτυχόντες/-ούσες μαθητές/-τριες στις Πανελλαδικές Εξετάσεις 2026 δικαιούχους του Λογαριασμού Αγροτικής Εστίας",
   "url": "https://opeka.gov.gr/ayrio-tetarti-2-dekemvrioy-i-proti-katavoli-ton-chrimatikon-vraveion-ypotrofion-1-000-eyro-se-epitychontes-oyses-mathites-tries-stis-panelladikes-exetaseis-2026-dikaioychoys-toy-loga/",
   "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
+  "auto": true,
+  "source_date": "2026-12-02"
  },
  {
   "date": "2026-12-04",
+  "ingested_date": "2026-12-04",
   "foreas": "ΟΠΕΚΑ",
   "title": "Κλείνει Παρασκευή 4/12/2026 η πλατφόρμα Α21- Επίδομα Παιδιού",
   "url": "https://opeka.gov.gr/kleinei-paraskeyi-4-12-2026-i-platforma-a21-epidoma-paidioy/",
@@ -69,6 +77,7 @@
  },
  {
   "date": "2026-12-04",
+  "ingested_date": "2026-12-04",
   "foreas": "Υπουργείο Ανάπτυξης",
   "title": "Τάκης Θεοδωρικάκος: “Διατηρείται και το 2027 το πλαφόν 3% στις αυξήσεις εμπορικών μισθωμάτων – Στηρίζουμε με πράξεις τις μικρομεσαίες επιχειρήσεις”",
   "url": "https://www.mindev.gov.gr/takis-theodorikakos-diathreitai-kai-to-2027-to-plafon-3-stis-auxhseis-emporikwn-misthwmatwn-sthrizoume-me-praxeis-tis-mikromesaies-epixeirhseis/",
@@ -77,6 +86,7 @@
  },
  {
   "date": "2026-12-04",
+  "ingested_date": "2026-12-04",
   "foreas": "Υπουργείο Ανάπτυξης",
   "title": "Τάκης Θεοδωρικάκος: Η ενίσχυση της παραγωγικότητας προϋπόθεση για την ευημερία και την ασφάλεια της πατρίδας μας",
   "url": "https://www.mindev.gov.gr/takis-theodorikakos-i-enisxysi-tis-paragogikotitas-proipothesi-gia-tin-evimeria-kai-tin-asfaleia-tis-patridas-mas/",
@@ -85,6 +95,7 @@
  },
  {
   "date": "2026-12-04",
+  "ingested_date": "2026-12-04",
   "foreas": "Υπουργείο Υγείας",
   "title": "Επανεκκίνηση του Εθνικού Προγράμματος «ΠΡΟΛΑΜΒΑΝΩ» για τα καρδιαγγειακά νοσήματα. Σήμερα η αποστολή SMS σε 1.800.000 δικαιούχους",
   "url": "https://www.moh.gov.gr/articles/ministry/grafeio-typoy/press-releases/15007-epanekkinhsh-toy-ethnikoy-programmatos-laquo-prolambanw-raquo-gia-ta-kardiaggeiaka-noshmata-shmera-h-apostolh-sms-se-1-800-000-dikaioyxoys",
@@ -93,6 +104,7 @@
  },
  {
   "date": "2026-12-04",
+  "ingested_date": "2026-12-04",
   "foreas": "Υπουργείο Υγείας",
   "title": "«Μην αγνοείτε το SMS για τις δωρεάν εξετάσεις» το μήνυμα της Ειρήνης Αγαπηδάκη",
   "url": "https://www.moh.gov.gr/articles/ministry/grafeio-typoy/press-releases/15008-laquo-mhn-agnoeite-to-sms-gia-tis-dwrean-eksetaseis-raquo-to-mhnyma-ths-eirhnhs-agaphdakh",
@@ -101,6 +113,7 @@
  },
  {
   "date": "2026-12-04",
+  "ingested_date": "2026-12-04",
   "foreas": "Υπουργείο Υγείας",
   "title": "Ειρήνη Αγαπηδάκη: Τα αποτελέσματα του προγράμματος «Προλαμβάνω», η ενίσχυση της Πρωτοβάθμιας Φροντίδας Υγείας και τα επόμενα βήματα στην πρόληψη",
   "url": "https://www.moh.gov.gr/articles/ministry/grafeio-typoy/press-releases/15012-eirhnh-agaphdakh-ta-apotelesmata-toy-programmatos-laquo-prolambanw-raquo-h-enisxysh-ths-prwtobathmias-frontidas-ygeias-kai-ta-epomena-bhmata-sthn-prolhpsh",
@@ -109,6 +122,7 @@
  },
  {
   "date": "2026-12-04",
+  "ingested_date": "2026-12-04",
   "foreas": "Υπουργείο Παιδείας",
   "title": "04-12-26 Σοφία Ζαχαράκη: «Επενδύουμε στην αυτοπεποίθηση και τα όνειρα κάθε φοιτητή» – Εγκρίθηκε επιχορήγηση 2.926.000 ευρώ στο Πανεπιστήμιο Μακεδονίας για το στεγαστικό επίδομα",
   "url": "https://www.minedu.gov.gr/?view=article&id=71281:04-12-26-sophia-zacharake-ependyoume-sten-autopepoithese-kai-ta-oneira-kathe-phoitete-enkritheke-epichoregese-2-926-000-euro-sto-panepistemio-makedonias-gia-to-stegastiko-epidoma&catid=1183",
@@ -117,6 +131,7 @@
  },
  {
   "date": "2026-12-02",
+  "ingested_date": "2026-12-02",
   "foreas": "e-ΕΦΚΑ Εγκύκλιοι",
   "title": "02 Δεκ 2026 ΕΓΚΥΚΛΙΟΣ 25/2026 ΚΕΑΟ Teaser Description ΕΓΚΥΚΛΙΟΣ ΚΕΑΟ 25/2026: Ρύθμιση τμηματικής καταβολής οφειλών προς τους Φορείς Κοινωνικής Ασφάλισης σε έως εκατόν είκοσι (120) δόσεις. Τροποποίηση άρθρου 22 του ν. 5313/2026. Κοινοποίηση των διατάξεων του άρθρου 36 του Ν. 5354 (ΦΕΚ 184 /τ. Α’/9-11-2026)",
   "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/egkyklios-252026-keao",
@@ -125,6 +140,7 @@
  },
  {
   "date": "2026-12-01",
+  "ingested_date": "2026-12-01",
   "foreas": "e-ΕΦΚΑ Εγκύκλιοι",
   "title": "25 Νοε 2026 Γενικό Έγγραφο Teaser Description Αναστολή και ρύθμιση ασφαλιστικών εισφορών για πληγέντες από τις πλημμύρες που εκδηλώθηκαν την 15η Αυγούστου 2026 σε περιοχές του Δήμου Ανατολικής Μάνης της Περιφερειακής Ενότητας Λακωνίας",
   "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-2",
@@ -133,6 +149,7 @@
  },
  {
   "date": "2026-11-29",
+  "ingested_date": "2026-11-29",
   "foreas": "Υπουργείο Παιδείας",
   "title": "28-11-26 Σοφία Ζαχαράκη: 4,43 εκατ. ευρώ στο Διεθνές Πανεπιστήμιο της Ελλάδος για το φοιτητικό στεγαστικό επίδομα – Επενδύουμε έμπρακτα στη δημόσια ανώτατη εκπαίδευση και τις ίσες ευκαιρίες",
   "url": "https://www.minedu.gov.gr/deltia-typoy-2/71248-28-11-26-sophia-zacharake-4-43-ekat-euro-sto-diethnes-panepistemio-tes-ellados-gia-to-phoitetiko-stegastiko-epidoma-ependyoume-emprakta-ste-demosia-anotate-ekpaideuse-kai-tis-ises-eukairies",
@@ -141,6 +158,7 @@
  },
  {
   "date": "2026-11-26",
+  "ingested_date": "2026-11-26",
   "foreas": "ΟΠΕΚΑ",
   "title": "359.050.353,33 ευρώ καταβάλλονται σε 1.064.460 δικαιούχους την Δευτέρα 30/11/2026",
   "url": "https://opeka.gov.gr/359-050-35333-eyro-katavallontai-se-1-064-460-dikaioychoys-tin-deytera-30-11-2026/",
@@ -149,6 +167,7 @@
  },
  {
   "date": "2026-11-21",
+  "ingested_date": "2026-11-21",
   "foreas": "Υπουργείο Ανάπτυξης",
   "title": "Σταύρος Καλαφάτης: «Στόχος μας είναι από την εφαρμογή της Τεχνητής Νοημοσύνης να μη χαθούν αλλά να δημιουργηθούν νέες θέσεις εργασίας και νέα επαγγέλματα»",
   "url": "https://www.mindev.gov.gr/stavros-kalafaths-stoxos-mas-einai-apo-thn-efarmogh-ths-texnhths-nohmosynhs-na-mh-xathoun-alla-na-dhmiourgithoun-nees-theseis-ergasias-kai-nea-epaggelmata/",
@@ -157,6 +176,7 @@
  },
  {
   "date": "2026-11-21",
+  "ingested_date": "2026-11-21",
   "foreas": "ΟΠΕΚΑ",
   "title": "ΥΚΟΙΣΟ: Στα 400 ευρώ, από 250, η ετήσια ενίσχυση για άτομα με αναπηρία και ανασφάλιστους υπερήλικες – Υλοποιείται η εξαγγελία του Πρωθυπουργού στη ΔΕΘ",
   "url": "https://opeka.gov.gr/ykoiso-sta-400-eyro-apo-250-i-etisia-enischysi-gia-atoma-me-anapiria-kai-anasfalistoys-yperilikes-ylopoieitai-i-exaggelia-toy-prothypoyrgoy-sti-deth/",
@@ -165,6 +185,7 @@
  },
  {
   "date": "2026-11-21",
+  "ingested_date": "2026-11-21",
   "foreas": "Υπουργείο Παιδείας",
   "title": "20-11-26 Χορήγηση στεγαστικού επιδόματος για το εκπαιδευτικό έτος 2025-2026 στους καταρτιζόμενους των Δημοσίων Σ.Α.Ε.Κ. αρμοδιότητας Υ.ΠΑΙ.Θ.Α.",
   "url": "https://www.minedu.gov.gr/deltia-typoy-2/71180-20-11-26-choregese-stegastikou-epidomatos-gia-to-ekpaideutiko-etos-2025-2026-stous-katartizomenous-ton-demosion-s-a-e-k-armodiotetas-y-pai-th-a",
@@ -173,14 +194,17 @@
  },
  {
   "date": "2026-11-19",
+  "ingested_date": "2026-11-19",
   "foreas": "ΟΠΕΚΑ",
   "title": "Πρόγραμμα «Προσωπικός Βοηθός για Άτομα με Αναπηρία»: Παράταση υποβολής νέων αιτήσεων έως τις 12 Ιανουαρίου 2027 και δηλώσεων συναίνεσης έως τις 31 Δεκεμβρίου 2026",
   "url": "https://opeka.gov.gr/programma-prosopikos-voithos-gia-atoma-me-anapiria-paratasi-ypovolis-neon-aitiseon-eos-tis-12-ianoyarioy-2027-kai-diloseon-synainesis-eos-tis-31-dekemvrioy-2026/",
   "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
+  "auto": true,
+  "source_date": "2027-01-12"
  },
  {
   "date": "2026-11-19",
+  "ingested_date": "2026-11-19",
   "foreas": "Υπουργείο Ανάπτυξης",
   "title": "Ανοιχτή πρόσκληση Στ. Καλαφάτη στις επιχειρήσεις της Βόρειας Ελλάδας να γίνουν «πρώτοι πελάτες» των ελληνικών startups, παράλληλα με φορολογική υπερέκπτωση έως 315%",
   "url": "https://www.mindev.gov.gr/anoikth-prosklhsh-kalafath-stis-epixeirhseis-ths-voreias-elladas/",
@@ -189,6 +213,7 @@
  },
  {
   "date": "2026-11-18",
+  "ingested_date": "2026-11-18",
   "foreas": "Υπουργείο Ανάπτυξης",
   "title": "Εγκύκλιος – Υπολογισμός μεταβολής τιμών για την εφαρμογή της παρ. 9α του άρθρου 53 του ν. 4412/2016 για παραδόσεις αγαθών που έλαβαν χώρα εντός του μηνός Νοεμβρίου 2026",
   "url": "https://www.mindev.gov.gr/%ce%b5%ce%b3%ce%ba%cf%8d%ce%ba%ce%bb%ce%b9%ce%bf%cf%82-%cf%85%cf%80%ce%bf%ce%bb%ce%bf%ce%b3%ce%b9%cf%83%ce%bc%cf%8c%cf%82-%ce%bc%ce%b5%cf%84%ce%b1%ce%b2%ce%bf%ce%bb%ce%ae%cf%82-%cf%84%ce%b9%ce%bc-7/",
@@ -197,6 +222,7 @@
  },
  {
   "date": "2026-11-18",
+  "ingested_date": "2026-11-18",
   "foreas": "Υπουργείο Παιδείας",
   "title": "18-11-26 «Με νέα επιχορήγηση 1,15 εκατ. ευρώ ενισχύουμε την ασφάλεια και εκσυγχρονίζουμε τις υποδομές της Σχολής Θετικών Επιστημών του ΕΚΠΑ» – Σοφία Ζαχαράκη",
   "url": "https://www.minedu.gov.gr/?view=article&id=71163:18-11-26-me-nea-epichoregese-1-15-ekat-euro-enischyoume-ten-asphaleia-kai-eksynchronizoume-tis-ypodomes-tes-scholes-thetikon-epistemon-tou-ekpa-sophia-zacharake&catid=1183",
@@ -205,14 +231,17 @@
  },
  {
   "date": "2026-11-17",
+  "ingested_date": "2026-11-17",
   "foreas": "ΟΠΕΚΑ",
   "title": "Παράταση έως και 23 Νοεμβρίου των αιτήσεων στο πρόγραμμα παροχής χρηματικών βραβείων – Υποτροφιών σε επιτυχόντες/ούσες μαθητές/τριες στις Πανελλαδικές Εξετάσεις 2026",
   "url": "https://opeka.gov.gr/paratasi-eos-kai-23-noemvrioy-ton-aitiseon-sto-programma-parochis-chrimatikon-vraveion-ypotrofion-se-epitychontes-oyses-mathites-tries-stis-panelladikes-exetaseis-2026/",
   "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
+  "auto": true,
+  "source_date": "2026-11-23"
  },
  {
   "date": "2026-11-17",
+  "ingested_date": "2026-11-17",
   "foreas": "Υπουργείο Παιδείας",
   "title": "16-11-26 Παράταση έως και την Παρασκευή 20 Νοεμβρίου 2026 και ώρα 14.00 για τις αιτήσεις κατ' εξαίρεση μετεγγραφών/μετακινήσεων",
   "url": "https://www.minedu.gov.gr/?view=article&id=71159:16-11-26-paratase-eos-kai-ten-paraskeue-20-noembriou-2026-kai-ora-14-00-gia-tis-aiteseis-kat-exairese-metengraphon-metakineseon&catid=1183",
@@ -221,6 +250,7 @@
  },
  {
   "date": "2026-11-17",
+  "ingested_date": "2026-11-17",
   "foreas": "Υπουργείο Παιδείας",
   "title": "17-11-26 2.820 νέες προσλήψεις αναπληρωτών εκπαιδευτικών και μελών Ειδικού Εκπαιδευτικού και Βοηθητικού Προσωπικού στην Πρωτοβάθμια και Δευτεροβάθμια Εκπαίδευση και ΔΗΜΩΣ",
   "url": "https://www.minedu.gov.gr/?view=article&id=71162:16-10-26-nees-proslepseis-anapleroton-ekpaideutikon-kai-melon-eidikou-ekpaideutikou-kai-boethetikou-prosopikou-sten-protobathmia-kai-deuterobathmia-ekpaideuse-kai-demos&catid=1183",
@@ -249,6 +279,7 @@
  },
  {
   "date": "2026-11-14",
+  "ingested_date": "2026-11-14",
   "foreas": "Υπουργείο Υγείας",
   "title": "Η Ειρήνη Αγαπηδάκη στον Έβρο. Δωρεάν υπηρεσίες υγείας από τις ΚΟΜΥ σε Μικρό Δέρειο, Ρούσσα και Πετρόλοφο",
   "url": "https://www.moh.gov.gr/articles/ministry/grafeio-typoy/press-releases/14944-h-eirhnh-agaphdakh-ston-ebro-dwrean-yphresies-ygeias-apo-tis-komy-se-mikro-dereio-royssa-kai-petrolofo",
@@ -257,6 +288,7 @@
  },
  {
   "date": "2026-11-13",
+  "ingested_date": "2026-11-13",
   "foreas": "ΟΠΕΚΑ",
   "title": "Κλείνει σήμερα Παρασκευή 13/11/2026 η πλατφόρμα Α21- Επίδομα Παιδιού",
   "url": "https://opeka.gov.gr/kleinei-simera-paraskeyi-13-11-2026-i-platforma-a21-epidoma-paidioy/",
@@ -265,6 +297,7 @@
  },
  {
   "date": "2026-11-13",
+  "ingested_date": "2026-11-13",
   "foreas": "Υπουργείο Παιδείας",
   "title": "13-11-26 Από 13 έως 18 Νοεμβρίου οι αιτήσεις κατ' εξαίρεση μετεγγραφών/μετακινήσεων",
   "url": "https://www.minedu.gov.gr/?view=article&id=71152:13-11-26-apo-13-eos-18-noembriou-oi-aiteseis-kat-exairese-metengraphon-metakineseon&catid=1183",
@@ -273,6 +306,7 @@
  },
  {
   "date": "2026-11-13",
+  "ingested_date": "2026-11-13",
   "foreas": "Υπουργείο Ανάπτυξης",
   "title": "Τάκης Θεοδωρικάκος: “Προστατεύουμε τα συμφέροντα των καταναλωτών, χωρίς εκπτώσεις στις υποχρεώσεις των επιχειρήσεων απέναντί τους”",
   "url": "https://www.mindev.gov.gr/takis-theodorikakos-prostatevoume-ta-symferonta-twn-katanalwtwn-xwris-ekptwseis-stis-ypoxrewseis-twn-epixeirhsewn-apenanti-tous/",
@@ -281,6 +315,7 @@
  },
  {
   "date": "2026-11-13",
+  "ingested_date": "2026-11-13",
   "foreas": "Υπουργείο Υγείας",
   "title": "6 εκατ. ευρώ από το ΕΣΠΑ για την περαιτέρω αναβάθμιση υπηρεσιών του Ε.Σ.Υ.",
   "url": "https://www.moh.gov.gr/articles/ministry/grafeio-typoy/press-releases/14938-6-ekat-eyrw-apo-to-espa-gia-thn-peraiterw-anabathmish-yphresiwn-toy-e-s-y",
@@ -289,6 +324,7 @@
  },
  {
   "date": "2026-11-12",
+  "ingested_date": "2026-11-12",
   "foreas": "e-ΕΦΚΑ Εγκύκλιοι",
   "title": "30 Οκτ 2026 Υποβολή αιτήσεων - Αναζήτηση δικαιολογητικών για την απονομή επικουρικής σύνταξης γήρατος και αναπηρίας. Teaser Description Υποβολή αιτήσεων - Αναζήτηση δικαιολογητικών για την απονομή επικουρικής σύνταξης γήρατος και αναπηρίας",
   "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/ypoboli-aitiseon-anazitisi-dikaiologitikon-gia-tin-aponomi-epikoyrikis",
@@ -297,6 +333,7 @@
  },
  {
   "date": "2026-11-12",
+  "ingested_date": "2026-11-12",
   "foreas": "e-ΕΦΚΑ Εγκύκλιοι",
   "title": "10 Νοε 2026 Έκδοση Αποφάσεων Απονομής Επικουρικής Σύνταξης e-EΦΚΑ Teaser Description Έκδοση Αποφάσεων Απονομής Επικουρικής Σύνταξης e-EΦΚΑ",
   "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/ekdosi-apofaseon-aponomis-epikoyrikis-syntaxis-e-efka",
@@ -305,6 +342,7 @@
  },
  {
   "date": "2026-11-11",
+  "ingested_date": "2026-11-11",
   "foreas": "Υπουργείο Παιδείας",
   "title": "11-11-26 Τροποποίηση της πρόσκλησης για την υποβολή αιτήσεων υποψηφίων διδασκόντων στην ενισχυτική διδασκαλία Γυμνασίου 2026-2027",
   "url": "https://www.minedu.gov.gr/?view=article&id=71147:11-11-26-tropopoiese-tes-proskleses-gia-ten-ypobole-aiteseon-ypopsephion-didaskonton-sten-enischytike-didaskalia-gymnasiou-2026-2027&catid=1308",
@@ -313,6 +351,7 @@
  },
  {
   "date": "2026-11-11",
+  "ingested_date": "2026-11-11",
   "foreas": "Υπουργείο Παιδείας",
   "title": "11-11-26 Τελικός αξιολογικός πίνακας μοριοδότησης προσόντων υποψηφίων, ανά αντικείμενο και Καλλιτεχνικό Σχολείο, για την πρόσληψη ωρομίσθιου προσωπικού, εξειδικευμένου στη διδασκαλία των αντικειμένων των κατευθύνσεων Θεάτρου - Κινηματογράφου και Χορού στα",
   "url": "https://www.minedu.gov.gr/?view=article&id=71148:11-11-26-telikos-axiologikos-pinakas-moriodoteses-prosonton-ypopsephion-ana-antikeimeno-kai-kallitechniko-scholeio-gia-ten-proslepse-oromisthiou-prosopikou-exeidikeumenou-ste-didaskalia-ton-antikeimenon-ton-kateuthynseon-theatrou-kinematographou-kai-chorou-sta&catid=2082",
@@ -321,6 +360,7 @@
  },
  {
   "date": "2026-11-10",
+  "ingested_date": "2026-11-10",
   "foreas": "e-ΕΦΚΑ Εγκύκλιοι",
   "title": "09 Νοε 2026 Εγκύκλιος 24/2026 Teaser Description Εγκύκλιος 24/2026: Έναρξη λειτουργίας της Ηλεκτρονικής Υπηρεσίας Υποβολής Αίτησης - Διακρατική Ασφάλιση",
   "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/egkyklios-242026",
@@ -329,6 +369,7 @@
  },
  {
   "date": "2026-11-10",
+  "ingested_date": "2026-11-10",
   "foreas": "e-ΕΦΚΑ Εγκύκλιοι",
   "title": "10 Νοε 2026 Γενικό Έγγραφο Teaser Description Ημερομηνία αναζήτησης των 600 ημερών ή δύο (2) ετών ασφάλισης για τη συνταξιοδότηση λόγω αναπηρίας από κοινή νόσο.",
   "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-1",
@@ -337,6 +378,7 @@
  },
  {
   "date": "2026-11-10",
+  "ingested_date": "2026-11-10",
   "foreas": "Υπουργείο Παιδείας",
   "title": "09-11-26 Σοφία Ζαχαράκη στο OPEN: Η βία δεν έχει θέση στα πανεπιστήμιά μας – Κοινές προδιαγραφές και ηλεκτρονικά συστήματα ασφάλειας με νέες παρεμβάσεις το 2027",
   "url": "https://www.minedu.gov.gr/?view=article&id=71133:09-11-26-sophia-zacharake-sto-open-e-bia-den-echei-these-sta-panepistemia-mas-schedio-asphaleias-25-ekat-euro-kai-nees-parembaseis-to-2027&catid=1183",
@@ -345,6 +387,7 @@
  },
  {
   "date": "2026-11-10",
+  "ingested_date": "2026-11-10",
   "foreas": "Υπουργείο Παιδείας",
   "title": "09-11-26 Σοφία Ζαχαράκη: 2,7 εκατ. ευρώ στο Δημοκρίτειο Πανεπιστήμιο Θράκης για το φοιτητικό στεγαστικό επίδομα",
   "url": "https://www.minedu.gov.gr/deltia-typoy-2/71134-09-11-26-sophia-zacharake-2-7-ekat-euro-sto-demokriteio-panepistemio-thrakes-gia-to-phoitetiko-stegastiko-epidoma",
@@ -353,6 +396,7 @@
  },
  {
   "date": "2026-11-06",
+  "ingested_date": "2026-11-06",
   "foreas": "ΟΠΕΚΑ",
   "title": "ΟΠΕΚΑ: Η διασφάλιση της υγείας των μαθητών είναι αδιαπραγμάτευτη – Κάθε καταγγελία για τα Σχολικά Γεύματα ελέγχεται",
   "url": "https://opeka.gov.gr/opeka-i-diasfalisi-tis-ygeias-ton-mathiton-einai-adiapragmateyti-kathe-kataggelia-gia-ta-scholika-geymata/",
@@ -361,6 +405,7 @@
  },
  {
   "date": "2026-11-06",
+  "ingested_date": "2026-11-06",
   "foreas": "Υπουργείο Ανάπτυξης",
   "title": "Τάκης Θεοδωρικάκος: «Η καλύτερη κοινωνική πολιτική είναι η δημιουργία νέων θέσεων εργασίας και αυτό κάνουμε»",
   "url": "https://www.mindev.gov.gr/takis-theodorikakos-h-kalyterh-koinwnikh-politikh-einai-h-dhmiourgia-newn-thesewn-ergasias-kai-auto-kanoume/",
@@ -369,6 +414,7 @@
  },
  {
   "date": "2026-11-06",
+  "ingested_date": "2026-11-06",
   "foreas": "Υπουργείο Παιδείας",
   "title": "06-11-26 ΥΠΟΒΟΛΗ ΑΙΤΗΣΕΩΝ ΥΠΟΨΗΦΙΩΝ ΔΙΔΑΣΚΟΝΤΩΝ ΣΤΗΝ ΕΝΙΣΧΥΤΙΚΗ ΔΙΔΑΣΚΑΛΙΑ ΕΙΔΙΚΩΝ ΜΑΘΗΜΑΤΩΝ 2026-2027",
   "url": "https://www.minedu.gov.gr/?view=article&id=71123:ypobole-aiteseon-ypopsephion-didaskonton-sten-enischytike-didaskalia-eidikon-mathematon-2026-2027&catid=2082",
@@ -377,6 +423,7 @@
  },
  {
   "date": "2026-11-06",
+  "ingested_date": "2026-11-06",
   "foreas": "Υπουργείο Παιδείας",
   "title": "05-11-26 Σοφία Ζαχαράκη: 1,89 εκατ. ευρώ στο Ιόνιο Πανεπιστήμιο για το φοιτητικό στεγαστικό επίδομα",
   "url": "https://www.minedu.gov.gr/?view=article&id=71114:05-11-26-sophia-zacharake-1-89-ekat-euro-sto-ionio-panepistemio-gia-to-phoitetiko-stegastiko-epidoma&catid=1183",
@@ -385,6 +432,7 @@
  },
  {
   "date": "2026-11-04",
+  "ingested_date": "2026-11-04",
   "foreas": "Υπουργείο Ανάπτυξης",
   "title": "Τάκης Θεοδωρικάκος: «Στηρίζουμε με περισσότερα από 104 εκατ. ευρώ 10 Μεγάλες Επενδύσεις μέσω του Αναπτυξιακού Νόμου – Δημιουργούν πάνω από 400 νέες θέσεις εργασίας στην ελληνική περιφέρεια»",
   "url": "https://www.mindev.gov.gr/takis-theodorikakos-sthrizoume-me-perissotera-apo-104-ekatommyria-euro-10-megales-ependyseis-mesw-tou-anaptyxiakou-nomou-dhmiourgoun-panw-apo-400-nees-theseis-ergasias-sthn-ellhnikh-perifereia/",
@@ -393,6 +441,7 @@
  },
  {
   "date": "2026-11-04",
+  "ingested_date": "2026-11-04",
   "foreas": "Υπουργείο Παιδείας",
   "title": "03-11-26 Νέα επιχορήγηση 1.036.500 ευρώ στο ΑΠΘ για το φοιτητικό στεγαστικό επίδομα",
   "url": "https://www.minedu.gov.gr/?view=article&id=71099:03-11-26-nea-epichoregese-1-036-500-euro-sto-apth-gia-to-phoitetiko-stegastiko-epidoma&catid=1183",
@@ -401,6 +450,7 @@
  },
  {
   "date": "2026-11-04",
+  "ingested_date": "2026-11-04",
   "foreas": "Υπουργείο Παιδείας",
   "title": "03-11-26 Νέο πρόγραμμα επιμόρφωσης Συμβούλων Εκπαίδευσης και Εκπαιδευτικών",
   "url": "https://www.minedu.gov.gr/?view=article&id=71102:03-11-26-neo-programma-epimorphoses-symboulon-ekpaideuses-kai-ekpaideutikon&catid=1183",
@@ -409,6 +459,7 @@
  },
  {
   "date": "2026-11-04",
+  "ingested_date": "2026-11-04",
   "foreas": "Υπουργείο Παιδείας",
   "title": "03-11-26 Προσλήψεις 11 εκπαιδευτικών Δευτεροβάθμιας Εκπαίδευσης, ως προσωρινών αναπληρωτών με σχέση εργασίας Ιδιωτικού Δικαίου Ορισμένου Χρόνου, στο Ψηφιακό Φροντιστήριο, για το διδακτικό έτος 2026-2027",
   "url": "https://www.minedu.gov.gr/?view=article&id=71103:03-11-26-proslepseis-11-ekpaideutikon-deuterobathmias-ekpaideuses-os-prosorinon-anapleroton-me-schese-ergasias-idiotikou-dikaiou-orismenou-chronou-sto-psephiako-phrontisterio-gia-to-didaktiko-etos-2026-2027&catid=2082",
@@ -417,6 +468,7 @@
  },
  {
   "date": "2026-11-02",
+  "ingested_date": "2026-11-02",
   "foreas": "Υπουργείο Παιδείας",
   "title": "02-11-26 Χρηματοδότηση 2,15 εκατ. ευρώ για τη συντήρηση και αναβάθμιση των υποδομών του Εθνικού και Καποδιστριακού Πανεπιστημίου Αθηνών",
   "url": "https://www.minedu.gov.gr/?view=article&id=71097:02-11-26-chrematodotese-2-15-ekat-euro-gia-te-synterese-kai-anabathmise-ton-ypodomon-tou-ethnikou-kai-kapodistriakou-panepistemiou-athenon&catid=1183",
@@ -425,6 +477,7 @@
  },
  {
   "date": "2026-10-30",
+  "ingested_date": "2026-10-30",
   "foreas": "Υπουργείο Παιδείας",
   "title": "30-10-26 Ορκίστηκαν οι νέοι Μουφτήδες Κομοτηνής και Ξάνθης, παρουσία της Σοφίας Ζαχαράκη -Ολοκληρώθηκε η διαδικασία ανάδειξης νέων Μουφτήδων με σεβασμό στη θρησκευτική ελευθερία και στις παραδόσεις της μουσουλμανικής μειονότητας Θράκης",
   "url": "https://www.minedu.gov.gr/deltia-typoy-2/71095-30-10-26-orkistekan-oi-neoi-mouphtedes-komotenes-kai-xanthes-parousia-tes-sophias-zacharake-oloklerotheke-e-diadikasia-anadeixes-neon-mouphtedon-me-sebasmo-ste-threskeutike-eleutheria-kai-stis-paradoseis-tes-mousoulmanikes-meionotetas-thrakes",
@@ -433,6 +486,7 @@
  },
  {
   "date": "2026-10-30",
+  "ingested_date": "2026-10-30",
   "foreas": "Υπουργείο Παιδείας",
   "title": "30-10-26 Πίνακες Κατάταξης υποψηφίων προσωρινών αναπληρωτών/τριών εκπαιδευτικών για πρόσληψη στο Ψηφιακό Φροντιστήριο για το σχολικό έτος 2026–2027",
   "url": "https://www.minedu.gov.gr/?view=article&id=71092:30-10-26-pinakes-katataxes-ypopsephion-prosorinon-anapleroton-trion-ekpaideutikon-gia-proslepse-sto-psephiako-phrontisterio-gia-to-scholiko-etos-2026-2027&catid=2082",
@@ -441,6 +495,7 @@
  },
  {
   "date": "2026-10-30",
+  "ingested_date": "2026-10-30",
   "foreas": "Υπουργείο Παιδείας",
   "title": "30-10-26 Αποτελέσματα συμπληρωματικής πρόσκλησης 105941/ΓΔ4/06-08-2026 (ΑΔΑ: 9Υ5046ΝΚΠΔ-ΡΗ6) για επιμόρφωση και διδασκαλία μαθημάτων στα Τμήματα Διεθνούς Απολυτηρίου (International Baccalaureate I.B.)",
   "url": "https://www.minedu.gov.gr/?view=article&id=71091:30-10-26-apotelesmata-aiteseon-ekpaideutikon-bbathmias-ekpaideuses-gia-didaskalia-mathematon-sta-tmemata-diethnous-apolyteriou-international-baccalaureate-i-b&catid=1288",
@@ -449,6 +504,7 @@
  },
  {
   "date": "2026-10-29",
+  "ingested_date": "2026-10-29",
   "foreas": "ΟΠΕΚΑ",
   "title": "187.722.460,23 ευρώ καταβάλλονται σε 587.789 δικαιούχους την Παρασκευή 30/10/2026",
   "url": "https://opeka.gov.gr/187-722-46023-eyro-katavallontai-se-587-789-dikaioychoys-tin-paraskeyi-30-10-2026/",
@@ -457,6 +513,7 @@
  },
  {
   "date": "2026-10-29",
+  "ingested_date": "2026-10-29",
   "foreas": "Υπουργείο Παιδείας",
   "title": "29-10-26 Σοφία Ζαχαράκη: Προτεραιότητα η υγεία και η ασφάλεια των μαθητών του Μουσικού Σχολείου Βαρθολομιού – Τηλεκπαίδευση έως την ασφαλή επιστροφή στις αίθουσες και μεταστέγαση σε νέο κτίριο έως τον Μάρτιο του 2027",
   "url": "https://www.minedu.gov.gr/?view=article&id=71084:29-10-26-sophia-zacharake-proteraioteta-e-ygeia-kai-e-asphaleia-ton-matheton-tou-mousikou-scholeiou-bartholomiou-telekpaideuse-eos-ten-asphale-epistrophe-stis-aithouses-kai-metastegase-se-neo-ktirio-eos-ton-martio-tou-2027&catid=1183",
@@ -465,6 +522,7 @@
  },
  {
   "date": "2026-10-24",
+  "ingested_date": "2026-10-24",
   "foreas": "Υπουργείο Ανάπτυξης",
   "title": "Σταύρος Καλαφάτης: «Προτεραιότητά μας είναι η πολιτική σταθερότητα και η συνέχιση των αναγκαίων μεταρρυθμίσεων προς όφελος της χώρας»",
   "url": "https://www.mindev.gov.gr/stavros-kalafaths-proteraiothta-mas-einai-h-politikh-statherothta-kai-h-synexish-twn-anagkaiwn-metarrythmisewn-pros-ofelos-ths-xwras/",
@@ -473,6 +531,7 @@
  },
  {
   "date": "2026-10-23",
+  "ingested_date": "2026-10-23",
   "foreas": "Υπουργείο Παιδείας",
   "title": "23-10-26 Υπουργείο Παιδείας και Ελληνογερμανικό Επιμελητήριο: Ενίσχυση της συνεργασίας για την Επαγγελματική Εκπαίδευση και Κατάρτιση",
   "url": "https://www.minedu.gov.gr/?view=article&id=71071:23-10-26-ypourgeio-paideias-kai-ellenogermaniko-epimeleterio-enischyse-tes-synergasias-gia-ten-epangelmatike-ekpaideuse-kai-katartise&catid=1183",
@@ -481,6 +540,7 @@
  },
  {
   "date": "2026-10-23",
+  "ingested_date": "2026-10-23",
   "foreas": "Υπουργείο Ανάπτυξης",
   "title": "Τάκης Θεοδωρικάκος: «Μαζί με την Περιφέρεια Αττικής στηρίζουμε καινοτόμα προγράμματα για τις μικρομεσαίες επιχειρήσεις με καλύτερα αμειβόμενες θέσεις εργασίας»",
   "url": "https://www.mindev.gov.gr/takis-theodorikakos-mazi-me-thn-perifereia-attikhs-sthrizoume-kainotoma-programmata-gia-tis-mikromesaies-epixeirhseis-me-kalytera-ameivomenes-theseis-ergasias/",
@@ -489,6 +549,7 @@
  },
  {
   "date": "2026-10-22",
+  "ingested_date": "2026-10-22",
   "foreas": "ΟΠΕΚΑ",
   "title": "Πρόγραμμα Δημογραφικής Ανάπτυξης – Οικονομική Ενίσχυση Μετεγκατάστασης",
   "url": "https://opeka.gov.gr/oikogeneia/programma-dimografikis-anaptyxis-oikonomiki-enischysi-metegkatastasis/",
@@ -497,6 +558,7 @@
  },
  {
   "date": "2026-10-22",
+  "ingested_date": "2026-10-22",
   "foreas": "Υπουργείο Παιδείας",
   "title": "22-10-26 Αποδοχή παραίτησης αναπληρωτών εκπαιδευτικών κλάδων ΠΕ01 (για το μάθημα της εικονογραφίας) και ΠΕ03 - Πρόσληψη εκπαιδευτικών κλάδων ΠΕ01 (για το μάθημα της εικονογραφίας) και ΠΕ03",
   "url": "https://www.minedu.gov.gr/?view=article&id=71062:22-10-26-apodoche-paraiteses-anapleroton-ekpaideutikon-kladon-pe01-gia-to-mathema-tes-eikonographias-kai-pe03-proslepse-ekpaideutikon-kladon-pe01-gia-to-mathema-tes-eikonographias-kai-pe03&catid=1183",
