@@ -70,7 +70,7 @@
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 88px; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 400 16px/1.55 var(--sans); overflow-x: hidden; }
+body { margin: 0; background: linear-gradient(180deg, #e8f0fb 0%, #eef3fa 260px, var(--bg) 560px); background-attachment: fixed; color: var(--ink); font: 400 16px/1.55 var(--sans); overflow-x: hidden; }
 img { max-width: 100%; display: block; }
 a { color: var(--blue); text-underline-offset: 2px; }
 button, input, select { font: inherit; color: inherit; }
@@ -89,7 +89,7 @@ p { margin: 0; }
 .topbar a { color: #fff; text-decoration: none; font-weight: 600; }
 .topbar .trust-mini { display: flex; align-items: center; gap: 6px; }
 .topbar svg { width: 14px; height: 14px; stroke: #7fb0ff; fill: none; stroke-width: 2.4; }
-header.site { background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 30; }
+header.site { background: rgba(255,255,255,.72); backdrop-filter: blur(12px) saturate(160%); -webkit-backdrop-filter: blur(12px) saturate(160%); border-bottom: 1px solid rgba(221,228,237,.65); position: sticky; top: 0; z-index: 30; }
 header.site .wrap { display: flex; align-items: center; gap: 20px; min-height: 68px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); flex-shrink: 0; }
 .brand .mark { width: 38px; height: 38px; border-radius: 9px; background: var(--navy); color: #fff; display: flex; align-items: center; justify-content: center; font: 700 15px/1 var(--serif); white-space: nowrap; }
@@ -535,16 +535,15 @@ footer.site .bottom { border-top: 1px solid rgba(255,255,255,.14); padding: 16px
     </article>
     <section class="block"><h2>Τι είναι</h2><p>Επίδομα για πετρέλαιο, φυσικό αέριο, καυσόξυλα και άλλα καύσιμα θέρμανσης. Αρμόδιος φορέας: ΑΑΔΕ.</p></section>
     <section class="block"><h2>Ποιοι είναι δικαιούχοι</h2><ul><li>Νοικοκυριά εντός των εισοδηματικών και περιουσιακών ορίων που όρισε η απόφαση</li></ul></section>
-    <section class="block"><h2>Προϋποθέσεις</h2><p>Δείτε την επίσημη πηγή (myΘΕΡΜΑΝΣΗ ΑΑΔΕ) για το σύνολο των προϋποθέσεων.</p></section>
+    <section class="block"><h2>Προϋποθέσεις</h2><p>Αναμένεται επίσημη ανακοίνωση. Δείτε την επίσημη πηγή για το σύνολο των προϋποθέσεων.</p></section>
     <section class="block"><h2>Ποσό</h2><p><span class="pending">Αναμένεται επίσημη ανακοίνωση</span></p></section>
-    <section class="block"><h2>Πότε πληρώνεται</h2><p>Προκαταβολή: προβλέπεται να καταβληθεί έως τις 23/12/2026 (ΦΕΚ πληρωμών).</p></section>
-    <section class="block"><h2>Πώς γίνεται η αίτηση</h2><p><b>Η αίτηση γινόταν στην πλατφόρμα myΘΕΡΜΑΝΣΗ της ΑΑΔΕ.</b> Η προθεσμία υποβολής έληξε στις 4/12/2026. Κρατήστε τις αποδείξεις αγοράς καυσίμου για τυχόν έλεγχο.</p></section>
+    <section class="block"><h2>Πότε πληρώνεται</h2><p>Προκαταβολή: προβλέπεται έως τις 23/12/2026 (σύμφωνα με το ΦΕΚ πληρωμών).</p></section>
+    <section class="block"><h2>Πώς γίνεται η αίτηση</h2><p><b>Ναι, στην πλατφόρμα myΘΕΡΜΑΝΣΗ της ΑΑΔΕ.</b> Η αίτηση γινόταν στην πλατφόρμα myΘΕΡΜΑΝΣΗ της ΑΑΔΕ. Η προθεσμία υποβολής έληξε στις 4/12/2026. Κρατήστε τις αποδείξεις αγοράς καυσίμου για τυχόν έλεγχο.</p></section>
     <section class="block"><h2>Προθεσμία</h2><p>Η προθεσμία υποβολής αιτήσεων ήταν η 4/12/2026 (έχει λήξει).</p></section>
     <section class="block"><h2>Επίσημη πηγή</h2><p>Η πληροφορία ελέγχθηκε στις 06/12/2026. Πριν από οποιαδήποτε ενέργεια, διαβάστε την επίσημη ανακοίνωση.</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
-        <a class="btn official" href="https://www.aade.gr/mythermansi" target="_blank" rel="noopener">ΕΠΙΣΗΜΗ ΠΗΓΗ (myΘΕΡΜΑΝΣΗ)</a>
-        <a class="btn" href="https://aade.gr/sites/default/files/2026-10/a1230_2026fek.pdf#page=9" target="_blank" rel="noopener">ΦΕΚ πληρωμών</a>
-        <a class="btn" href="https://www.powergame.gr/ikonomia/1423174/epidoma-thermansis-2026-2027-ti-posa-tha-lavoun-ta-noikokyria/" target="_blank" rel="noopener">Σχετικό δημοσίευμα</a>
+        <a class="btn official" href="https://www.aade.gr/mythermansi" target="_blank" rel="noopener">ΕΠΙΣΗΜΗ ΠΗΓΗ</a>
+        <a class="btn" href="https://www.aade.gr/sites/default/files/2026-10/a1230_2026fek.pdf#page=9" target="_blank" rel="noopener">Σχετικό δημοσίευμα</a>
       </div>
     </section>
     <p class="note">Δεν κάνουμε αιτήσεις για λογαριασμό σας και δεν ζητάμε ποτέ κωδικούς Taxisnet, ΑΜΚΑ ή στοιχεία κάρτας.</p>
@@ -648,14 +647,14 @@ const EPIDOMATA = [
   { id: "a21", slug: "epidoma-paidiou-a21", title: "Επίδομα Παιδιού (Α21)", foreas: "ΟΠΕΚΑ", eidos: "Επίδομα", cat: "oikogeneia", status: "open",
     sum: "Μηνιαίο επίδομα για οικογένειες με παιδιά, που πληρώνεται σε 6 διμηνιαίες δόσεις.",
     poso: "28–140 € τον μήνα ανά παιδί, ανάλογα με το εισόδημα και τον αριθμό των παιδιών",
-    pote: "4η δόση: πληρώθηκε 30/9 · έκτακτη πληρωμή: Παρασκευή 9/10/2026",
-    prothesmia: "Αιτήσεις και τροποποιήσεις: 5/10/2026 (08:00) έως 13/11/2026 (18:00)",
+    pote: "Η πλατφόρμα έκλεισε προσωρινά την Παρασκευή 4/12/2026 στις 18:00. Δεν υπάρχει ακόμη επίσημη ημερομηνία πληρωμής ή επαναλειτουργίας.",
+    prothesmia: "Η πλατφόρμα Α21 έκλεισε προσωρινά στις 4/12/2026 (18:00). Νέα ημερομηνία επαναλειτουργίας δεν έχει ανακοινωθεί επίσημα.",
     aitisi: "Ναι, ηλεκτρονικά με κωδικούς Taxisnet",
     dikaiouxoi: ["Οικογένειες με εξαρτώμενα παιδιά που διαμένουν νόμιμα και μόνιμα στην Ελλάδα", "Κατάταξη σε εισοδηματική κατηγορία με βάση το ισοδύναμο οικογενειακό εισόδημα"],
     proypotheseis: ["Ετήσια ηλεκτρονική αίτηση", "Η αίτηση πρέπει να υποβληθεί οριστικά: η προσωρινά αποθηκευμένη αίτηση θεωρείται μη υποβληθείσα"],
-    pos: "Η αίτηση γίνεται ηλεκτρονικά με κωδικούς Taxisnet στην πλατφόρμα του ΟΠΕΚΑ / ΗΔΙΚΑ. Βεβαιωθείτε ότι την υποβάλατε οριστικά.",
+    pos: "Η αίτηση γίνεται ηλεκτρονικά με κωδικούς Taxisnet στην πλατφόρμα του ΟΠΕΚΑ / ΗΔΙΚΑ. Η πλατφόρμα έκλεισε προσωρινά στις 4/12/2026 (18:00) — περιμένετε επίσημη ανακοίνωση για την επαναλειτουργία της.",
     official: "https://opeka.gov.gr/oikogeneia/epidoma-paidiou-a21/", officialName: "opeka.gov.gr",
-    source: "https://opeka.gov.gr/oloklirosi-tis-diadikasias-elegchoy-ekkatharisis-kai-pliromis-toy-epidomatos-paidioy-a21-metathesi-tis-imerominias-epanaleitoyrgias-tis-efarmogis-ti-deytera-5-10-2026/", checked: "2026-10-01" },
+    source: "https://opeka.gov.gr/kleinei-paraskeyi-4-12-2026-i-platforma-a21-epidoma-paidioy/", checked: "2026-12-06" },
   { id: "400", slug: "enischysi-400-syntaxiouxoi", title: "Ενίσχυση 400 € σε συνταξιούχους", foreas: "e-ΕΦΚΑ", eidos: "Ενίσχυση", cat: "syntaxeis", status: "wait",
     sum: "Ετήσια ενίσχυση που αυξάνεται σε 400 € καθαρά και δίνεται σε μόνιμη βάση.",
     poso: "400 € καθαρά", pote: "Νοέμβριος 2026", aitisi: "Όχι",
@@ -663,14 +662,16 @@ const EPIDOMATA = [
     pos: "Σύμφωνα με την κυβερνητική ανακοίνωση δεν απαιτείται ενέργεια από τους δικαιούχους. Η ακριβής ημέρα πληρωμής θα ανακοινωθεί.",
     official: "https://www.government.gov.gr/exidikefsi-ton-ikonomikon-metron-pou-anakinose-prothipourgos-stin-90i-deth/", officialName: "government.gov.gr",
     source: "https://www.government.gov.gr/exidikefsi-ton-ikonomikon-metron-pou-anakinose-prothipourgos-stin-90i-deth/", checked: "2026-10-01" },
-  { id: "thermansi", slug: "epidoma-thermansis-2026-2027", title: "Επίδομα θέρμανσης 2026-2027", foreas: "ΑΑΔΕ", eidos: "Επίδομα", cat: "thermansi", status: "wait",
+  { id: "thermansi", slug: "epidoma-thermansis-2026-2027", title: "Επίδομα θέρμανσης 2026-2027", foreas: "ΑΑΔΕ", eidos: "Επίδομα", cat: "thermansi", status: "open",
     sum: "Επίδομα για πετρέλαιο, φυσικό αέριο, καυσόξυλα και άλλα καύσιμα θέρμανσης.",
-    poso: "", pote: "", aitisi: "Ναι, στην πλατφόρμα myΘΕΡΜΑΝΣΗ της ΑΑΔΕ",
-    anepivevaiota: ["poso", "pote", "prothesmia", "proypotheseis"],
-    dikaiouxoi: ["Νοικοκυριά εντός των εισοδηματικών και περιουσιακών ορίων που θα ορίσει η νέα απόφαση"],
-    pos: "Η αίτηση γίνεται στην πλατφόρμα myΘΕΡΜΑΝΣΗ της ΑΑΔΕ όταν ανοίξει. Κρατήστε τις αποδείξεις αγοράς καυσίμου.",
-    official: "https://www.aade.gr/", officialName: "aade.gr",
-    source: "https://www.powergame.gr/ikonomia/1423174/epidoma-thermansis-2026-2027-ti-posa-tha-lavoun-ta-noikokyria/", checked: "2026-10-01" },
+    poso: "", pote: "Προκαταβολή: προβλέπεται έως τις 23/12/2026 (σύμφωνα με το ΦΕΚ πληρωμών).",
+    prothesmia: "Η προθεσμία υποβολής αιτήσεων ήταν η 4/12/2026 (έχει λήξει).",
+    aitisi: "Ναι, στην πλατφόρμα myΘΕΡΜΑΝΣΗ της ΑΑΔΕ",
+    anepivevaiota: ["poso", "proypotheseis"],
+    dikaiouxoi: ["Νοικοκυριά εντός των εισοδηματικών και περιουσιακών ορίων που όρισε η απόφαση"],
+    pos: "Η αίτηση γινόταν στην πλατφόρμα myΘΕΡΜΑΝΣΗ της ΑΑΔΕ. Η προθεσμία υποβολής έληξε στις 4/12/2026. Κρατήστε τις αποδείξεις αγοράς καυσίμου για τυχόν έλεγχο.",
+    official: "https://www.aade.gr/mythermansi", officialName: "aade.gr",
+    source: "https://www.aade.gr/sites/default/files/2026-10/a1230_2026fek.pdf#page=9", checked: "2026-12-06" },
   { id: "stegasi", slug: "epidoma-stegasis", title: "Επίδομα Στέγασης", foreas: "ΟΠΕΚΑ", eidos: "Επίδομα", cat: "stegasi", status: "open",
     sum: "Μηνιαία βοήθεια για το ενοίκιο κύριας κατοικίας σε νοικοκυριά με χαμηλό εισόδημα.",
     poso: "70–210 € τον μήνα, ανάλογα με τη σύνθεση του νοικοκυριού", pote: "Τέλος κάθε μήνα (τελευταία πληρωμή 30/9)", aitisi: "Ναι, στο epidomastegasis.gr",
