@@ -1,6 +1,26 @@
 [
  {
   "date": "2026-12-07",
+  "foreas": "Επιδόματα Τώρα",
+  "title": "Συντάξεις: Τελευταίες Ανακοινώσεις e-ΕΦΚΑ",
+  "url": "/syntaxeis-pliromes.html",
+  "text": "Επίσημες ανακοινώσεις του e-ΕΦΚΑ σχετικές με συντάξεις — αιτήσεις, αποφάσεις και εγκύκλιοι. Δεν περιλαμβάνουν πάντα συγκεκριμένη ημερομηνία πληρωμής. Ενημερώνεται αυτόματα. (3 ανακοινώσεις ως τώρα.)",
+  "auto": false,
+  "top": false,
+  "cat": "syntaxeis"
+ },
+ {
+  "date": "2026-12-07",
+  "foreas": "Επιδόματα Τώρα",
+  "title": "Επίδομα Παιδιού Α21 — Νέα & Ανακοινώσεις",
+  "url": "/epidoma-paidiou-a21.html",
+  "text": "Όλες οι επίσημες ανακοινώσεις ΟΠΕΚΑ για το Επίδομα Παιδιού Α21: αιτήσεις, πληρωμές, προθεσμίες. Ενημερώνεται αυτόματα. (2 ανακοινώσεις ως τώρα.)",
+  "auto": false,
+  "top": false,
+  "cat": "paroxes"
+ },
+ {
+  "date": "2026-12-07",
   "ingested_date": "2026-12-07",
   "foreas": "ΟΠΕΚΑ",
   "title": "Τρίτη 8 Δεκεμβρίου – Έναρξη του Προγράμματος των Σχολικών Γευμάτων σε 125 επιπλέον σχολικές μονάδες",
@@ -17,26 +37,6 @@
   "url": "https://www.minedu.gov.gr/?view=article&id=71287:06-12-26-prosthete-chrematodotese-1-17-ekat-euro-gia-syntereseis-kai-episkeues-se-30-enkatastaseis-tou-panepistemiou-dytikes-attikes&catid=1183",
   "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
   "auto": true
- },
- {
-  "date": "2026-12-06",
-  "foreas": "Επιδόματα Τώρα",
-  "title": "Συντάξεις: Τελευταίες Ανακοινώσεις e-ΕΦΚΑ",
-  "url": "/syntaxeis-pliromes.html",
-  "text": "Επίσημες ανακοινώσεις του e-ΕΦΚΑ σχετικές με συντάξεις — αιτήσεις, αποφάσεις και εγκύκλιοι. Δεν περιλαμβάνουν πάντα συγκεκριμένη ημερομηνία πληρωμής. Ενημερώνεται αυτόματα. (3 ανακοινώσεις ως τώρα.)",
-  "auto": false,
-  "top": false,
-  "cat": "syntaxeis"
- },
- {
-  "date": "2026-12-06",
-  "foreas": "Επιδόματα Τώρα",
-  "title": "Επίδομα Παιδιού Α21 — Νέα & Ανακοινώσεις",
-  "url": "/epidoma-paidiou-a21.html",
-  "text": "Όλες οι επίσημες ανακοινώσεις ΟΠΕΚΑ για το Επίδομα Παιδιού Α21: αιτήσεις, πληρωμές, προθεσμίες. Ενημερώνεται αυτόματα. (2 ανακοινώσεις ως τώρα.)",
-  "auto": false,
-  "top": false,
-  "cat": "paroxes"
  },
  {
   "date": "2026-12-05",
@@ -545,24 +545,6 @@
   "foreas": "Υπουργείο Ανάπτυξης",
   "title": "Σταύρος Καλαφάτης: «Προτεραιότητά μας είναι η πολιτική σταθερότητα και η συνέχιση των αναγκαίων μεταρρυθμίσεων προς όφελος της χώρας»",
   "url": "https://www.mindev.gov.gr/stavros-kalafaths-proteraiothta-mas-einai-h-politikh-statherothta-kai-h-synexish-twn-anagkaiwn-metarrythmisewn-pros-ofelos-ths-xwras/",
-  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
- },
- {
-  "date": "2026-10-23",
-  "ingested_date": "2026-10-23",
-  "foreas": "Υπουργείο Παιδείας",
-  "title": "23-10-26 Υπουργείο Παιδείας και Ελληνογερμανικό Επιμελητήριο: Ενίσχυση της συνεργασίας για την Επαγγελματική Εκπαίδευση και Κατάρτιση",
-  "url": "https://www.minedu.gov.gr/?view=article&id=71071:23-10-26-ypourgeio-paideias-kai-ellenogermaniko-epimeleterio-enischyse-tes-synergasias-gia-ten-epangelmatike-ekpaideuse-kai-katartise&catid=1183",
-  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
- },
- {
-  "date": "2026-10-23",
-  "ingested_date": "2026-10-23",
-  "foreas": "Υπουργείο Ανάπτυξης",
-  "title": "Τάκης Θεοδωρικάκος: «Μαζί με την Περιφέρεια Αττικής στηρίζουμε καινοτόμα προγράμματα για τις μικρομεσαίες επιχειρήσεις με καλύτερα αμειβόμενες θέσεις εργασίας»",
-  "url": "https://www.mindev.gov.gr/takis-theodorikakos-mazi-me-thn-perifereia-attikhs-sthrizoume-kainotoma-programmata-gia-tis-mikromesaies-epixeirhseis-me-kalytera-ameivomenes-theseis-ergasias/",
   "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
   "auto": true
  }
