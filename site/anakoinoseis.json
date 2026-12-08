@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-08",
+  "ingested_date": "2026-12-08",
+  "foreas": "Υπουργείο Ανάπτυξης",
+  "title": "Τάκης Θεοδωρικάκος: «Κερδίσαμε την εμπιστοσύνη της αγοράς με διαφανείς διαδικασίες – Ενισχύουμε την βιομηχανία, 60.000 νέες θέσεις εργασίας τα τελευταία 7,5 χρόνια»",
+  "url": "https://www.mindev.gov.gr/takis-theodorikakos-kerdisame-thn-empistosynh-ths-agoras-me-diafaneis-diadikasies-enisxyoume-th-viomhxania-60-000-nees-theseis-ergasias-ta-teleutaia-eptamish-xronia/",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
+ },
+ {
+  "date": "2026-12-08",
+  "ingested_date": "2026-12-08",
+  "foreas": "Υπουργείο Παιδείας",
+  "title": "08-12-26 Πρόσληψη μίας (1) εκπαιδευτικού Δευτεροβάθμιας Εκπαίδευσης, ως προσωρινής αναπληρώτριας με σχέση εργασίας Ιδιωτικού Δικαίου Ορισμένου Χρόνου, σε Δημόσιο Ωνάσειο Σχολείο, για το διδακτικό έτος 2026-2027",
+  "url": "https://www.minedu.gov.gr/?view=article&id=71297:08-12-26-proslepse-mias-1-ekpaideutikou-deuterobathmias-ekpaideuses-os-prosorines-anaplerotrias-me-schese-ergasias-idiotikou-dikaiou-orismenou-chronou-se-demosio-onaseio-scholeio-gia-to-didaktiko-etos-2026-2027&catid=2082",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
+ },
+ {
   "date": "2026-12-07",
   "foreas": "Επιδόματα Τώρα",
   "title": "Συντάξεις: Τελευταίες Ανακοινώσεις e-ΕΦΚΑ",
@@ -473,15 +491,6 @@
   "foreas": "Υπουργείο Παιδείας",
   "title": "03-11-26 Νέο πρόγραμμα επιμόρφωσης Συμβούλων Εκπαίδευσης και Εκπαιδευτικών",
   "url": "https://www.minedu.gov.gr/?view=article&id=71102:03-11-26-neo-programma-epimorphoses-symboulon-ekpaideuses-kai-ekpaideutikon&catid=1183",
-  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
- },
- {
-  "date": "2026-11-04",
-  "ingested_date": "2026-11-04",
-  "foreas": "Υπουργείο Παιδείας",
-  "title": "03-11-26 Προσλήψεις 11 εκπαιδευτικών Δευτεροβάθμιας Εκπαίδευσης, ως προσωρινών αναπληρωτών με σχέση εργασίας Ιδιωτικού Δικαίου Ορισμένου Χρόνου, στο Ψηφιακό Φροντιστήριο, για το διδακτικό έτος 2026-2027",
-  "url": "https://www.minedu.gov.gr/?view=article&id=71103:03-11-26-proslepseis-11-ekpaideutikon-deuterobathmias-ekpaideuses-os-prosorinon-anapleroton-me-schese-ergasias-idiotikou-dikaiou-orismenou-chronou-sto-psephiako-phrontisterio-gia-to-didaktiko-etos-2026-2027&catid=2082",
   "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
   "auto": true
  },
