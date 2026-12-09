@@ -1,6 +1,26 @@
 [
  {
   "date": "2026-12-08",
+  "foreas": "Επιδόματα Τώρα",
+  "title": "Συντάξεις: Τελευταίες Ανακοινώσεις e-ΕΦΚΑ",
+  "url": "/syntaxeis-pliromes.html",
+  "text": "Επίσημες ανακοινώσεις του e-ΕΦΚΑ σχετικές με συντάξεις — αιτήσεις, αποφάσεις και εγκύκλιοι. Δεν περιλαμβάνουν πάντα συγκεκριμένη ημερομηνία πληρωμής. Ενημερώνεται αυτόματα. (3 ανακοινώσεις ως τώρα.)",
+  "auto": false,
+  "top": false,
+  "cat": "syntaxeis"
+ },
+ {
+  "date": "2026-12-08",
+  "foreas": "Επιδόματα Τώρα",
+  "title": "Επίδομα Παιδιού Α21 — Νέα & Ανακοινώσεις",
+  "url": "/epidoma-paidiou-a21.html",
+  "text": "Όλες οι επίσημες ανακοινώσεις ΟΠΕΚΑ για το Επίδομα Παιδιού Α21: αιτήσεις, πληρωμές, προθεσμίες. Ενημερώνεται αυτόματα. (2 ανακοινώσεις ως τώρα.)",
+  "auto": false,
+  "top": false,
+  "cat": "paroxes"
+ },
+ {
+  "date": "2026-12-08",
   "ingested_date": "2026-12-08",
   "foreas": "Υπουργείο Ανάπτυξης",
   "title": "Τάκης Θεοδωρικάκος: «Κερδίσαμε την εμπιστοσύνη της αγοράς με διαφανείς διαδικασίες – Ενισχύουμε την βιομηχανία, 60.000 νέες θέσεις εργασίας τα τελευταία 7,5 χρόνια»",
@@ -16,26 +36,6 @@
   "url": "https://www.minedu.gov.gr/?view=article&id=71297:08-12-26-proslepse-mias-1-ekpaideutikou-deuterobathmias-ekpaideuses-os-prosorines-anaplerotrias-me-schese-ergasias-idiotikou-dikaiou-orismenou-chronou-se-demosio-onaseio-scholeio-gia-to-didaktiko-etos-2026-2027&catid=2082",
   "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
   "auto": true
- },
- {
-  "date": "2026-12-07",
-  "foreas": "Επιδόματα Τώρα",
-  "title": "Συντάξεις: Τελευταίες Ανακοινώσεις e-ΕΦΚΑ",
-  "url": "/syntaxeis-pliromes.html",
-  "text": "Επίσημες ανακοινώσεις του e-ΕΦΚΑ σχετικές με συντάξεις — αιτήσεις, αποφάσεις και εγκύκλιοι. Δεν περιλαμβάνουν πάντα συγκεκριμένη ημερομηνία πληρωμής. Ενημερώνεται αυτόματα. (3 ανακοινώσεις ως τώρα.)",
-  "auto": false,
-  "top": false,
-  "cat": "syntaxeis"
- },
- {
-  "date": "2026-12-07",
-  "foreas": "Επιδόματα Τώρα",
-  "title": "Επίδομα Παιδιού Α21 — Νέα & Ανακοινώσεις",
-  "url": "/epidoma-paidiou-a21.html",
-  "text": "Όλες οι επίσημες ανακοινώσεις ΟΠΕΚΑ για το Επίδομα Παιδιού Α21: αιτήσεις, πληρωμές, προθεσμίες. Ενημερώνεται αυτόματα. (2 ανακοινώσεις ως τώρα.)",
-  "auto": false,
-  "top": false,
-  "cat": "paroxes"
  },
  {
   "date": "2026-12-07",
@@ -545,15 +545,6 @@
   "foreas": "Υπουργείο Παιδείας",
   "title": "29-10-26 Σοφία Ζαχαράκη: Προτεραιότητα η υγεία και η ασφάλεια των μαθητών του Μουσικού Σχολείου Βαρθολομιού – Τηλεκπαίδευση έως την ασφαλή επιστροφή στις αίθουσες και μεταστέγαση σε νέο κτίριο έως τον Μάρτιο του 2027",
   "url": "https://www.minedu.gov.gr/?view=article&id=71084:29-10-26-sophia-zacharake-proteraioteta-e-ygeia-kai-e-asphaleia-ton-matheton-tou-mousikou-scholeiou-bartholomiou-telekpaideuse-eos-ten-asphale-epistrophe-stis-aithouses-kai-metastegase-se-neo-ktirio-eos-ton-martio-tou-2027&catid=1183",
-  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
- },
- {
-  "date": "2026-10-24",
-  "ingested_date": "2026-10-24",
-  "foreas": "Υπουργείο Ανάπτυξης",
-  "title": "Σταύρος Καλαφάτης: «Προτεραιότητά μας είναι η πολιτική σταθερότητα και η συνέχιση των αναγκαίων μεταρρυθμίσεων προς όφελος της χώρας»",
-  "url": "https://www.mindev.gov.gr/stavros-kalafaths-proteraiothta-mas-einai-h-politikh-statherothta-kai-h-synexish-twn-anagkaiwn-metarrythmisewn-pros-ofelos-ths-xwras/",
   "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
   "auto": true
  }
