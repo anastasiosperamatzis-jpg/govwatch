@@ -660,3 +660,5 @@
   https://news.google.com/rss/articles/CBMisgFBVV95cUxObXRkSFJwZE1CbGFqRGhQaVlVMHFhSjJKN3czbXBBd29EX0EwR3Q3dmJhajJzREZIU3ZWZWZ6ZlZLeTBTQVF5Z0labjlEM0h0ZGVXLU1EM2NNN1h6UWlLb1c0OXpGajdoekJFaTlNRWJuWjktWXNpVTJ3eVg2aDBJZmJtT2V1ME91cFAwZjZjUGRrSXd0OHF5ME1HWEZqNGxFTmhEcHB1dG5paGhNcHM1MWtn?oc=5
 - 07/12/2026 14:36 · **Ειδήσεις: Εφορία** · Εφορία και ΚΕΑΟ: «Ανοίγουν» οι 120 δόσεις – Ποιοι δικαιούνται ένταξη, πώς μειώνεται η μηνιαία δόση και οι «παγίδες» - Thepressroom
   https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT3BIQVFjOGxGVUUzZFp3d2doR3dOZUp5NWtBQ3lKWkxILUZPWjY0cGZETV8yS2ZPWlRJV2pzaXlzZ2xXNzJzNXJ5ZXhodzdxNldkQ3NqQVQzOTVudHFibXRLQ3RSRnpHRWZXQjQ4ajRIdXlCRzlzY3h0QUluQnJzUGdwT0FjeFJFLXFwazZFZkEzX1pxYVNmcGxEb2pPLWZHcmpMOHJTa2JmVHpLZHBkZkNLNXI1TXpGeHdiRnFlX0RKWmM?oc=5
+- 10/12/2026 19:06 · **e-ΕΦΚΑ Εγκύκλιοι** · 09 Δεκ 2026 Γενικό Έγγραφο Teaser Description Παράταση της αναπροσαρμογής των ποσών των ασφαλιστικών κατηγοριών Μη Μισθωτών (Ελ. Επαγγελματιών, Αυτοαπασχολούμενων και Αγροτών) βάσει της ετήσιας μεταβολής του Δείκτη Τιμών Καταναλωτή – Τροποποίηση άρθρου 38 του Ν.5167/2024
+  https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-3
