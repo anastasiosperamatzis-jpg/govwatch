@@ -662,3 +662,5 @@
   https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT3BIQVFjOGxGVUUzZFp3d2doR3dOZUp5NWtBQ3lKWkxILUZPWjY0cGZETV8yS2ZPWlRJV2pzaXlzZ2xXNzJzNXJ5ZXhodzdxNldkQ3NqQVQzOTVudHFibXRLQ3RSRnpHRWZXQjQ4ajRIdXlCRzlzY3h0QUluQnJzUGdwT0FjeFJFLXFwazZFZkEzX1pxYVNmcGxEb2pPLWZHcmpMOHJTa2JmVHpLZHBkZkNLNXI1TXpGeHdiRnFlX0RKWmM?oc=5
 - 10/12/2026 19:06 · **e-ΕΦΚΑ Εγκύκλιοι** · 09 Δεκ 2026 Γενικό Έγγραφο Teaser Description Παράταση της αναπροσαρμογής των ποσών των ασφαλιστικών κατηγοριών Μη Μισθωτών (Ελ. Επαγγελματιών, Αυτοαπασχολούμενων και Αγροτών) βάσει της ετήσιας μεταβολής του Δείκτη Τιμών Καταναλωτή – Τροποποίηση άρθρου 38 του Ν.5167/2024
   https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-3
+- 11/12/2026 10:32 · **e-ΕΦΚΑ Εγκύκλιοι** · 10 Δεκ 2026 ΓΕΝΙΚΟ ΕΓΓΡΑΦΟ Teaser Description Υπαγωγή στο καθεστώς των Βαρέων και Ανθυγιεινών Επαγγελμάτων (ΒΑΕ)
+  https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-4
