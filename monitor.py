@@ -845,9 +845,51 @@ def deploy_cloudflare(token, account):
                      files={"manifest": (None, json.dumps(manifest)), "branch": (None, "main")}, timeout=180)
     if j.get("success"):
         print(f"🌐 Το site ενημερώθηκε: {base}")
+        dep_id = (j.get("result") or {}).get("id")
+        if dep_id:
+            with open(DEPLOY_ID_FILE, "w") as f:
+                f.write(dep_id + "\n")
         return True
     print(f"[!] Site: Cloudflare deploy — {cf_err(j)}")
     return False
+
+
+DEPLOY_ID_FILE = os.path.join(HERE, "last_deploy_id.txt")
+
+
+def cf_production_drift():
+    """True αν η ζωντανή (production) ανάπτυξη του Cloudflare Pages ΔΕΝ είναι αυτή που
+    ανέβασε τελευταία το GovWatch από το GitHub. Συμβαίνει όταν κάποιος κάνει
+    «Rollback» ή χειροκίνητο ανέβασμα (Direct Upload) στο Cloudflare: τότε το site
+    γυρίζει σε παλιό περιεχόμενο και, χωρίς αυτόν τον έλεγχο, μένει έτσι μέχρι την
+    επόμενη αλλαγή στον φάκελο site/ (12/12/2026: χάθηκαν έτσι οι διορθώσεις Α21/θέρμανσης).
+    Σε σφάλμα σύνδεσης επιστρέφει False, για να μη γίνονται άσκοπα ανεβάσματα."""
+    token, account = cf_config()
+    if not token:
+        return False
+    try:
+        if not account:
+            code, j = cf_req("GET", "/accounts", token)
+            account = (j.get("result") or [{}])[0].get("id") if j.get("success") else None
+            if not account:
+                return False
+        code, j = cf_req("GET", f"/accounts/{account}/pages/projects/{CF_PROJECT}", token)
+    except requests.RequestException:
+        return False
+    if not j.get("success"):
+        return False
+    live = (j.get("result") or {}).get("canonical_deployment") or {}
+    live_id = live.get("id")
+    if not live_id:
+        return False
+    ours = open(DEPLOY_ID_FILE).read().strip() if os.path.exists(DEPLOY_ID_FILE) else ""
+    if live_id == ours:
+        return False
+    trig = (live.get("deployment_trigger") or {}).get("type", "?")
+    print(f"[!] Site: η ζωντανή ανάπτυξη Cloudflare είναι {live_id[:8]} "
+          f"(δημιουργήθηκε {live.get('created_on', '?')}, τρόπος: {trig}) "
+          f"αντί για {ours[:8] or 'άγνωστη'} του GovWatch. Ξαναδημοσιεύω από το GitHub.")
+    return True
 
 
 def deploy():
@@ -899,6 +941,8 @@ def publish(force=False):
     digest_now = h.hexdigest()
     mark = os.path.join(HERE, "last_deploy.txt")
     last = open(mark).read().strip() if os.path.exists(mark) else ""
+    if not force and cf_production_drift():
+        force = True  # κάποιος άλλαξε το Cloudflare εκτός GitHub: επαναφορά της σωστής έκδοσης
     if digest_now == last and not force:
         return False
     tmark = os.path.join(HERE, "last_upload_time.txt")
