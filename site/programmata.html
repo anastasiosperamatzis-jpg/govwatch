@@ -426,6 +426,22 @@ footer.site .bottom { border-top: 1px solid rgba(255,255,255,.14); padding: 16px
 .toast { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); background: var(--navy); color: #fff; padding: 10px 16px; border-radius: 9px; font-weight: 600; z-index: 50; max-width: calc(100% - 32px); }
 
 /* ---------- Responsive ---------- */
+/* Κύριο μενού: 9 επιλογές (με «Οδηγοί Επιδομάτων») — πιο σφιχτό ώστε να χωράει σε μία γραμμή */
+@media (min-width: 1200px) {
+  nav.main { gap: 0; }
+  nav.main a { padding: 8px 6px; font-size: 14px; line-height: 1.25; }
+}
+/* Κάτω από 1200px το κύριο μενού δεν χωράει: εμφανίζεται το κουμπί «Μενού» (όπως στο κινητό) */
+@media (max-width: 1199px) {
+  nav.main { display: none; }
+  .menu-btn { display: inline-flex; }
+  .hdr-actions { margin-left: auto; }
+  .mobile-nav { display: block; border-top: 1px solid var(--line); background: var(--surface); }
+  .mobile-nav[hidden] { display: none; }
+  .mobile-nav nav { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 12px 0 16px; }
+  .mobile-nav a { padding: 11px 12px; border-radius: 8px; background: var(--bg); text-decoration: none; color: var(--navy); font-weight: 600; }
+  .mobile-nav a[aria-current="page"] { background: var(--blue-soft); color: var(--blue); }
+}
 @media (max-width: 1100px) {
   nav.main a { padding: 8px 7px; font-size: 14.5px; }
   .home-grid { grid-template-columns: minmax(0, 1fr) 320px; }
@@ -1580,8 +1596,8 @@ function setMeta({ title, desc, img, ld, noindex }) {
 /* ==========================================================
    Πλοήγηση με πραγματικά URLs (π.χ. /epidomata/epidoma-stegasis)
    ========================================================== */
-const NAV = [["/", "Αρχική"], ["/anakoinoseis", "Ανακοινώσεις"], ["/epidomata", "Επιδόματα"], ["/ekptoseis", "Εκπτώσεις & προνόμια"], ["/syntaxeis", "Συντάξεις"], ["/pliromes", "Πληρωμές"], ["/programmata", "Προγράμματα"], ["/syxnes-erotiseis", "Ερωτήσεις"]];
-const navHTML = () => NAV.map(([h, l]) => `<a href="${h}" data-link>${l}</a>`).join("");
+const NAV = [["/", "Αρχική"], ["/anakoinoseis", "Ανακοινώσεις"], ["/epidomata", "Επιδόματα"], ["https://epidomata-tora-odigoi.marinehaven2048.chatgpt.site/", "Οδηγοί Επιδομάτων", "ext"], ["/ekptoseis", "Εκπτώσεις & προνόμια"], ["/syntaxeis", "Συντάξεις"], ["/pliromes", "Πληρωμές"], ["/programmata", "Προγράμματα"], ["/syxnes-erotiseis", "Ερωτήσεις"]];
+const navHTML = () => NAV.map(([h, l, ext]) => ext ? `<a href="${h}" target="_blank" rel="noopener">${l}</a>` : `<a href="${h}" data-link>${l}</a>`).join("");
 document.getElementById("nav-main").innerHTML = navHTML();
 document.getElementById("nav-mobile").innerHTML = navHTML();
 
