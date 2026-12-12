@@ -107,7 +107,7 @@ function renderBenefitMain(b) {
       <p class="lede">${esc(b.sum || "")}</p>
       <p class="checked">Τελευταία ενημέρωση πληροφορίας: ${fmtNum(b.checked)}</p>
     </article>
-    ${b.faq ? `<section class="block faq-top"><h2>Γρήγορες απαντήσεις</h2>${b.faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}${b.faqSrc ? `<p class="checked">Πηγή: <a href="${esc(b.faqSrc)}" target="_blank" rel="noopener">${esc(b.faqSrcName || "επίσημη ανακοίνωση")}</a> · Ενημέρωση: ${fmtNum(b.checked)}</p>` : ""}</section>` : ""}
+    ${b.faq ? `<section class="block faq-top"><h2>Γρήγορες απαντήσεις</h2>${b.faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}${b.faqLink ? `<p><a class="btn official" href="${esc(b.faqLink[1])}" target="_blank" rel="noopener">${esc(b.faqLink[0])}</a></p>` : ""}${b.faqSrc ? `<p class="checked">Πηγή: <a href="${esc(b.faqSrc)}" target="_blank" rel="noopener">${esc(b.faqSrcName || "επίσημη ανακοίνωση")}</a> · Ενημέρωση: ${fmtNum(b.checked)}</p>` : ""}</section>` : ""}
     <section class="block"><h2>Τι είναι</h2><p>${esc(b.sum || "")} Αρμόδιος φορέας: ${esc(b.foreas || "")}.</p></section>
     <section class="block"><h2>Ποιοι είναι δικαιούχοι</h2>${
       dikaiouxoi.length
