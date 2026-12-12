@@ -33,7 +33,7 @@
 </script>
 <style>
 :root {
-  --bg: #f4f6f9;
+  --bg: #eef2f8;
   --surface: #ffffff;
   --tint: #eef3fa;
   --navy: #0d2b52;
@@ -66,11 +66,24 @@
   --r: 10px;
   --r-lg: 14px;
   --wrap: 1180px;
-  --shadow: 0 1px 2px rgba(13,43,82,.06), 0 4px 14px rgba(13,43,82,.05);
+  --shadow: 0 1px 2px rgba(13,43,82,.07), 0 10px 26px rgba(13,43,82,.09);
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 88px; }
-body { margin: 0; background: linear-gradient(180deg, #e8f0fb 0%, #eef3fa 260px, var(--bg) 560px); background-attachment: fixed; color: var(--ink); font: 400 16px/1.55 var(--sans); overflow-x: hidden; }
+body {
+  margin: 0;
+  color: var(--ink);
+  font: 400 16px/1.55 var(--sans);
+  overflow-x: hidden;
+  background-color: #e4eaf5;
+  background-image:
+    radial-gradient(1300px 780px at 92% -14%, rgba(26,102,224,.38), transparent 55%),
+    radial-gradient(1100px 720px at -14% 4%, rgba(13,43,82,.30), transparent 50%),
+    radial-gradient(900px 620px at 50% 108%, rgba(240,165,0,.16), transparent 55%),
+    linear-gradient(165deg, #dbe6f7 0%, #e9eff8 38%, #eef2f8 100%);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
 img { max-width: 100%; display: block; }
 a { color: var(--blue); text-underline-offset: 2px; }
 button, input, select { font: inherit; color: inherit; }
@@ -84,12 +97,19 @@ h3 { font-size: 18px; font-weight: 600; }
 p { margin: 0; }
 
 /* ---------- Header ---------- */
-.topbar { background: var(--navy); color: #c9d6e8; font-size: 13px; }
-.topbar .wrap { display: flex; gap: 16px; justify-content: space-between; align-items: center; min-height: 34px; }
-.topbar a { color: #fff; text-decoration: none; font-weight: 600; }
-.topbar .trust-mini { display: flex; align-items: center; gap: 6px; }
-.topbar svg { width: 14px; height: 14px; stroke: #7fb0ff; fill: none; stroke-width: 2.4; }
-header.site { background: rgba(255,255,255,.72); backdrop-filter: blur(12px) saturate(160%); -webkit-backdrop-filter: blur(12px) saturate(160%); border-bottom: 1px solid rgba(221,228,237,.65); position: sticky; top: 0; z-index: 30; }
+.topbar { background: var(--navy); color: #c9d6e8; font-size: 13px; overflow: hidden; }
+.tb-run { display: flex; width: max-content; animation: tbRun 42s linear infinite; }
+.tb-run:hover { animation-play-state: paused; }
+.tb-set { display: flex; align-items: center; min-height: 34px; flex: 0 0 auto; }
+.tb-i { display: inline-flex; align-items: center; gap: 7px; padding: 0 15px; white-space: nowrap; }
+.tb-dot { width: 4px; height: 4px; border-radius: 50%; background: rgba(127,176,255,.45); flex: 0 0 auto; }
+.topbar a.tb-soc { color: #fff; text-decoration: none; font-weight: 700; transition: color .2s; }
+.topbar a.tb-soc:hover { color: #7fb0ff; }
+.topbar svg { width: 14px; height: 14px; stroke: #7fb0ff; fill: none; stroke-width: 2.4; flex: 0 0 auto; }
+.topbar a.tb-soc svg { width: 15px; height: 15px; stroke: none; fill: currentColor; }
+@keyframes tbRun { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .tb-run { animation: none; } }
+header.site { background: rgba(255,255,255,.86); backdrop-filter: saturate(160%) blur(10px); -webkit-backdrop-filter: saturate(160%) blur(10px); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 30; }
 header.site .wrap { display: flex; align-items: center; gap: 20px; min-height: 68px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); flex-shrink: 0; }
 .brand .mark { width: 38px; height: 38px; border-radius: 9px; background: var(--navy); color: #fff; display: flex; align-items: center; justify-content: center; font: 700 15px/1 var(--serif); white-space: nowrap; }
@@ -151,7 +171,7 @@ main { padding-bottom: 56px; }
 .empty { padding: 22px; border: 1.5px dashed var(--line); border-radius: var(--r); color: var(--muted); background: var(--surface); }
 
 /* ---------- Hero ---------- */
-.hero { margin-top: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); overflow: hidden; box-shadow: var(--shadow); }
+.hero { margin-top: 24px; background: linear-gradient(155deg, #ffffff 0%, #ffffff 55%, var(--blue-soft) 100%); border: 1px solid var(--line); border-radius: var(--r-lg); display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); overflow: hidden; box-shadow: 0 1px 2px rgba(13,43,82,.08), 0 18px 40px rgba(13,43,82,.12); }
 .hero-text { padding: 40px 40px 34px; }
 .hero h1 { max-width: 19ch; }
 .hero .lede { margin-top: 12px; }
@@ -176,6 +196,27 @@ main { padding-bottom: 56px; }
 .trust { margin-top: 16px; display: flex; gap: 12px; align-items: flex-start; background: var(--ok-soft); border: 1px solid #bfe3cc; color: #1b4d32; border-radius: var(--r); padding: 12px 16px; font-size: 14.5px; }
 .trust svg { width: 20px; height: 20px; flex-shrink: 0; stroke: var(--ok); fill: none; stroke-width: 2.2; margin-top: 1px; }
 .trust small { display: block; color: #3d6b52; margin-top: 2px; font-size: 13px; }
+
+/* ---------- Βρες Βοήθεια Κοντά σου — Banner ---------- */
+.help-banner { margin-top: 20px; position: relative; border-radius: var(--r-lg); overflow: hidden; background: linear-gradient(135deg, #0d2b52 0%, #155ec4 52%, #0c8599 100%); box-shadow: 0 1px 2px rgba(13,43,82,.08), 0 18px 40px rgba(13,43,82,.2); isolation: isolate; }
+.help-banner::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(650px 420px at 88% -12%, rgba(255,255,255,.16), transparent 60%), radial-gradient(520px 380px at -6% 112%, rgba(240,165,0,.28), transparent 55%); }
+.help-banner .in { padding: 34px 40px; display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 28px; align-items: center; }
+.help-banner .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 800; letter-spacing: .07em; color: #ffe8a3; text-transform: uppercase; }
+.help-banner h2 { color: #fff; font-size: clamp(23px, 3.1vw, 32px); margin-top: 10px; max-width: 22ch; font-weight: 700; }
+.help-banner p { color: #dce8fb; font-size: 15.5px; margin-top: 10px; max-width: 54ch; line-height: 1.55; }
+.help-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.help-pills span { background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.3); color: #fff; font-weight: 700; font-size: 13px; padding: 6px 13px; border-radius: 999px; }
+.help-cta { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.help-cta .btn { background: #fff; color: var(--navy); border-color: #fff; font-size: 15.5px; font-weight: 800; padding: 0 26px; min-height: 52px; box-shadow: 0 10px 24px rgba(0,0,0,.2); white-space: nowrap; }
+.help-cta .btn:hover { background: #ffe8a3; border-color: #ffe8a3; }
+.help-cta small { color: #cfe0fb; font-size: 12.5px; font-weight: 700; text-align: center; }
+.help-badge { display: inline-block; margin-top: 12px; background: #fff; color: #14532d; border-radius: 12px; padding: 9px 15px; font-size: 14.5px; font-weight: 600; line-height: 1.4; box-shadow: 0 6px 16px rgba(0,0,0,.16); }
+.help-badge b { font-size: 16.5px; font-weight: 800; color: #157347; }
+@media (max-width: 760px) {
+  .help-banner .in { grid-template-columns: minmax(0,1fr); padding: 26px 22px; }
+  .help-cta { align-items: flex-start; }
+  .help-cta .btn { width: 100%; }
+}
 
 /* ---------- FAQ ---------- */
 .faq { display: grid; gap: 10px; max-width: 820px; margin-top: 18px; }
@@ -427,12 +468,12 @@ footer.site .bottom { border-top: 1px solid rgba(255,255,255,.14); padding: 16px
 
 /* ---------- Responsive ---------- */
 /* Κύριο μενού: 9 επιλογές (με «Οδηγοί Επιδομάτων») — πιο σφιχτό ώστε να χωράει σε μία γραμμή */
-@media (min-width: 1200px) {
+@media (min-width: 1640px) {
   nav.main { gap: 0; }
   nav.main a { padding: 8px 6px; font-size: 14px; line-height: 1.25; }
 }
-/* Κάτω από 1200px το κύριο μενού δεν χωράει: εμφανίζεται το κουμπί «Μενού» (όπως στο κινητό) */
-@media (max-width: 1199px) {
+/* Κάτω από 1640px το κύριο μενού δεν χωράει: εμφανίζεται το κουμπί «Μενού» (όπως στο κινητό) */
+@media (max-width: 1639px) {
   nav.main { display: none; }
   .menu-btn { display: inline-flex; }
   .hdr-actions { margin-left: auto; }
@@ -513,20 +554,198 @@ footer.site .bottom { border-top: 1px solid rgba(255,255,255,.14); padding: 16px
   footer.site .cols { gap: 22px; }
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+
+/* ═══════════════════════════════════════════════
+   CUSTOM BANNERS — epidomatatora.gr ads
+   ═══════════════════════════════════════════════ */
+.ads-section { margin-top: 44px; }
+.ads-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 18px;
+}
+/* Shared card shell */
+.ca { border-radius: 16px; overflow: hidden; box-shadow: 0 4px 24px rgba(13,43,82,.13); border: 1px solid var(--line); background: var(--surface); }
+
+/* Photo zone */
+.ca-ph { position: relative; height: 220px; overflow: hidden; }
+.ca-ph img { width:100%; height:100%; object-fit:cover; object-position:center top; display:block; }
+
+/* Navy overlay on photo */
+.ca-ph::before { content:''; position:absolute; inset:0; z-index:1; }
+.ca.efapax .ca-ph::before { background:linear-gradient(110deg,rgba(15,37,80,.85) 0%,rgba(15,37,80,.55) 45%,rgba(15,37,80,.1) 100%); }
+.ca.pharmakeia .ca-ph::before { background:linear-gradient(135deg,rgba(13,110,63,.6) 0%,rgba(13,110,63,.2) 60%,transparent 100%); }
+.ca.logistiko .ca-ph::before { background:linear-gradient(135deg,rgba(10,18,45,.75) 0%,rgba(10,18,45,.4) 55%,transparent 100%); }
+.ca.prosfora .ca-ph::before { background:linear-gradient(135deg,rgba(13,31,78,.8) 0%,rgba(13,31,78,.5) 55%,rgba(13,31,78,.15) 100%); }
+.ca.kfarm .ca-ph::before { background:linear-gradient(110deg,rgba(13,74,42,.82) 0%,rgba(13,74,42,.55) 45%,rgba(13,74,42,.1) 100%); }
+
+/* Overlay text on photo */
+.ca-info { position:absolute; inset:0; z-index:2; padding:14px; display:flex; flex-direction:column; justify-content:space-between; }
+.ca-title-main { font-size:1.35rem; font-weight:900; color:#fff; text-transform:uppercase; line-height:.95; text-shadow:0 2px 10px rgba(0,0,0,.5); }
+.ca-title-acc { font-size:1.35rem; font-weight:900; text-transform:uppercase; line-height:.95; text-shadow:0 2px 10px rgba(0,0,0,.5); }
+.ca.efapax .ca-title-acc { color:#f5c518; }
+.ca.pharmakeia .ca-title-acc { color:#4ade80; }
+.ca.logistiko .ca-title-acc { color:#93c5fd; }
+.ca.prosfora .ca-title-acc { color:#fc8f8f; }
+.ca.kfarm .ca-title-acc { color:#4ade80; }
+.ca-sub { font-size:.7rem; font-weight:700; color:rgba(255,255,255,.8); text-transform:uppercase; letter-spacing:.05em; margin-top:6px; text-shadow:0 1px 4px rgba(0,0,0,.6); }
+/* Service chips on photo */
+.ca-chips-ph { display:flex; flex-wrap:wrap; gap:5px; }
+.ca-chip-ph { background:rgba(255,255,255,.9); border-radius:99px; padding:3px 10px; font-size:.65rem; font-weight:800; color:#0d2b52; }
+
+/* Wave footer */
+.ca-wave { display:flex; align-items:center; gap:10px; padding:11px 14px; position:relative; }
+.ca.efapax .ca-wave { background:#0f2550; }
+.ca.pharmakeia .ca-wave { background:#0d6e3f; }
+.ca.logistiko .ca-wave { background:#0a1228; }
+.ca.prosfora .ca-wave { background:#0d1f4e; }
+.ca.kfarm .ca-wave { background:#0d4a2a; }
+.ca-wave::before { content:''; position:absolute; top:-13px; left:0; right:0; height:26px; clip-path:ellipse(55% 100% at 50% 100%); }
+.ca.efapax .ca-wave::before { background:#0f2550; }
+.ca.pharmakeia .ca-wave::before { background:#0d6e3f; }
+.ca.logistiko .ca-wave::before { background:#0a1228; }
+.ca.prosfora .ca-wave::before { background:#0d1f4e; }
+.ca.kfarm .ca-wave::before { background:#0d4a2a; }
+.ca-wave-icon { font-size:2rem; flex-shrink:0; animation:caIconPulse 2.5s ease-in-out infinite; }
+@keyframes caIconPulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.1)} }
+.ca-wave-t { font-size:1rem; font-weight:900; color:#fff; text-transform:uppercase; letter-spacing:.02em; line-height:1; }
+.ca-wave-s { font-size:.65rem; font-weight:600; color:rgba(255,255,255,.6); text-transform:uppercase; letter-spacing:.04em; margin-top:2px; }
+
+/* Scrolling ticker */
+.ca-ticker-w { overflow:hidden; padding:6px 0; }
+.ca.efapax .ca-ticker-w { background:#0a1e42; }
+.ca.pharmakeia .ca-ticker-w { background:#0a5530; }
+.ca.logistiko .ca-ticker-w { background:#06101f; }
+.ca.prosfora .ca-ticker-w { background:#091640; }
+.ca.kfarm .ca-ticker-w { background:#073320; }
+.ca-ticker { white-space:nowrap; display:inline-block; animation:caTicker 14s linear infinite; color:rgba(255,255,255,.85); font-size:.71rem; font-weight:700; }
+@keyframes caTicker { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+
+/* Card body */
+.ca-body { padding:12px 14px 14px; }
+.ca-name { font-size:.95rem; font-weight:800; margin-bottom:4px; }
+.ca-desc { font-size:.8rem; color:var(--muted); line-height:1.45; margin-bottom:10px; }
+.ca-cta { display:block; text-align:center; color:#fff; font-size:.82rem; font-weight:800; padding:10px; border-radius:9px; text-decoration:none; transition:filter .2s,transform .15s; }
+.ca-cta:hover { filter:brightness(1.1); transform:translateY(-2px); }
+.ca.efapax .ca-cta { background:linear-gradient(90deg,#0f2550,#1a3a7a); box-shadow:0 4px 12px rgba(15,37,80,.35); }
+.ca.pharmakeia .ca-cta { background:linear-gradient(90deg,#0d6e3f,#15a85e); box-shadow:0 4px 12px rgba(13,110,63,.35); }
+.ca.logistiko .ca-cta { background:linear-gradient(90deg,#0a1228,#15305a); box-shadow:0 4px 12px rgba(10,18,40,.35); }
+.ca.prosfora .ca-cta { background:linear-gradient(90deg,#c0392b,#e63946); box-shadow:0 4px 12px rgba(192,57,43,.35); }
+.ca.kfarm .ca-cta { background:linear-gradient(90deg,#0d4a2a,#16803c); box-shadow:0 4px 12px rgba(13,74,42,.35); }
+
+/* Label */
+.ca-ad-lbl { font-size:.62rem; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px; }
+
+@media (max-width: 600px) {
+  .ads-grid { grid-template-columns: 1fr; }
+}
+
+/* ═══════════════════════════════════════════════
+   SKIN BANNERS — full-height left/right margins
+   Visible only on viewports ≥ 1380px
+   ═══════════════════════════════════════════════ */
+.skin-wrap { display: none; }
+@media (min-width: 1380px) {
+  .skin-wrap {
+    display: block;
+    position: fixed;
+    top: 105px; left: 0;
+    width: 100vw; height: calc(100vh - 105px);
+    z-index: 5;
+    pointer-events: none;
+  }
+  .skin-l, .skin-r {
+    position: absolute;
+    top: 0; height: 100%;
+    width: calc((100vw - 1180px) / 2 - 4px);
+    overflow: hidden;
+    pointer-events: all;
+  }
+  .skin-l { left: 0; }
+  .skin-r { right: 0; }
+}
+.skin-a {
+  display: block;
+  width: 100%; height: 100%;
+  position: relative;
+  text-decoration: none;
+  overflow: hidden;
+}
+.skin-a img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+.skin-a::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,.25) 0%, transparent 25%, transparent 60%, rgba(0,0,0,.65) 100%);
+}
+.skin-diaf {
+  position: absolute; top: 6px; left: 0; right: 0;
+  text-align: center; z-index: 2;
+  font-size: .5rem; font-weight: 700;
+  color: rgba(255,255,255,.45); text-transform: uppercase; letter-spacing: .05em;
+}
+.skin-lbl {
+  position: absolute; bottom: 24px;
+  left: 0; right: 0; z-index: 2;
+  text-align: center; padding: 0 6px;
+}
+.skin-lbl-main {
+  display: block; font-size: .9rem; font-weight: 900;
+  color: #fff; text-transform: uppercase;
+  text-shadow: 0 2px 10px rgba(0,0,0,.8);
+  line-height: 1.15;
+}
+.skin-l .skin-a img { object-position: 35% top; }
+.skin-lbl-sub {
+  display: block; font-size: .6rem; font-weight: 600;
+  color: rgba(255,255,255,.7); text-transform: uppercase;
+  letter-spacing: .05em; margin-top: 4px;
+  text-shadow: 0 1px 6px rgba(0,0,0,.8);
+}
+
 </style>
-<!-- Στατιστικά επισκεπτών (GoatCounter, χωρίς cookies) -->
-<script data-goatcounter="https://greekmaster79.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<style id="cls-fix">#app:empty{min-height:100vh}</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9775334253241160" crossorigin="anonymous"></script>
+<style id="top-banner-css">.top-banner{position:relative}.banner-sound{position:absolute;top:12px;right:12px;z-index:2;border:0;border-radius:999px;padding:8px 14px;background:rgba(11,23,48,.82);color:#fff;font:600 14px/1 system-ui,sans-serif;cursor:pointer}.banner-sound:focus-visible{outline:3px solid #ffd27a;outline-offset:2px}.brand-logo{display:block;height:44px;width:auto;aspect-ratio:440/252;border-radius:8px;background:#000;flex-shrink:0}.brand small{max-width:300px}@media (max-width:600px){.brand-logo{height:36px}.brand small{max-width:170px;font-size:10.5px}.banner-sound{font-size:12px;padding:6px 10px;top:8px;right:8px}}.top-banner{margin:14px 0 18px}.top-banner video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;background:#0b1730;object-fit:cover}</style>
 </head>
 <body>
+<!-- ══ SKIN BANNERS (full-height margins, wide screens only) ══ -->
+<div class="skin-wrap">
+  <div class="skin-l">
+    <a href="https://epidomatatora.gr/#efapax" class="skin-a" target="_blank" rel="noopener">
+      <img src="img/ad-efapax.jpg" alt="Εφάπαξ Δημοσίου">
+      <span class="skin-diaf">ΔΙΑΦΗΜΙΣΗ</span>
+      <div class="skin-lbl">
+        <span class="skin-lbl-main">ΕΦΑΠΑΞ<br>ΔΗΜΟΣΙΟΥ</span>
+        <span class="skin-lbl-sub">epidomatatora.gr</span>
+      </div>
+    </a>
+  </div>
+  <div class="skin-r">
+    <a href="https://epidomatatora.gr/#kfarm" class="skin-a" target="_blank" rel="noopener">
+      <img src="img/ad-farmakeio.jpg" alt="Κοινωνικό Φαρμακείο Πειραιά">
+      <span class="skin-diaf">ΔΙΑΦΗΜΙΣΗ</span>
+      <div class="skin-lbl">
+        <span class="skin-lbl-main">ΚΟΙ.<br>ΦΑΡΜΑΚΕΙΟ</span>
+        <span class="skin-lbl-sub">Πειραιάς</span>
+      </div>
+    </a>
+  </div>
+</div>
 <a class="sr" href="#app">Μετάβαση στο περιεχόμενο</a>
-<div class="topbar"><div class="wrap">
-  <span class="trust-mini"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Ενημέρωση από επίσημες πηγές</span></span>
-  <span class="hide-sm" id="today"></span>
-  <a href="https://www.tiktok.com/@greekmaster79" target="_blank" rel="noopener">TikTok</a>
-</div></div>
+<div class="topbar">
+  <div class="tb-run">
+    <div class="tb-set"><span class="tb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Ενημέρωση από επίσημες πηγές</span><span class="tb-dot"></span><span class="tb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg><span class="tb-today"></span></span><span class="tb-dot"></span><a class="tb-i tb-soc" href="https://www.tiktok.com/@greekmaster79" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>TikTok</a><span class="tb-dot"></span><a class="tb-i tb-soc" href="https://www.facebook.com/anastasios.peramatzis/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg>Facebook</a><span class="tb-dot"></span><span class="tb-i">Επιδόματα, πληρωμές και συντάξεις σε ένα σημείο</span><span class="tb-dot"></span></div>
+    <div class="tb-set" aria-hidden="true"><span class="tb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Ενημέρωση από επίσημες πηγές</span><span class="tb-dot"></span><span class="tb-i"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg><span class="tb-today"></span></span><span class="tb-dot"></span><a class="tb-i tb-soc" href="https://www.tiktok.com/@greekmaster79" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>TikTok</a><span class="tb-dot"></span><a class="tb-i tb-soc" href="https://www.facebook.com/anastasios.peramatzis/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg>Facebook</a><span class="tb-dot"></span><span class="tb-i">Επιδόματα, πληρωμές και συντάξεις σε ένα σημείο</span><span class="tb-dot"></span></div>
+  </div>
+</div>
 <header class="site">
   <div class="wrap">
-    <a class="brand" href="/" data-link aria-label="Επιδόματα Τώρα, αρχική σελίδα"><span class="mark" aria-hidden="true">€<i>Τ</i></span><span><b>ΕΠΙΔΟΜΑΤΑ ΤΩΡΑ</b><small>Επιδόματα, πληρωμές, συντάξεις</small></span></a>
+    <a class="brand" href="/" data-link aria-label="Επιδόματα Τώρα, αρχική σελίδα"><video class="brand-logo" autoplay muted loop playsinline preload="auto" poster="/img/logo-poster.jpg" width="440" height="252" aria-hidden="true"><source src="/img/logo.webm" type="video/webm"><source src="/img/logo.mp4" type="video/mp4"></video><span><b>ΕΠΙΔΟΜΑΤΑ ΤΩΡΑ</b><small>Η καθημερινή σας ενημέρωση για επιδόματα, πληρωμές και αιτήσεις</small></span></a>
     <nav class="main" aria-label="Κύριο μενού" id="nav-main"></nav>
     <div class="hdr-actions">
       <button class="icon-btn search-btn" type="button" id="search-toggle" aria-expanded="false" aria-controls="searchbar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="lbl">Αναζήτηση</span></button>
@@ -564,6 +783,9 @@ footer.site .bottom { border-top: 1px solid rgba(255,255,255,.14); padding: 16px
     </section>
     <p class="note">Δεν κάνουμε αιτήσεις για λογαριασμό σας και δεν ζητάμε ποτέ κωδικούς Taxisnet, ΑΜΚΑ ή στοιχεία κάρτας.</p>
   </div></main>
+<!-- SEO-ARTHRA -->
+<section id="arthra" aria-labelledby="arthra-h" style="padding:8px 0 28px;scroll-margin-top:96px"><div class="wrap"><h2 id="arthra-h" style="margin:0 0 12px">Άρθρα</h2><ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px"><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/anakoinosi-typoy-ypoyrgeion-ethnikis-oikonomias-kai-oikonomikon-kai">Ανακοίνωση Τύπου Υπουργείων Εθνικής Οικονομίας και Οικονομικών και Κοινωνικής Συνοχής και Οικογένειας</a></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/domna-michailidoy-mesa-ston-noemvrio-i-deyteri-dosi-gia-tin">Δόμνα Μιχαηλίδου: «Μέσα στον Νοέμβριο η δεύτερη δόση για την “Προσβασιμότητα” – Το πρόγραμμα γίνεται μόνιμο –</a></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/domna-michailidoy-stis-14-oktovrioy-anoigei-i-platforma-gia-ti">Δόμνα Μιχαηλίδου: «Στις 14 Οκτωβρίου ανοίγει η πλατφόρμα για τη Μετεγκατάσταση με ενίσχυση 10.000 ευρώ – Μέσα</a></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/apo-7-oktovrioy-i-anadianomi-sto-programma-dorean-parochis-vivlion-toy">Από 7 Οκτωβρίου η αναδιανομή στο πρόγραμμα δωρεάν παροχής βιβλίων του ΛΑΕ/ΟΠΕΚΑ - ΟΠΕΚΑ</a></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/katavoli-tis-sympliromatikis-pliromis-epidomatos-paidioy-a21-ypovoli">Καταβολή της συμπληρωματικής πληρωμής επιδόματος παιδιού (Α21) – Υποβολή νέων αιτήσεων - ΟΠΕΚΑ</a></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/enarxi-ypovolis-aitiseon-gia-to-programma-dimografikis-anaptyxis">Έναρξη υποβολής αιτήσεων για το Πρόγραμμα Δημογραφικής Ανάπτυξης – Επέκταση του Προγράμματος - ΟΠΕΚΑ</a></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/domna-michailidoy-prin-ta-christoygenna-to-proto-voucher-episitistikis">Δόμνα Μιχαηλίδου: «Πριν τα Χριστούγεννα το πρώτο voucher επισιτιστικής βοήθειας – Στόχος να φτάσει τα 1.000</a></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/o-chartis-ton-pliromon-apo-e-efka-dypa-gia-tin-periodo-19-oktovrioy">Ο «χάρτης» των πληρωμών από e-ΕΦΚΑ, ΔΥΠΑ για την περίοδο 19 Οκτωβρίου έως 23 Οκτωβρίου - Υπουργείο Εργασίας</a></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/deyteri-katavoli-chrimatikoy-voithimatos-lae-opeka-7-aygoystoy-2026">Δεύτερη καταβολή χρηματικού βοηθήματος ΛΑΕ‑ΟΠΕΚΑ 7 Αυγούστου 2026</a></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/ayli-psifiaki-karta-achaia-pass-2026-2027-chrimatodotisi-680-000">Άυλη Ψηφιακή Κάρτα Achaia Pass 2026-2027: Χρηματοδότηση 680.000 €</a></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/katanomi-97-845-000-eyro-se-ota-gia-apokatastasi-fysikon-katastrofon">Κατανομή 97.845.000 ευρώ σε ΟΤΑ για αποκατάσταση φυσικών καταστροφών</a></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/epidoma-thermansis-2026-2027-ayxisi-30-eos-1-560-pote-oi-aitiseis" style="color:var(--ink,#14202e);text-decoration:none;font-weight:700;display:block">Επίδομα θέρμανσης 2026-2027: Αύξηση 30%, έως 1.560€, πότε οι αιτήσεις</a><span style="color:var(--muted,#56657a);font-size:13px">15/10/2026</span></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/ypotrofia-opeka-1-000-gia-panelladikes-2026-paratasi-aitiseon-eos-16-n" style="color:var(--ink,#14202e);text-decoration:none;font-weight:700;display:block">Υποτροφία ΟΠΕΚΑ 1.000€ για Πανελλαδικές 2026: Παράταση αιτήσεων έως 16 Νοεμβρίου</a><span style="color:var(--muted,#56657a);font-size:13px">15/10/2026</span></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/vreis-voitheia-konta-sou" style="color:var(--ink,#14202e);text-decoration:none;font-weight:700;display:block">Βρες Βοήθεια Κοντά σου – Κοινωνικές δομές σε 66 δήμους Αττικής</a><span style="color:var(--muted,#56657a);font-size:13px">6/10/2026</span></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/epidoma-a21-oktovrios-2026" style="color:var(--ink,#14202e);text-decoration:none;font-weight:700;display:block">Επίδομα Παιδιού Α21: Άνοιξε η πλατφόρμα – Έκτακτη πληρωμή 9 Οκτωβρίου</a><span style="color:var(--muted,#56657a);font-size:13px">5/10/2026</span></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/syntakseis-noemvriou-2026" style="color:var(--ink,#14202e);text-decoration:none;font-weight:700;display:block">Συντάξεις Νοεμβρίου 2026: Πότε μπαίνουν τα χρήματα λόγω 28ης Οκτωβρίου</a><span style="color:var(--muted,#56657a);font-size:13px">5/10/2026</span></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/ensima-prin-1993-syntaxi" style="color:var(--ink,#14202e);text-decoration:none;font-weight:700;display:block">Συντάξεις: Έχει σημασία η πρώτη ασφάλιση πριν από το 1993 – Τι ισχύει πραγματικά</a><span style="color:var(--muted,#56657a);font-size:13px">5/10/2026</span></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/proypologismos-2027-proschedio" style="color:var(--ink,#14202e);text-decoration:none;font-weight:700;display:block">Κατατέθηκε στη Βουλή το Προσχέδιο Κρατικού Προϋπολογισμού 2027</a><span style="color:var(--muted,#56657a);font-size:13px">5/10/2026</span></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/paideias-apostasi-ekpaideutikon-stereaa" style="color:var(--ink,#14202e);text-decoration:none;font-weight:700;display:block">Υπ. Παιδείας: Αιτήσεις απόσπασης εκπαιδευτικών ως Συντονιστών Εκπαίδευσης Προσφύγων στα Οινόφυτα</a><span style="color:var(--muted,#56657a);font-size:13px">5/10/2026</span></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/dypa-jobready-kerkyra" style="color:var(--ink,#14202e);text-decoration:none;font-weight:700;display:block">ΔΥΠΑ: Δωρεάν εργαστήρια JobReady στην Κέρκυρα – 16 Οκτωβρίου 2026</a><span style="color:var(--muted,#56657a);font-size:13px">5/10/2026</span></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/dypa-mitroo-ekpaideutikon-paratasi" style="color:var(--ink,#14202e);text-decoration:none;font-weight:700;display:block">ΔΥΠΑ: Παράταση αιτήσεων Μητρώου Εκπαιδευτικών – 13η Συμπληρωματική Πρόσκληση</a><span style="color:var(--muted,#56657a);font-size:13px">5/10/2026</span></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/ekptoseis-anergon-2026" style="color:var(--ink,#14202e);text-decoration:none;font-weight:700;display:block">Εκπτώσεις Ανέργων 2026: Όλα τα Μαγαζιά με Κάρτα ΔΥΠΑ</a><span style="color:var(--muted,#56657a);font-size:13px">5/10/2026</span></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/sygkrisi-timon-reymatos-oktovrios-2026" style="color:var(--ink,#14202e);text-decoration:none;font-weight:700;display:block">Σύγκριση Τιμών Ρεύματος Οκτωβρίου 2026</a><span style="color:var(--muted,#56657a);font-size:13px">5/10/2026</span></li><li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/epochiako-epidoma-2026" style="color:var(--ink,#14202e);text-decoration:none;font-weight:700;display:block">Εποχιακό Επίδομα 2026</a><span style="color:var(--muted,#56657a);font-size:13px">2/10/2026</span></li></ul></div></section>
+<!-- /SEO-ARTHRA -->
 
 <footer class="site">
   <div class="wrap">
@@ -578,18 +800,24 @@ footer.site .bottom { border-top: 1px solid rgba(255,255,255,.14); padding: 16px
         <li><a href="/syntaxeis" data-link>Συντάξεις</a></li>
         <li><a href="/anakoinoseis" data-link>Ανακοινώσεις</a></li>
         <li><a href="/programmata" data-link>Προγράμματα</a></li>
-         <li><a href="/ekptoseis" data-link>Εκπτώσεις & προνόμια</a></li>
+        <li><a href="/ekptoseis" data-link>Εκπτώσεις & προνόμια</a></li>
+        <li><a href="/vreis-voitheia-konta-sou" data-link>🆘 Βρες Βοήθεια Κοντά σου</a></li>
       </ul></div>
       <div><h4>Αξιοπιστία</h4><ul>
         <li><a href="/syxnes-erotiseis" data-link>Συχνές ερωτήσεις</a></li>
         <li><a href="/piges" data-link>Επίσημες πηγές</a></li>
         <li><a href="/sxetika" data-link>Σχετικά</a></li>
         <li><a href="/diafimisi" data-link>Διαφημιστείτε εδώ</a></li>
+        <li><a href="/epikoinonia">Επικοινωνία</a></li>
+        <li><a href="/syntaktiki-politiki">Συντακτική πολιτική</a></li>
+        <li><a href="/politiki-diorthoseon">Πολιτική διορθώσεων</a></li>
         <li><a href="mailto:info@epidomatatora.gr">info@epidomatatora.gr</a></li>
       </ul></div>
       <div><h4>Νομικά</h4><ul>
         <li><a href="/aporrito" data-link>Πολιτική απορρήτου</a></li>
         <li><a href="/oroi" data-link>Όροι χρήσης</a></li>
+        <li><a href="/cookies">Cookies</a></li>
+        <li><a href="/apopoiisi">Αποποίηση ευθύνης</a></li>
       </ul></div>
     </div>
     <div class="bottom"><span>© <span id="year"></span> Επιδόματα Τώρα</span><span>Φωτογραφίες: Unsplash</span></div>
@@ -780,7 +1008,7 @@ const CATS = {
   energeia: { label: "Ενέργεια", emo: "⚡", desc: "Ρεύμα, τιμολόγια, επιδοτήσεις", img: "heating" },
   genika: { label: "Γενικά", emo: "📌", desc: "", img: "online" }
 };
-const HOME_CATS = ["oikogeneia", "stegasi", "syntaxeis", "ergasia", "thermansi", "pliromes", "programmata", "anakoinoseis"];
+const HOME_CATS = ["oikogeneia", "stegasi", "syntaxeis", "ergasia", "thermansi", "pliromes", "programmata", "anakoinoseis", "paroxes", "forologia", "energeia"];
 
 /* Φωτογραφίες (Unsplash, ελεύθερη χρήση). Φορτώνονται σε σωστό μέγεθος και με lazy loading. */
 const PHOTOS = {
@@ -1060,6 +1288,7 @@ function viewHome() {
     : EPIDOMATA.map(b => ({ b, d: nextDateOf(b) })).sort((x, y) => x.d - y.d).slice(0, 3).map(x => x.b);
   const programs = EPIDOMATA.filter(b => b.eidos === "Πρόγραμμα").slice(0, 3);
   app.innerHTML = `<div class="wrap">
+    <section class="top-banner" aria-label="Επιδόματα Τώρα: πληρωμές και επιδόματα κάθε μέρα από επίσημες πηγές"><video autoplay muted loop playsinline preload="auto" poster="/img/banner-poster.jpg" width="1280" height="720" aria-hidden="true"><source src="/img/banner-v2.mp4" type="video/mp4"></video><button class="banner-sound" type="button" aria-pressed="false" onclick="var v=this.parentNode.querySelector('video');v.muted=!v.muted;if(!v.muted){v.play();}this.textContent=v.muted?'🔇 Ενεργοποίηση ήχου':'🔊 Σίγαση';this.setAttribute('aria-pressed',String(!v.muted));">🔇 Ενεργοποίηση ήχου</button></section>
     <section class="hero" aria-labelledby="hero-h">
       <div class="hero-text">
         <h1 id="hero-h">Επιδόματα, πληρωμές και προγράμματα σε ένα σημείο.</h1>
@@ -1078,6 +1307,22 @@ function viewHome() {
       </div>
       <div class="hero-side">${photo("hero", 480, 420, { eager: true, sizes: "(max-width: 960px) 100vw, 440px" })}${nextTicket()}</div>
     </section>
+
+    <section class="help-banner" aria-labelledby="help-h">
+      <div class="in">
+        <div>
+          <span class="eyebrow">🆘 ΝΕΟ ΕΡΓΑΛΕΙΟ</span>
+          <h2 id="help-h">Ψάχνεις Βοήθεια Κοντά σου;</h2>
+          <div class="help-badge"><b>✓ 313 ελεγμένες δομές</b> σε 66 δήμους της Αττικής · επίσημη πηγή και ημερομηνία ελέγχου σε κάθε μία</div>
+          <p>Βρες δωρεάν κοινωνικές δομές στην περιοχή σου — τρόφιμα, φάρμακα, ρούχα, φροντίδα ηλικιωμένων, στέγαση και άλλα.</p>
+          <div class="help-pills"><span>🍞 Τρόφιμα</span><span>💊 Φάρμακα</span><span>👕 Ρούχα</span><span>👵 Ηλικιωμένοι</span><span>🛏️ Στέγαση</span></div>
+        </div>
+        <div class="help-cta">
+          <a class="btn" href="/vreis-voitheia-konta-sou.html">ΒΡΕΣ ΒΟΗΘΕΙΑ ΤΩΡΑ →</a>
+        </div>
+      </div>
+    </section>
+
     ${tops.length ? `<section class="section" aria-labelledby="top-h">
       ${secHead("ΣΗΜΑΝΤΙΚΟ ΤΩΡΑ", "Τα θέματα που πρέπει να ξέρετε αυτές τις μέρες.", null, "top-h")}
       <div class="ann-list">${tops.map(a => annItem(a, { featured: true })).join("")}</div>
@@ -1110,6 +1355,79 @@ function viewHome() {
     <section class="section" aria-labelledby="pop-h">
       ${secHead(popular.length ? "ΔΗΜΟΦΙΛΗ ΑΥΤΗ ΤΗ ΣΤΙΓΜΗ" : "ΣΤΗΝ ΕΠΙΚΑΙΡΟΤΗΤΑ", popular.length ? "Τα θέματα που διαβάζετε περισσότερο αυτές τις ημέρες." : "Τα θέματα με την πιο κοντινή πληρωμή ή προθεσμία.", ["/epidomata", "Όλα τα επιδόματα"], "pop-h")}
       <div class="cards">${topical.map(card).join("")}</div>
+    </section>
+
+
+    <section class="section ads-section" aria-label="Χρήσιμες Υπηρεσίες & Διαφημίσεις">
+      ${secHead("ΧΡΗΣΙΜΕΣ ΥΠΗΡΕΣΙΕΣ", "Οργανισμοί και υπηρεσίες που μπορεί να χρειαστείτε.")}
+      <div class="ads-grid">
+
+        <!-- ΕΦΑΠΑΞ ΔΗΜΟΣΙΟΥ -->
+        <div class="ca efapax">
+          <div class="ca-ph"><img src="img/ad-efapax.jpg" alt="Εφάπαξ Δημοσίου" loading="lazy">
+            <div class="ca-info">
+              <div><div class="ca-title-main">ΕΦΑΠΑΞ</div><div class="ca-title-acc">ΔΗΜΟΣΙΟΥ</div>
+                <div class="ca-sub">🇬🇷 Σύνταξη Δημοσίου</div></div>
+              <div class="ca-chips-ph"><span class="ca-chip-ph">📅 Ημερομηνία</span><span class="ca-chip-ph">📋 Φάση αίτησης</span><span class="ca-chip-ph">ℹ️ Ενημέρωση</span></div>
+            </div></div>
+          <div class="ca-wave"><div class="ca-wave-icon">🏛️</div><div><div class="ca-wave-t">ΕΦΑΠΑΞ ΔΗΜΟΣΙΟΥ</div><div class="ca-wave-s">Με σεβασμό και εχεμύθεια</div></div></div>
+          <div class="ca-ticker-w"><span class="ca-ticker">&nbsp;📅 Ημερομηνία καταβολής &nbsp;·&nbsp; 📋 Φάση αίτησης &nbsp;·&nbsp; 🏛️ Σύνταξη Δημοσίου &nbsp;·&nbsp; ✅ Έγκυρη ενημέρωση &nbsp;·&nbsp; 📅 Ημερομηνία καταβολής &nbsp;·&nbsp; 📋 Φάση αίτησης &nbsp;·&nbsp; 🏛️ Σύνταξη Δημοσίου &nbsp;·&nbsp; ✅ Έγκυρη ενημέρωση &nbsp;·&nbsp;</span></div>
+          <div class="ca-body"><div class="ca-ad-lbl">ΔΙΑΦΗΜΙΣΗ</div><div class="ca-name">Έχετε αιτηθεί σύνταξη στο Δημόσιο;</div><div class="ca-desc">Μάθετε πότε αναμένεται το εφάπαξ σας και σε ποια φάση είναι η αίτησή σας.</div>
+            <a href="mailto:info@epidomatatora.gr" class="ca-cta">info@epidomatatora.gr →</a></div></div>
+
+        <!-- ΚΟΙΝΩΝΙΚΗ ΠΡΟΣΦΟΡΑ -->
+        <div class="ca prosfora">
+          <div class="ca-ph"><img src="img/ad-prosfora.jpg" alt="Κοινωνική Προσφορά Πειραιά" loading="lazy">
+            <div class="ca-info">
+              <div><div class="ca-title-main">ΚΟΙΝΩΝΙΚΗ</div><div class="ca-title-acc">ΠΡΟΣΦΟΡΑ ♥</div>
+                <div class="ca-sub">Στηρίζουμε τους συνανθρώπους μας</div></div>
+              <div class="ca-chips-ph"><span class="ca-chip-ph">🍽️ Τρόφιμα</span><span class="ca-chip-ph">👕 Ρούχα</span><span class="ca-chip-ph">🤝 Στήριξη</span></div>
+            </div></div>
+          <div class="ca-wave"><div class="ca-wave-icon">♥</div><div><div class="ca-wave-t">ΚΟΙΝΩΝΙΚΗ ΠΡΟΣΦΟΡΑ</div><div class="ca-wave-s">Μαζί για έναν πιο ανθρώπινο Πειραιά</div></div></div>
+          <div class="ca-ticker-w"><span class="ca-ticker">&nbsp;🍽️ Τρόφιμα &nbsp;·&nbsp; 👕 Ρουχισμός &nbsp;·&nbsp; 🤝 Κοινωνική Στήριξη &nbsp;·&nbsp; 👨‍👩‍👧 Ευπαθείς Ομάδες &nbsp;·&nbsp; ♥ Πειραιάς &nbsp;·&nbsp; 🍽️ Τρόφιμα &nbsp;·&nbsp; 👕 Ρουχισμός &nbsp;·&nbsp; 🤝 Κοινωνική Στήριξη &nbsp;·&nbsp; 👨‍👩‍👧 Ευπαθείς Ομάδες &nbsp;·&nbsp;</span></div>
+          <div class="ca-body"><div class="ca-ad-lbl">ΔΙΑΦΗΜΙΣΗ</div><div class="ca-name">Βοήθεια στον Πειραιά</div><div class="ca-desc">Τρόφιμα, ρούχα και κοινωνική στήριξη για ευπαθείς ομάδες στον Πειραιά.</div>
+            <a href="/vreis-voitheia-konta-sou" data-link class="ca-cta">Βρες Βοήθεια Κοντά σου →</a></div></div>
+
+        <!-- ΚΟΙΝΩΝΙΚΟ ΦΑΡΜΑΚΕΙΟ -->
+        <div class="ca kfarm">
+          <div class="ca-ph"><img src="img/ad-farmakeio.jpg" alt="Κοινωνικό Φαρμακείο Πειραιά" loading="lazy">
+            <div class="ca-info">
+              <div><div class="ca-title-main">ΚΟΙΝΩΝΙΚΟ</div><div class="ca-title-acc">ΦΑΡΜΑΚΕΙΟ</div>
+                <div class="ca-sub">💊 Κοινωνική Στήριξη · Πειραιάς</div></div>
+              <div class="ca-chips-ph"><span class="ca-chip-ph">💊 Φάρμακα</span><span class="ca-chip-ph">👕 Ντουλάπα</span><span class="ca-chip-ph">✂️ Κομμωτήριο</span></div>
+            </div></div>
+          <div class="ca-wave"><div class="ca-wave-icon">💊</div><div><div class="ca-wave-t">ΚΟΙΝΩΝΙΚΟ ΦΑΡΜΑΚΕΙΟ</div><div class="ca-wave-s">Κοινωνική Στήριξη · Πειραιάς</div></div></div>
+          <div class="ca-ticker-w"><span class="ca-ticker">&nbsp;💊 Φαρμακείο &nbsp;·&nbsp; 👕 Ντουλάπα &nbsp;·&nbsp; 📚 Βιβλιοθήκη &nbsp;·&nbsp; ✂️ Κομμωτήριο &nbsp;·&nbsp; 🫧 Πλυντήριο &nbsp;·&nbsp; 💊 Φαρμακείο &nbsp;·&nbsp; 👕 Ντουλάπα &nbsp;·&nbsp; 📚 Βιβλιοθήκη &nbsp;·&nbsp; ✂️ Κομμωτήριο &nbsp;·&nbsp;</span></div>
+          <div class="ca-body"><div class="ca-ad-lbl">ΔΙΑΦΗΜΙΣΗ</div><div class="ca-name">Κοινωνικό Φαρμακείο &amp; Υπηρεσίες</div><div class="ca-desc">Φάρμακα, ρούχα, βιβλία, κομμωτήριο και πλυντήριο δωρεάν για τους κατοίκους.</div>
+            <a href="/vreis-voitheia-konta-sou" data-link class="ca-cta">Βρες Βοήθεια Κοντά σου →</a></div></div>
+
+        <!-- ΦΑΡΜΑΚΕΙΟ -->
+        <div class="ca pharmakeia">
+          <div class="ca-ph"><img src="img/ad-pharmakeia.jpg" alt="Φαρμακείο" loading="lazy">
+            <div class="ca-info">
+              <div><div class="ca-title-main">ΦΑΡΜΑΚΕΙΟ</div><div class="ca-title-acc">ΚΟΝΤΑ ΣΑΣ</div>
+                <div class="ca-sub">💊 Φάρμακα · Συμπληρώματα · Υγεία</div></div>
+              <div class="ca-chips-ph"><span class="ca-chip-ph">💊 Φάρμακα</span><span class="ca-chip-ph">🌿 Συμπληρώματα</span><span class="ca-chip-ph">✨ Καλλυντικά</span></div>
+            </div></div>
+          <div class="ca-wave"><div class="ca-wave-icon">⚕️</div><div><div class="ca-wave-t">ΦΑΡΜΑΚΕΙΟ</div><div class="ca-wave-s">Φάρμακα · Υγεία · Ευεξία</div></div></div>
+          <div class="ca-ticker-w"><span class="ca-ticker">&nbsp;💊 Φάρμακα &nbsp;·&nbsp; 🌿 Συμπληρώματα &nbsp;·&nbsp; ✨ Καλλυντικά &nbsp;·&nbsp; 🏥 Προϊόντα Υγείας &nbsp;·&nbsp; 💊 Φάρμακα &nbsp;·&nbsp; 🌿 Συμπληρώματα &nbsp;·&nbsp; ✨ Καλλυντικά &nbsp;·&nbsp; 🏥 Προϊόντα Υγείας &nbsp;·&nbsp;</span></div>
+          <div class="ca-body"><div class="ca-ad-lbl">ΔΙΑΦΗΜΙΣΗ</div><div class="ca-name">Φαρμακείο στην περιοχή σας</div><div class="ca-desc">Φάρμακα, συμπληρώματα διατροφής, καλλυντικά και προϊόντα υγείας.</div>
+            <a href="/vreis-voitheia-konta-sou" data-link class="ca-cta">Βρες στο χάρτη →</a></div></div>
+
+        <!-- ΛΟΓΙΣΤΙΚΟ -->
+        <div class="ca logistiko">
+          <div class="ca-ph"><img src="img/ad-logistiko.jpg" alt="Λογιστικό Γραφείο" loading="lazy">
+            <div class="ca-info">
+              <div><div class="ca-title-main">ΛΟΓΙΣΤΙΚΟ</div><div class="ca-title-acc">ΓΡΑΦΕΙΟ</div>
+                <div class="ca-sub">📊 Φορολογικές · Λογιστικές · Μισθοδοσία</div></div>
+              <div class="ca-chips-ph"><span class="ca-chip-ph">📋 Φορολογικές</span><span class="ca-chip-ph">💼 Λογιστική</span><span class="ca-chip-ph">💰 Μισθοδοσία</span></div>
+            </div></div>
+          <div class="ca-wave"><div class="ca-wave-icon">📊</div><div><div class="ca-wave-t">ΛΟΓΙΣΤΙΚΟ ΓΡΑΦΕΙΟ</div><div class="ca-wave-s">Φορολογικές · Λογιστική · Συμβουλευτική</div></div></div>
+          <div class="ca-ticker-w"><span class="ca-ticker">&nbsp;📋 Φορολογικές Δηλώσεις &nbsp;·&nbsp; 📊 Λογιστική Υποστήριξη &nbsp;·&nbsp; 💰 Μισθοδοσία &nbsp;·&nbsp; 🏢 Συμβουλευτική &nbsp;·&nbsp; 📋 Φορολογικές Δηλώσεις &nbsp;·&nbsp; 📊 Λογιστική Υποστήριξη &nbsp;·&nbsp; 💰 Μισθοδοσία &nbsp;·&nbsp;</span></div>
+          <div class="ca-body"><div class="ca-ad-lbl">ΔΙΑΦΗΜΙΣΗ</div><div class="ca-name">Λογιστικό Γραφείο</div><div class="ca-desc">Φορολογικές δηλώσεις, λογιστική υποστήριξη, μισθοδοσία και συμβουλευτική επιχειρήσεων.</div>
+            <a href="/vreis-voitheia-konta-sou" data-link class="ca-cta">Βρες λογιστή κοντά σου →</a></div></div>
+
+      </div>
     </section>
 
     <section class="section" aria-labelledby="discounts-h">
@@ -1168,6 +1486,15 @@ function nextDateOf(b) {
   return d.length ? Math.min(...d) : Infinity;
 }
 
+/* Άρθρα ανά κατηγορία (arthra.json, ενημερώνεται από τον Πράκτορα 2) */
+let ARTHRA = null;
+async function catArthra(cat) {
+  if (!ARTHRA) { try { ARTHRA = await (await fetch("/arthra.json", { cache: "no-cache" })).json(); } catch (e) { ARTHRA = []; } }
+  const box = document.getElementById("cat-arthra"); if (!box) return;
+  const list = ARTHRA.filter(a => !cat || a.cat === cat).slice(0, 12);
+  box.innerHTML = list.length ? `<h2 style="margin:32px 0 12px">Άρθρα${cat && CATS[cat] ? " · " + esc(CATS[cat].label) : ""}</h2><ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px">${list.map(a => `<li style="background:var(--surface,#fff);border:1px solid var(--line,#dde4ed);border-radius:12px;padding:14px 16px"><a href="/${esc(a.slug)}" style="color:var(--ink,#14202e);text-decoration:none;font-weight:700;display:block">${esc(a.title)}</a><span style="color:var(--muted,#56657a);font-size:13px">${esc(a.date)}</span></li>`).join("")}</ul>` : "";
+}
+
 function viewList(params, mode) {
   const isProg = mode === "programmata";
   const base = isProg ? EPIDOMATA.filter(b => b.eidos === "Πρόγραμμα") : EPIDOMATA;
@@ -1193,6 +1520,7 @@ function viewList(params, mode) {
       </div>
       <p class="result-note" id="count" aria-live="polite"></p>
       <div class="cards" id="list"></div>
+      <div id="cat-arthra"></div>
     </section></div>`;
   const render = () => {
     const q = norm(st.q.trim());
@@ -1208,6 +1536,7 @@ function viewList(params, mode) {
     document.getElementById("list").innerHTML = list.length ? list.map(card).join("") :
       `<div class="empty">Δεν βρέθηκε αποτέλεσμα${st.q ? ` για «${esc(st.q)}»` : ""}. Δοκιμάστε άλλη λέξη ή επιλέξτε «Όλες» στα φίλτρα.</div>`;
     document.querySelectorAll("[data-tag]").forEach(c => c.setAttribute("aria-pressed", c.dataset.tag === st.tag));
+    if (!isProg) catArthra(st.cat);
   };
   document.getElementById("f-q").addEventListener("input", e => { st.q = e.target.value; render(); });
   document.getElementById("f-cat").onchange = e => { st.cat = e.target.value; render(); };
@@ -1523,7 +1852,8 @@ function viewProse(kind) {
       <h2>Ποια δεδομένα συλλέγουμε</h2>
       <p>Δεν ζητάμε και δεν αποθηκεύουμε προσωπικά στοιχεία. Δεν υπάρχουν φόρμες εγγραφής ή λογαριασμοί χρηστών.</p>
       <h2>Στατιστικά επισκεψιμότητας</h2>
-      <p>Χρησιμοποιούμε το GoatCounter για ανώνυμα στατιστικά, όπως ποιες σελίδες διαβάζονται περισσότερο. Το GoatCounter δεν χρησιμοποιεί cookies και δεν καταγράφει στοιχεία που σας ταυτοποιούν.</p>
+      <p>Μόνο αν πατήσετε «Αποδοχή» στο σχετικό πλαίσιο, μετράμε ανώνυμα την επισκεψιμότητα με το <b>Cloudflare Web Analytics</b>: ποιες σελίδες διαβάζονται, από ποια χώρα, τύπο συσκευής και ταχύτητα φόρτωσης. Το εργαλείο αυτό δεν χρησιμοποιεί cookies, δεν κάνει fingerprinting, δεν αποθηκεύει τη διεύθυνση IP σας και δεν σας παρακολουθεί σε άλλους ιστότοπους. Τα στοιχεία είναι συγκεντρωτικά και δεν σας ταυτοποιούν.</p><p>Αν πατήσετε «Απόρριψη», δεν φορτώνεται κανένα εργαλείο στατιστικών. Η επιλογή σας αποθηκεύεται μόνο στον browser σας (localStorage, για 12 μήνες) ώστε να μη σας ρωτάμε σε κάθε σελίδα. Μπορείτε να την αλλάξετε ή να την ανακαλέσετε οποτεδήποτε από το κουμπί «Ρυθμίσεις απορρήτου» κάτω αριστερά ή <a href="#" onclick="window.etConsentOpen&&etConsentOpen();return false">πατώντας εδώ</a>.</p>
+      <h2>Διαφημίσεις</h2><p>Το site χρησιμοποιεί το Google AdSense για την προβολή διαφημίσεων. Η Google και οι συνεργάτες της μπορεί να χρησιμοποιούν cookies ή παρόμοιες τεχνολογίες για την προβολή και τη μέτρηση διαφημίσεων. Για επισκέπτες από τον Ευρωπαϊκό Οικονομικό Χώρο, το Ηνωμένο Βασίλειο και την Ελβετία, η συγκατάθεση για τις διαφημίσεις ζητείται μέσω του εργαλείου διαχείρισης συγκατάθεσης της Google. Περισσότερα: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Πώς χρησιμοποιεί η Google τα δεδομένα από ιστότοπους συνεργατών</a>.</p><p>Το κουμπί «Ρυθμίσεις απορρήτου» του site αφορά μόνο τα ανώνυμα στατιστικά (Cloudflare Web Analytics).</p>
       <h2>Φωτογραφίες και γραμματοσειρές</h2>
       <p>Οι φωτογραφίες φορτώνονται από το Unsplash και οι γραμματοσειρές από το Google Fonts. Οι υπηρεσίες αυτές λαμβάνουν τεχνικά στοιχεία της σύνδεσης (π.χ. διεύθυνση IP) για να σας στείλουν τα αρχεία.</p>
       <h2>Εξωτερικοί σύνδεσμοι</h2>
@@ -1618,8 +1948,8 @@ function setMeta({ title, desc, img, ld, noindex }) {
 /* ==========================================================
    Πλοήγηση με πραγματικά URLs (π.χ. /epidomata/epidoma-stegasis)
    ========================================================== */
-const NAV = [["/", "Αρχική"], ["/anakoinoseis", "Ανακοινώσεις"], ["/epidomata", "Επιδόματα"], ["https://epidomata-tora-odigoi.marinehaven2048.chatgpt.site/", "Οδηγοί Επιδομάτων", "ext"], ["/ekptoseis", "Εκπτώσεις & προνόμια"], ["/syntaxeis", "Συντάξεις"], ["/pliromes", "Πληρωμές"], ["/programmata", "Προγράμματα"], ["/syxnes-erotiseis", "Ερωτήσεις"]];
-const navHTML = () => NAV.map(([h, l, ext]) => ext ? `<a href="${h}" target="_blank" rel="noopener">${l}</a>` : `<a href="${h}" data-link>${l}</a>`).join("");
+const NAV = [["/", "Αρχική"], ["/anakoinoseis", "Ανακοινώσεις"], ["/epidomata", "Επιδόματα"], ["https://epidomata-tora-odigoi.marinehaven2048.chatgpt.site/", "Οδηγοί Επιδομάτων", "ext"], ["/vreis-voitheia-konta-sou", "🆘 Βρες Βοήθεια Κοντά σου", "page"], ["/ekptoseis", "Εκπτώσεις & προνόμια"], ["/syntaxeis", "Συντάξεις"], ["/pliromes", "Πληρωμές"], ["/programmata", "Προγράμματα"], ["/syxnes-erotiseis", "Ερωτήσεις"]];
+const navHTML = () => NAV.map(([h, l, k]) => k === "ext" ? `<a href="${h}" target="_blank" rel="noopener">${l}</a>` : k === "page" ? `<a href="${h}">${l}</a>` : `<a href="${h}" data-link>${l}</a>`).join("");
 document.getElementById("nav-main").innerHTML = navHTML();
 document.getElementById("nav-mobile").innerHTML = navHTML();
 
@@ -1637,7 +1967,7 @@ function legacyRedirect() {
 function route() {
   const path = location.pathname.replace(/\/+$/, "").replace(/\/index\.html$/, "") || "/";
   const params = new URLSearchParams(location.search);
-  app.onclick = null; app._rerender = null;
+  app.onclick = null; app._rerender = null; { const _a = document.getElementById("arthra"); if (_a) _a.hidden = path !== "/"; } /* SEO-ARTHRA-TOGGLE */
   const seg = path.split("/").filter(Boolean);
   let active = "/" + (seg[0] || "");
   if (path === "/") viewHome();
@@ -1706,7 +2036,7 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") closePanels(
 window.addEventListener("popstate", route);
 
 document.getElementById("year").textContent = new Date().getFullYear();
-document.getElementById("today").textContent = (() => { const d = new Date(); return `${DAYS[d.getDay()]} ${d.getDate()} ${MONTHS_GEN[d.getMonth()]} ${d.getFullYear()}`; })();
+(() => { const d = new Date(); const t = `${DAYS[d.getDay()]} ${d.getDate()} ${MONTHS_GEN[d.getMonth()]} ${d.getFullYear()}`; document.querySelectorAll(".tb-today").forEach(e => { e.textContent = t; }); })();
 legacyRedirect();
 route();
 
@@ -1736,5 +2066,6 @@ fetch("/popular.json", { cache: "no-store" })
   .then(d => { if (d && Array.isArray(d.ids)) { POPULAR = d.ids.filter(benefit); if (POPULAR.length) refreshCurrent(); } })
   .catch(() => {});
 </script>
+<script src="/consent.js" defer></script>
 </body>
 </html>

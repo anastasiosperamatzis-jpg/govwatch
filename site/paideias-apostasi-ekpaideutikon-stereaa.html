@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Υπ. Παιδείας: Αιτήσεις απόσπασης εκπαιδευτικών</title>
+<meta name="description" content="Το Υπουργείο Παιδείας ζητά αιτήσεις απόσπασης μόνιμων εκπαιδευτικών για θέσεις Συντονιστών Εκπαίδευσης Προσφύγων. Αιτήσεις 6–12 Οκτωβρίου 2026 μέσω ΟΠΣΥΔ.">
+<style>
+  :root {
+    --bg: #0f1b2d;
+    --card: rgba(255,255,255,0.06);
+    --border: rgba(255,255,255,0.12);
+    --accent: #3b82f6;
+    --accent2: #60a5fa;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --warning: #f59e0b;
+    --purple: #a78bfa;
+    --purple-bg: rgba(167,139,250,0.12);
+    --tag-bg: rgba(59,130,246,0.15);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: linear-gradient(135deg, #0f1b2d 0%, #1a2744 50%, #0f1b2d 100%);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    min-height: 100vh; line-height: 1.7;
+  }
+  header {
+    background: rgba(15,27,45,0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    position: sticky; top: 0; z-index: 100;
+    padding: 14px 24px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  header a { color: var(--accent2); text-decoration: none; font-weight: 700; font-size: 1.1rem; }
+  .back { font-size: 0.85rem; color: var(--muted); }
+  main { max-width: 780px; margin: 0 auto; padding: 40px 20px 60px; }
+  .tag {
+    display: inline-block;
+    background: var(--tag-bg);
+    border: 1px solid rgba(59,130,246,0.3);
+    color: var(--accent2);
+    font-size: 0.75rem; font-weight: 600;
+    padding: 4px 10px; border-radius: 20px;
+    margin-bottom: 16px;
+    letter-spacing: 0.05em; text-transform: uppercase;
+  }
+  h1 {
+    font-size: clamp(1.4rem, 3vw, 1.85rem);
+    font-weight: 800; line-height: 1.3;
+    margin-bottom: 12px; color: #fff;
+  }
+  .meta { color: var(--muted); font-size: 0.85rem; margin-bottom: 28px; }
+  .notice {
+    background: rgba(245,158,11,0.1);
+    border: 1px solid rgba(245,158,11,0.4);
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-bottom: 28px;
+    font-size: 0.88rem;
+    color: #fde68a;
+  }
+  .notice strong { color: var(--warning); }
+  .deadline-row {
+    display: flex; gap: 14px; margin-bottom: 28px;
+    flex-wrap: wrap;
+  }
+  .deadline-tile {
+    flex: 1; min-width: 180px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+  }
+  .deadline-tile .label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 4px; }
+  .deadline-tile .value { font-size: 1rem; font-weight: 700; color: #fff; }
+  .deadline-tile.open .value { color: #22c55e; }
+  .deadline-tile.close .value { color: var(--warning); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px; margin-bottom: 22px;
+  }
+  .card h2 { font-size: 1.05rem; font-weight: 700; color: var(--accent2); margin-bottom: 12px; }
+  .card p { color: var(--text); font-size: 0.95rem; margin-bottom: 8px; }
+  ul { list-style: none; padding: 0; }
+  ul li {
+    padding: 7px 0 7px 20px;
+    position: relative; color: var(--text); font-size: 0.95rem;
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+  }
+  ul li:last-child { border-bottom: none; }
+  ul li::before { content: '▸'; position: absolute; left: 0; color: var(--accent); }
+  .cta-box {
+    background: linear-gradient(135deg, rgba(59,130,246,0.15), rgba(167,139,250,0.08));
+    border: 1px solid rgba(59,130,246,0.35);
+    border-radius: 14px; padding: 24px;
+    text-align: center; margin-top: 32px;
+  }
+  .cta-box p { color: var(--muted); font-size: 0.9rem; margin-bottom: 14px; }
+  .cta-btn {
+    display: inline-block; background: var(--accent);
+    color: #fff; font-weight: 700;
+    padding: 12px 28px; border-radius: 8px;
+    text-decoration: none; font-size: 0.95rem;
+  }
+  .cta-btn:hover { background: #2563eb; }
+  .source-box {
+    margin-top: 28px; padding: 14px 18px;
+    background: rgba(255,255,255,0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.82rem; color: var(--muted);
+  }
+  .source-box a { color: var(--accent2); text-decoration: none; }
+  .source-box a:hover { text-decoration: underline; }
+  footer {
+    text-align: center; padding: 30px 20px;
+    color: var(--muted); font-size: 0.8rem;
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+  }
+</style>
+<!-- SEO-META -->
+<link rel="canonical" href="https://epidomatatora.gr/paideias-apostasi-ekpaideutikon-stereaa">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Επιδόματα Τώρα">
+<meta property="og:locale" content="el_GR">
+<meta property="og:title" content="Υπ. Παιδείας: Αιτήσεις απόσπασης εκπαιδευτικών ως Συντονιστών Εκπαίδευσης Προσφύγων στα Οινόφυτα">
+<meta property="og:description" content="Το Υπουργείο Παιδείας ζητά αιτήσεις απόσπασης μόνιμων εκπαιδευτικών για θέσεις Συντονιστών Εκπαίδευσης Προσφύγων. Αιτήσεις 6–12 Οκτωβρίου 2026 μέσω ΟΠΣΥΔ.">
+<meta property="og:url" content="https://epidomatatora.gr/paideias-apostasi-ekpaideutikon-stereaa">
+<meta property="og:image" content="https://epidomatatora.gr/og-paideias-apostasi-ekpaideutikon-stereaa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Υπ. Παιδείας: Αιτήσεις απόσπασης εκπαιδευτικών ως Συντονιστών Εκπαίδευσης Προσφύγων στα Οινόφυτα">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Υπ. Παιδείας: Αιτήσεις απόσπασης εκπαιδευτικών ως Συντονιστών Εκπαίδευσης Προσφύγων στα Οινόφυτα">
+<meta name="twitter:description" content="Το Υπουργείο Παιδείας ζητά αιτήσεις απόσπασης μόνιμων εκπαιδευτικών για θέσεις Συντονιστών Εκπαίδευσης Προσφύγων. Αιτήσεις 6–12 Οκτωβρίου 2026 μέσω ΟΠΣΥΔ.">
+<meta name="twitter:image" content="https://epidomatatora.gr/og-paideias-apostasi-ekpaideutikon-stereaa.jpg">
+<meta property="article:published_time" content="2026-10-05T14:33:47+03:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Υπ. Παιδείας: Αιτήσεις απόσπασης εκπαιδευτικών ως Συντονιστών Εκπαίδευσης Προσφύγων στα Οινόφυτα", "description": "Το Υπουργείο Παιδείας ζητά αιτήσεις απόσπασης μόνιμων εκπαιδευτικών για θέσεις Συντονιστών Εκπαίδευσης Προσφύγων. Αιτήσεις 6–12 Οκτωβρίου 2026 μέσω ΟΠΣΥΔ.", "image": ["https://epidomatatora.gr/og-paideias-apostasi-ekpaideutikon-stereaa.jpg"], "datePublished": "2026-10-05T14:33:47+03:00", "dateModified": "2026-10-05T14:33:47+03:00", "inLanguage": "el", "mainEntityOfPage": "https://epidomatatora.gr/paideias-apostasi-ekpaideutikon-stereaa", "author": {"@type": "Organization", "name": "Επιδόματα Τώρα", "url": "https://epidomatatora.gr/"}, "publisher": {"@type": "Organization", "name": "Επιδόματα Τώρα", "url": "https://epidomatatora.gr/", "logo": {"@type": "ImageObject", "url": "https://epidomatatora.gr/apple-touch-icon.png"}}}</script>
+<!-- /SEO-META -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9775334253241160" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <a href="/">📋 Επιδόματα Τώρα</a>
+  <a href="/" class="back">← Πίσω στην αρχική</a>
+</header>
+
+<main>
+  <span class="tag">📚 Εκπαίδευση · Εκπαιδευτικοί · Αποσπάσεις</span>
+  <h1>Υπουργείο Παιδείας: Αιτήσεις απόσπασης εκπαιδευτικών ως Συντονιστών Εκπαίδευσης Προσφύγων στα Οινόφυτα</h1>
+  <p class="meta">📅 5 Οκτωβρίου 2026 &nbsp;|&nbsp; Πηγή: Υπουργείο Παιδείας</p>
+
+  <div class="notice">
+    <strong>⚠️ Αφορά αποκλειστικά μόνιμους εκπαιδευτικούς</strong> Πρωτοβάθμιας και Δευτεροβάθμιας Εκπαίδευσης — δεν αφορά αναπληρωτές ή ωρομίσθιους.
+  </div>
+
+  <div class="deadline-row">
+    <div class="deadline-tile open">
+      <div class="label">📅 Έναρξη αιτήσεων</div>
+      <div class="value">Τρίτη 6 Οκτωβρίου 2026</div>
+    </div>
+    <div class="deadline-tile close">
+      <div class="label">⏰ Λήξη αιτήσεων</div>
+      <div class="value">Δευτέρα 12 Οκτωβρίου 2026 – 15:00</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>📌 Τι αναζητά το Υπουργείο</h2>
+    <p>Μόνιμοι εκπαιδευτικοί Α/βάθμιας και Β/βάθμιας Εκπαίδευσης που επιθυμούν να αποσπαστούν στην <strong>Περιφερειακή Διεύθυνση Εκπαίδευσης Στερεάς Ελλάδας</strong> για θέση <strong>Συντονιστή Εκπαίδευσης Προσφύγων</strong> στην Ε.Δ.Π.Φ.Α.Α. Οινοφύτων, για το σχολικό έτος <strong>2026–2027</strong>.</p>
+  </div>
+
+  <div class="card">
+    <h2>💼 Τι σημαίνει ο ρόλος</h2>
+    <p>Ο εκπαιδευτικός αποσπάται για ένα σχολικό έτος σε Περιφερειακή Διεύθυνση Εκπαίδευσης και τοποθετείται σε <strong>κέντρο ή δομή φιλοξενίας προσφύγων</strong>. Ο χρόνος απόσπασης <strong>προσμετράται ως χρόνος διδακτικής υπηρεσίας</strong>.</p>
+  </div>
+
+  <div class="card">
+    <h2>🏆 Προσόντα που λαμβάνονται υπόψη</h2>
+    <ul>
+      <li>Εκπαιδευτική προϋπηρεσία σε <strong>διαπολιτισμικά σχολεία</strong> και δομές υποδοχής</li>
+      <li>Προηγούμενη υπηρεσία ως <strong>Συντονιστής Εκπαίδευσης Προσφύγων</strong></li>
+      <li>Μεταπτυχιακές σπουδές στη <strong>διαπολιτισμική εκπαίδευση</strong></li>
+      <li>Εθελοντική συμμετοχή σε εκπαιδευτικές δράσεις για πρόσφυγες</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>📝 Πώς γίνεται η αίτηση</h2>
+    <ul>
+      <li>Ηλεκτρονικά μέσω <strong>ΟΠΣΥΔ</strong></li>
+      <li>Συνοδεύεται από <strong>βιογραφικό</strong> και τα απαιτούμενα δικαιολογητικά</li>
+      <li>Προθεσμία: <strong>12 Οκτωβρίου 2026, ώρα 15:00</strong></li>
+    </ul>
+  </div>
+
+  <div class="cta-box">
+    <p>Η αίτηση υποβάλλεται ηλεκτρονικά μέσω ΟΠΣΥΔ</p>
+    <a href="https://www.minedu.gov.gr/site/70960-05-10-26-prosklese-monimon-ekpaideutikon-protobathmias-kai-deuterobathmias-ekpaideuses-gia-ypobole-aiteseon-apospases-sten-periphereiake-dieuthynse-protobathmias-kai-deuterobathmias-ekpaideuses-stereas-elladas-os-syntoniston-ekpaideuses-prosphygon-sep-sten-e-d" target="_blank" rel="noopener" class="cta-btn">Διαβάσε την επίσημη ανακοίνωση →</a>
+  </div>
+
+  <div class="source-box">
+    <strong>Επίσημη πηγή:</strong><br>
+    <a href="https://www.minedu.gov.gr/site/70960-05-10-26-prosklese-monimon-ekpaideutikon-protobathmias-kai-deuterobathmias-ekpaideuses-gia-ypobole-aiteseon-apospases-sten-periphereiake-dieuthynse-protobathmias-kai-deuterobathmias-ekpaideuses-stereas-elladas-os-syntoniston-ekpaideuses-prosphygon-sep-sten-e-d" target="_blank" rel="noopener">minedu.gov.gr — Πρόσκληση μόνιμων εκπαιδευτικών για αποσπάσεις ΣΕΠ Στερεά Ελλάδα</a>
+  </div>
+</main>
+
+<!-- SEO-DES-EPISIS -->
+<nav aria-label="Δες επίσης" style="max-width:860px;margin:28px auto;padding:18px 20px;background:#151e33;border:1px solid #26324f;border-radius:14px;font-family:'Segoe UI',Arial,sans-serif;line-height:1.45;text-align:left"><h2 style="margin:0 0 8px;font-size:18px;color:#f5a623">Δες επίσης</h2><ul style="list-style:none;margin:0;padding:0"><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/vreis-voitheia-konta-sou" style="color:#fff;text-decoration:none;font-weight:600">Βρες Βοήθεια Κοντά σου – Κοινωνικές δομές σε 66 δήμους Αττικής</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">6/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/epidoma-a21-oktovrios-2026" style="color:#fff;text-decoration:none;font-weight:600">Επίδομα Παιδιού Α21: Άνοιξε η πλατφόρμα – Έκτακτη πληρωμή 9 Οκτωβρίου</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/syntakseis-noemvriou-2026" style="color:#fff;text-decoration:none;font-weight:600">Συντάξεις Νοεμβρίου 2026: Πότε μπαίνουν τα χρήματα λόγω 28ης Οκτωβρίου</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/ensima-prin-1993-syntaxi" style="color:#fff;text-decoration:none;font-weight:600">Συντάξεις: Έχει σημασία η πρώτη ασφάλιση πριν από το 1993 – Τι ισχύει πραγματικά</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/proypologismos-2027-proschedio" style="color:#fff;text-decoration:none;font-weight:600">Κατατέθηκε στη Βουλή το Προσχέδιο Κρατικού Προϋπολογισμού 2027</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/dypa-jobready-kerkyra" style="color:#fff;text-decoration:none;font-weight:600">ΔΥΠΑ: Δωρεάν εργαστήρια JobReady στην Κέρκυρα – 16 Οκτωβρίου 2026</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li></ul><p style="margin:12px 0 0"><a href="/#arthra" style="color:#f5a623;font-weight:700;text-decoration:none">Όλα τα άρθρα →</a></p></nav>
+<!-- /SEO-DES-EPISIS -->
+<footer>
+  © 2026 Επιδόματα Τώρα — epidomatatora.gr &nbsp;|&nbsp; Όλες οι πληροφορίες βασίζονται σε επίσημες κυβερνητικές πηγές
+</footer>
+<script src="/consent.js" defer></script>
+</body>
+</html>

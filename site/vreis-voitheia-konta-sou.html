@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Βρες Βοήθεια Κοντά σου – Κοινωνικές δομές σε 66 δήμους</title>
+<meta name="description" content="Κοινωνικό παντοπωλείο, φαρμακείο, συσσίτιο, ΚΑΠΗ, Κέντρα Κοινότητας και άλλες δομές σε όλους τους 66 δήμους της Αττικής — διεύθυνση, τηλέφωνο, επίσημη πηγή και ημερομηνία ελέγχου.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+:root{--navy:#0d2b52;--blue:#1d63e0;--ink:#13233d;--muted:#5b6b82;--line:#dbe4f2;--card:#fff;--ok:#157347;--okbg:#e5f5ec}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);line-height:1.6;min-height:100vh;
+background:linear-gradient(180deg,#f6f9ff 0,#e6edf9 420px,#f3f6fc 100%)}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hw{max-width:1100px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-weight:800}
+.logo b{background:var(--navy);color:#fff;border-radius:8px;padding:4px 8px;font-size:.95rem}
+nav{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:.9rem;font-weight:600}
+nav a{color:var(--ink);text-decoration:none}nav a:hover{color:var(--blue)}
+nav a.on{color:var(--blue)}
+main{max-width:1100px;margin:0 auto;padding:36px 20px 60px}
+h1{font-family:Georgia,'Times New Roman',serif;color:var(--navy);font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.2;margin-bottom:10px}
+.sub{color:var(--muted);max-width:760px;margin-bottom:22px}
+.trustb{display:inline-block;background:#e5f5ec;border:1px solid #b9e2c9;color:#14532d;border-radius:12px;padding:10px 16px;margin-bottom:16px;font-size:.95rem}
+.trustb b{font-size:1.15rem;color:#157347}
+.note{background:#fff8e6;border:1px solid #f1d98a;border-radius:12px;padding:12px 16px;font-size:.9rem;margin-bottom:22px}
+.pick{background:#eef4ff;border:1px solid #c7dafc;border-radius:14px;padding:12px 14px;margin-bottom:12px}.pick label{display:block;font-weight:800;font-size:.9rem;color:#14346e;margin-bottom:8px}.pick select{width:100%;font:inherit;font-size:1.05rem;font-weight:700;padding:11px 12px;border:1px solid #9fc0f0;border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}.pick select:focus{outline:2px solid #2563eb;outline-offset:1px}.tools{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.tools select,.tools input{font:inherit;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.tools input{flex:1;min-width:220px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.chip .cn{opacity:.5;font-weight:700;font-size:.82em}.chip.on .cn{opacity:.85}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink);padding:7px 14px;border-radius:999px;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer}
+.chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.count{color:var(--muted);font-size:.9rem;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 2px 10px rgba(13,43,82,.05);display:flex;flex-direction:column;gap:8px}
+.cat{font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--blue)}
+.card h2{font-size:1.08rem;color:var(--navy);line-height:1.3}
+.row{font-size:.9rem}.row span{color:var(--muted);font-weight:600}
+.desc{font-size:.92rem}
+.ok{display:inline-block;background:var(--okbg);color:var(--ok);font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:999px;align-self:flex-start}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.btn{display:inline-block;text-decoration:none;font-size:.85rem;font-weight:700;padding:8px 14px;border-radius:9px;background:var(--blue);color:#fff}
+.btn.alt{background:#fff;color:var(--navy);border:1px solid var(--line)}
+.src{font-size:.78rem;color:var(--muted);word-break:break-word}
+.src a{color:var(--muted)}
+.empty{padding:30px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:14px}
+@media(max-width:640px){
+header{position:static}
+.hw{padding:10px 16px;gap:8px}
+nav{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;width:100%;gap:18px;padding-bottom:4px;scrollbar-width:none;font-size:.85rem}
+nav::-webkit-scrollbar{display:none}
+main{padding:18px 16px 40px}
+h1{font-size:1.65rem;margin-bottom:8px}
+.sub{font-size:.92rem;margin-bottom:12px}
+.trustb{font-size:.88rem;padding:8px 12px;margin-bottom:12px}
+.trustb b{font-size:1rem}
+.note{font-size:.82rem;padding:8px 12px;margin-bottom:14px}
+.tools{gap:8px;margin-bottom:10px}
+.tools select{flex:1 1 100%}
+.grid{grid-template-columns:1fr}
+.card{padding:16px}
+}
+.det{font-size:.88rem;color:var(--ink)}.det span{color:var(--muted);font-weight:600}
+.meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.acts{margin-top:2px;padding-top:0}
+footer{background:var(--navy);color:#cbd8ee;padding:28px 20px;font-size:.88rem}
+footer .fw{max-width:1100px;margin:0 auto}footer a{color:#fff}
+</style>
+<!-- SEO-META -->
+<link rel="canonical" href="https://epidomatatora.gr/vreis-voitheia-konta-sou">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Επιδόματα Τώρα">
+<meta property="og:locale" content="el_GR">
+<meta property="og:title" content="Βρες Βοήθεια Κοντά σου – Κοινωνικές δομές σε 66 δήμους Αττικής">
+<meta property="og:description" content="Κοινωνικό παντοπωλείο, φαρμακείο, συσσίτιο, ΚΑΠΗ, Κέντρα Κοινότητας και άλλες δομές σε όλους τους 66 δήμους της Αττικής — διεύθυνση, τηλέφωνο, επίσημη πηγή και ημερομηνία ελέγχου.">
+<meta property="og:url" content="https://epidomatatora.gr/vreis-voitheia-konta-sou">
+<meta property="og:image" content="https://epidomatatora.gr/og-vreis-voitheia-konta-sou.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Βρες Βοήθεια Κοντά σου – Κοινωνικές δομές σε 66 δήμους Αττικής">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Βρες Βοήθεια Κοντά σου – Κοινωνικές δομές σε 66 δήμους Αττικής">
+<meta name="twitter:description" content="Κοινωνικό παντοπωλείο, φαρμακείο, συσσίτιο, ΚΑΠΗ, Κέντρα Κοινότητας και άλλες δομές σε όλους τους 66 δήμους της Αττικής — διεύθυνση, τηλέφωνο, επίσημη πηγή και ημερομηνία ελέγχου.">
+<meta name="twitter:image" content="https://epidomatatora.gr/og-vreis-voitheia-konta-sou.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "description": "Κοινωνικό παντοπωλείο, φαρμακείο, συσσίτιο, ΚΑΠΗ, Κέντρα Κοινότητας και άλλες δομές σε όλους τους 66 δήμους της Αττικής — διεύθυνση, τηλέφωνο, επίσημη πηγή και ημερομηνία ελέγχου.", "image": ["https://epidomatatora.gr/og-vreis-voitheia-konta-sou.jpg"], "dateModified": "2026-10-06T00:18:26+03:00", "inLanguage": "el", "mainEntityOfPage": "https://epidomatatora.gr/vreis-voitheia-konta-sou", "publisher": {"@type": "Organization", "name": "Επιδόματα Τώρα", "url": "https://epidomatatora.gr/", "logo": {"@type": "ImageObject", "url": "https://epidomatatora.gr/apple-touch-icon.png"}}, "name": "Βρες Βοήθεια Κοντά σου – Κοινωνικές δομές σε 66 δήμους Αττικής"}</script>
+<!-- /SEO-META -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9775334253241160" crossorigin="anonymous"></script>
+</head>
+<body>
+<header><div class="hw">
+<a class="logo" href="/"><b>€Τ</b><span>ΕΠΙΔΟΜΑΤΑ ΤΩΡΑ</span></a>
+<nav><a href="/">Αρχική</a><a href="/anakoinoseis">Ανακοινώσεις</a><a href="/epidomata">Επιδόματα</a><a class="on" href="/vreis-voitheia-konta-sou.html">🆘 Βρες Βοήθεια Κοντά σου</a><a href="/ekptoseis">Εκπτώσεις &amp; προνόμια</a><a href="/syntaxeis">Συντάξεις</a><a href="/pliromes">Πληρωμές</a><a href="/programmata">Προγράμματα</a></nav>
+</div></header>
+<main>
+<h1>Βρες Βοήθεια Κοντά σου</h1>
+<div class="trustb"><b>✓ 313 ελεγμένες δομές</b> σε 66 δήμους της Αττικής · επίσημη πηγή και ημερομηνία ελέγχου σε κάθε μία</div>
+<p class="sub">Κοινωνικές δομές και υπηρεσίες στήριξης στον δήμο σου: τρόφιμα, φάρμακα, ρούχα, φροντίδα ηλικιωμένων, στέγαση και άλλα. Κάθε καταχώριση έχει επίσημη πηγή και ημερομηνία ελέγχου.</p>
+<div class="note"><strong>Πριν πας:</strong> κάλεσε πρώτα στο τηλέφωνο της δομής, γιατί ωράρια και προϋποθέσεις μπορεί να αλλάξουν. Η σελίδα είναι ανεξάρτητη και δεν ανήκει σε κάποιον φορέα ή στο gov.gr.</div>
+<div class="pick">
+<label for="muni">📍 Βήμα 1 — Διάλεξε δήμο</label>
+<select id="muni" aria-label="Δήμος"></select>
+</div>
+<div class="tools">
+<input id="q" type="search" placeholder="Αναζήτηση: φάρμακα, συσσίτιο, ΚΑΠΗ…" aria-label="Αναζήτηση">
+</div>
+<div class="chips" id="chips"></div>
+<div class="count" id="count"></div>
+<div class="grid" id="grid"></div>
+</main>
+<!-- SEO-DES-EPISIS -->
+<nav aria-label="Δες επίσης" style="max-width:860px;margin:28px auto;padding:18px 20px;background:#151e33;border:1px solid #26324f;border-radius:14px;font-family:'Segoe UI',Arial,sans-serif;line-height:1.45;text-align:left"><h2 style="margin:0 0 8px;font-size:18px;color:#f5a623">Δες επίσης</h2><ul style="list-style:none;margin:0;padding:0"><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/epidoma-a21-oktovrios-2026" style="color:#fff;text-decoration:none;font-weight:600">Επίδομα Παιδιού Α21: Άνοιξε η πλατφόρμα – Έκτακτη πληρωμή 9 Οκτωβρίου</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/syntakseis-noemvriou-2026" style="color:#fff;text-decoration:none;font-weight:600">Συντάξεις Νοεμβρίου 2026: Πότε μπαίνουν τα χρήματα λόγω 28ης Οκτωβρίου</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/ensima-prin-1993-syntaxi" style="color:#fff;text-decoration:none;font-weight:600">Συντάξεις: Έχει σημασία η πρώτη ασφάλιση πριν από το 1993 – Τι ισχύει πραγματικά</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/proypologismos-2027-proschedio" style="color:#fff;text-decoration:none;font-weight:600">Κατατέθηκε στη Βουλή το Προσχέδιο Κρατικού Προϋπολογισμού 2027</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/paideias-apostasi-ekpaideutikon-stereaa" style="color:#fff;text-decoration:none;font-weight:600">Υπ. Παιδείας: Αιτήσεις απόσπασης εκπαιδευτικών ως Συντονιστών Εκπαίδευσης Προσφύγων στα Οινόφυτα</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/dypa-jobready-kerkyra" style="color:#fff;text-decoration:none;font-weight:600">ΔΥΠΑ: Δωρεάν εργαστήρια JobReady στην Κέρκυρα – 16 Οκτωβρίου 2026</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li></ul><p style="margin:12px 0 0"><a href="/#arthra" style="color:#f5a623;font-weight:700;text-decoration:none">Όλα τα άρθρα →</a></p></nav>
+<!-- /SEO-DES-EPISIS -->
+<footer><div class="fw">Επιδόματα Τώρα · Ανεξάρτητη ενημερωτική σελίδα · <a href="/piges">Επίσημες πηγές</a> · <a href="mailto:info@epidomatatora.gr">info@epidomatatora.gr</a></div></footer>
+<script>
+let DATA=[];
+const GROUPS=[["Όλα", null], ["Ηλικιωμένοι & ΑμεΑ", ["Ηλικιωμένοι", "Ηλικιωμένοι / ΑμεΑ"]], ["Υγεία & Φάρμακα", ["Υγεία", "Φάρμακα"]], ["Τρόφιμα", ["Τρόφιμα"]], ["Ρούχα", ["Ρούχα"]], ["Στέγαση", ["Στέγαση / Άστεγοι"]], ["Παιδιά & Οικογένεια", ["Παιδιά / Οικογένεια", "Παιδιά / Εκπαίδευση"]], ["Κέντρα Κοινότητας",["Κέντρο Κοινότητας"]],["Κοινωνική Υποστήριξη", ["Κοινωνική Υποστήριξη"]], ["Ψυχική Υγεία", ["Ψυχοκοινωνική"]], ["Νομικά & Μετανάστευση", ["Νομική / Διοικητική", "Μετανάστευση"]], ["Εργασία", ["Εργασία"]], ["Άλλες Υπηρεσίες", ["Βασικές Ανάγκες", "Προσωπική Φροντίδα", "Εκπαίδευση / Βιβλία", "Άλλο"]]];
+const KNOWN=GROUPS.flatMap(g=>g[1]||[]);
+GROUPS.push(["Άλλες υπηρεσίες","__other"]);
+let grp=0;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function inGroup(x){const g=GROUPS[grp][1];return g===null||g.includes(x.c)}
+function phones(t){const out=[];String(t).split(/[\/,·;]|\s[–—-]\s|\sκαι\s/).forEach(part=>{const d=part.replace(/\D/g,"");if(!d)return;if(d.length===10){if(/^(2|69)/.test(d))out.push(d)}else if(d.length>10&&/^(2|69)/.test(d))out.push(d.slice(0,10));else if(/^1\d{2,4}$/.test(d))out.push(d)});return out.filter((v,i,a)=>a.indexOf(v)===i).slice(0,3)}
+function render(){
+ const q=$("q").value.trim().toLowerCase(), m=$("muni").value;
+ const list=DATA.filter(x=>x.m===m&&inGroup(x)&&(!q||(x.n+" "+x.c+" "+x.d+" "+x.a).toLowerCase().includes(q)));
+ const tb=document.querySelector(".trustb");
+ if(tb)tb.innerHTML='<b>✓ '+MCOUNT(m)+' ελεγμένες δομές</b> · '+esc(m)+' · επίσημη πηγή και ημερομηνία ελέγχου σε κάθε μία';
+ $("count").textContent=list.length+(list.length===1?" αποτέλεσμα":" αποτελέσματα");
+ if(!list.length){$("grid").innerHTML='<div class="empty">Δεν βρέθηκε κάτι με αυτά τα κριτήρια. Δοκίμασε άλλη κατηγορία ή λέξη.</div>';return}
+ $("grid").innerHTML=list.map(x=>{
+  const ph=phones(x.t);
+  const acts=(ph.map(p=>'<a class="btn" href="tel:'+p+'">📞 Κλήση '+p+'</a>').join(""))+(/^https?:\/\//.test(x.w)?'<a class="btn alt" href="'+esc(x.w)+'" target="_blank" rel="noopener">Επίσημη σελίδα</a>':"");
+  const srcUrl=(x.s.match(/https?:\/\/\S+/)||[""])[0], srcName=x.s.split("|")[0].trim();
+  const hours=(x.h&&!/^Δεν αναφέρεται$/i.test(x.h))?'<div class="det"><span>Ωράριο:</span> '+esc(x.h)+'</div>':"";
+  return '<article class="card"><div class="cat">'+esc(x.c)+'</div><h2>'+esc(x.n)+'</h2>'
+  +(x.a?'<div class="row"><span>📍</span> '+esc(x.a)+'</div>':"")
+  +(acts?'<div class="acts">'+acts+'</div>':"")
+  +((x.t&&!/^\d{10}$/.test(x.t.trim()))?'<div class="det"><span>Τηλέφωνα:</span> '+esc(x.t)+'</div>':"")
+  +'<div class="desc">'+esc(x.d)+'</div>'
+  +hours
+  +(x.p?'<div class="det"><span>Προϋποθέσεις:</span> '+esc(x.p)+'</div>':"")
+  +'<div class="meta"><span class="ok">✓ Ελεγμένο '+esc(x.l)+'</span><span class="src">Πηγή: '+(srcUrl?'<a href="'+esc(srcUrl)+'" target="_blank" rel="noopener">'+esc(srcName)+'</a>':esc(srcName))+'</span></div></article>'}).join("");
+}
+let MUNIS=[];
+const MCOUNT=m=>DATA.filter(x=>x.m===m).length;
+function initData(){
+ MUNIS=[...new Set(DATA.map(x=>x.m))].sort((a,b)=>a.localeCompare(b,"el"));
+ $("muni").innerHTML=MUNIS.map(m=>'<option value="'+esc(m)+'">'+esc(m)+' ('+MCOUNT(m)+')</option>').join("");
+ $("muni").value=MUNIS.slice().sort((a,b)=>MCOUNT(b)-MCOUNT(a))[0];
+ try{const sv=localStorage.getItem("et_muni");if(sv&&MUNIS.includes(sv))$("muni").value=sv}catch(e){}
+ buildChips(); render();
+}
+function buildChips(){const mm=$("muni").value;const cnt=i=>{const g=GROUPS[i][1];return DATA.filter(x=>x.m===mm&&(g===null||g.includes(x.c))).length};if(cnt(grp)===0)grp=0;$("chips").innerHTML=GROUPS.map((g,i)=>[i,cnt(i)]).filter(a=>a[1]>0).map(a=>'<button class="chip'+(a[0]===grp?' on':'')+'" data-i="'+a[0]+'">'+esc(GROUPS[a[0]][0])+' <span class="cn">'+a[1]+'</span></button>').join("")}
+$("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;grp=+b.dataset.i;buildChips();render()});
+$("q").addEventListener("input",render);
+$("muni").addEventListener("change",()=>{try{localStorage.setItem("et_muni",$("muni").value)}catch(e){}buildChips();render()});
+function loadData(){
+ $("grid").innerHTML='<div class="empty">Фορτώνονται οι δομές…</div>';
+ fetch("domes.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()})
+  .then(j=>{DATA=j;initData()})
+  .catch(()=>{$("grid").innerHTML='<div class="empty">Δεν άνοιξαν οι δομές. Ελέγξτε τη σύνδεσή σας. <button class="chip" id="retry">Δοκιμή ξανά</button></div>';
+   const b=$("retry");if(b)b.addEventListener("click",loadData)});
+}
+loadData();
+const on=document.querySelector('nav a.on');if(on&&on.scrollIntoView){try{on.scrollIntoView({inline:'center',block:'nearest'})}catch(e){}}
+</script>
+<script src="/consent.js" defer></script>
+</body>
+</html>

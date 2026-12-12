@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ΔΥΠΑ: Δωρεάν εργαστήρια JobReady στην Κέρκυρα – 16 Οκτωβρίου</title>
+<meta name="description" content="Η ΔΥΠΑ διοργανώνει δωρεάν εργαστήρια JobReady στην Κέρκυρα στις 16 Οκτωβρίου 2026. Βιογραφικό, συνέντευξη, επιχειρηματικότητα – δωρεάν εγγραφή.">
+<style>
+  :root {
+    --bg: #0f1b2d;
+    --card: rgba(255,255,255,0.06);
+    --border: rgba(255,255,255,0.12);
+    --accent: #3b82f6;
+    --accent2: #60a5fa;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --green: #22c55e;
+    --green-bg: rgba(34,197,94,0.12);
+    --tag-bg: rgba(59,130,246,0.15);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: linear-gradient(135deg, #0f1b2d 0%, #1a2744 50%, #0f1b2d 100%);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    line-height: 1.7;
+  }
+  header {
+    background: rgba(15,27,45,0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    position: sticky; top: 0; z-index: 100;
+    padding: 14px 24px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  header a { color: var(--accent2); text-decoration: none; font-weight: 700; font-size: 1.1rem; }
+  .back { font-size: 0.85rem; color: var(--muted); }
+  .back:hover { color: var(--text); }
+  main { max-width: 780px; margin: 0 auto; padding: 40px 20px 60px; }
+  .tag {
+    display: inline-block;
+    background: var(--tag-bg);
+    border: 1px solid rgba(59,130,246,0.3);
+    color: var(--accent2);
+    font-size: 0.75rem; font-weight: 600;
+    padding: 4px 10px; border-radius: 20px;
+    margin-bottom: 16px;
+    letter-spacing: 0.05em; text-transform: uppercase;
+  }
+  h1 {
+    font-size: clamp(1.4rem, 3vw, 1.9rem);
+    font-weight: 800; line-height: 1.3;
+    margin-bottom: 12px; color: #fff;
+  }
+  .meta { color: var(--muted); font-size: 0.85rem; margin-bottom: 28px; }
+  .highlight-box {
+    background: var(--green-bg);
+    border: 2px solid rgba(34,197,94,0.4);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-bottom: 30px;
+  }
+  .highlight-box .big { font-size: 1.2rem; font-weight: 800; color: var(--green); margin-bottom: 4px; }
+  .highlight-box p { color: var(--text); font-size: 0.92rem; }
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+  .info-tile {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+  }
+  .info-tile .label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 4px; }
+  .info-tile .value { font-size: 1rem; font-weight: 700; color: #fff; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 22px;
+  }
+  .card h2 { font-size: 1.05rem; font-weight: 700; color: var(--accent2); margin-bottom: 12px; }
+  ul { list-style: none; padding: 0; }
+  ul li {
+    padding: 7px 0 7px 20px;
+    position: relative;
+    color: var(--text); font-size: 0.95rem;
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+  }
+  ul li:last-child { border-bottom: none; }
+  ul li::before { content: '✓'; position: absolute; left: 0; color: var(--green); font-weight: 700; }
+  .cta-box {
+    background: linear-gradient(135deg, rgba(34,197,94,0.12), rgba(59,130,246,0.08));
+    border: 1px solid rgba(34,197,94,0.3);
+    border-radius: 14px;
+    padding: 24px; text-align: center;
+    margin-top: 32px;
+  }
+  .cta-box p { color: var(--muted); font-size: 0.9rem; margin-bottom: 14px; }
+  .cta-btn {
+    display: inline-block;
+    background: var(--green);
+    color: #fff; font-weight: 700;
+    padding: 12px 28px; border-radius: 8px;
+    text-decoration: none; font-size: 0.95rem;
+    transition: background 0.2s;
+  }
+  .cta-btn:hover { background: #16a34a; }
+  .source-box {
+    margin-top: 28px; padding: 14px 18px;
+    background: rgba(255,255,255,0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.82rem; color: var(--muted);
+  }
+  .source-box a { color: var(--accent2); text-decoration: none; }
+  .source-box a:hover { text-decoration: underline; }
+  footer {
+    text-align: center; padding: 30px 20px;
+    color: var(--muted); font-size: 0.8rem;
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+  }
+</style>
+<!-- SEO-META -->
+<link rel="canonical" href="https://epidomatatora.gr/dypa-jobready-kerkyra">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Επιδόματα Τώρα">
+<meta property="og:locale" content="el_GR">
+<meta property="og:title" content="ΔΥΠΑ: Δωρεάν εργαστήρια JobReady στην Κέρκυρα – 16 Οκτωβρίου 2026">
+<meta property="og:description" content="Η ΔΥΠΑ διοργανώνει δωρεάν εργαστήρια JobReady στην Κέρκυρα στις 16 Οκτωβρίου 2026. Βιογραφικό, συνέντευξη, επιχειρηματικότητα – δωρεάν εγγραφή.">
+<meta property="og:url" content="https://epidomatatora.gr/dypa-jobready-kerkyra">
+<meta property="og:image" content="https://epidomatatora.gr/og-dypa-jobready-kerkyra.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ΔΥΠΑ: Δωρεάν εργαστήρια JobReady στην Κέρκυρα – 16 Οκτωβρίου 2026">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ΔΥΠΑ: Δωρεάν εργαστήρια JobReady στην Κέρκυρα – 16 Οκτωβρίου 2026">
+<meta name="twitter:description" content="Η ΔΥΠΑ διοργανώνει δωρεάν εργαστήρια JobReady στην Κέρκυρα στις 16 Οκτωβρίου 2026. Βιογραφικό, συνέντευξη, επιχειρηματικότητα – δωρεάν εγγραφή.">
+<meta name="twitter:image" content="https://epidomatatora.gr/og-dypa-jobready-kerkyra.jpg">
+<meta property="article:published_time" content="2026-10-05T14:33:47+03:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "ΔΥΠΑ: Δωρεάν εργαστήρια JobReady στην Κέρκυρα – 16 Οκτωβρίου 2026", "description": "Η ΔΥΠΑ διοργανώνει δωρεάν εργαστήρια JobReady στην Κέρκυρα στις 16 Οκτωβρίου 2026. Βιογραφικό, συνέντευξη, επιχειρηματικότητα – δωρεάν εγγραφή.", "image": ["https://epidomatatora.gr/og-dypa-jobready-kerkyra.jpg"], "datePublished": "2026-10-05T14:33:47+03:00", "dateModified": "2026-10-05T14:33:47+03:00", "inLanguage": "el", "mainEntityOfPage": "https://epidomatatora.gr/dypa-jobready-kerkyra", "author": {"@type": "Organization", "name": "Επιδόματα Τώρα", "url": "https://epidomatatora.gr/"}, "publisher": {"@type": "Organization", "name": "Επιδόματα Τώρα", "url": "https://epidomatatora.gr/", "logo": {"@type": "ImageObject", "url": "https://epidomatatora.gr/apple-touch-icon.png"}}}</script>
+<!-- /SEO-META -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9775334253241160" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <a href="/">📋 Επιδόματα Τώρα</a>
+  <a href="/" class="back">← Πίσω στην αρχική</a>
+</header>
+
+<main>
+  <span class="tag">💼 Εργασία · ΔΥΠΑ · Δωρεάν δράσεις</span>
+  <h1>ΔΥΠΑ: Δωρεάν εργαστήρια JobReady στην Κέρκυρα στις 16 Οκτωβρίου</h1>
+  <p class="meta">📅 5 Οκτωβρίου 2026 &nbsp;|&nbsp; Πηγή: ΔΥΠΑ</p>
+
+  <div class="highlight-box">
+    <div class="big">🆓 ΔΩΡΕΑΝ συμμετοχή</div>
+    <p>Το 12ο JobReady by DYPA έρχεται στην <strong>Κέρκυρα</strong> — εργαστήρια για να βρεις δουλειά πιο εύκολα, χωρίς κόστος.</p>
+  </div>
+
+  <div class="info-grid">
+    <div class="info-tile">
+      <div class="label">📅 Ημερομηνία</div>
+      <div class="value">16 Οκτωβρίου 2026</div>
+    </div>
+    <div class="info-tile">
+      <div class="label">🕙 Ώρα</div>
+      <div class="value">10:30 – 18:30</div>
+    </div>
+    <div class="info-tile">
+      <div class="label">📍 Τόπος</div>
+      <div class="value">Περιφέρεια Ιονίων Νήσων, Σαμάρα 13, Κέρκυρα</div>
+    </div>
+    <div class="info-tile">
+      <div class="label">💰 Κόστος</div>
+      <div class="value" style="color: var(--green);">ΔΩΡΕΑΝ</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>📚 Τι θα μάθεις στο JobReady</h2>
+    <ul>
+      <li>Πώς να συντάξεις και να παρουσιάσεις ένα δυνατό βιογραφικό</li>
+      <li>Πώς να προετοιμαστείς για συνέντευξη εργασίας</li>
+      <li>Πώς να αναδείξεις τις δεξιότητές σου στους εργοδότες</li>
+      <li>Πώς αναπτύσσεται μια επιχειρηματική ιδέα</li>
+      <li>Νέες ψηφιακές εφαρμογές της ΔΥΠΑ για αναζήτηση εργασίας</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🏢 Επιπλέον δυνατότητες</h2>
+    <ul>
+      <li><strong>CV Corner:</strong> Εξατομικευμένη βελτίωση του βιογραφικού σου</li>
+      <li><strong>Business Corner:</strong> Ατομική καθοδήγηση για επιχειρηματικές ιδέες</li>
+      <li>Στελέχη HR επιχειρήσεων που εξηγούν πώς επιλέγουν προσωπικό</li>
+    </ul>
+  </div>
+
+  <div class="cta-box">
+    <p>Η συμμετοχή είναι δωρεάν — δήλωσε συμμετοχή ηλεκτρονικά μέσω της ΔΥΠΑ</p>
+    <a href="https://www.dypa.gov.gr/stin-kerkira-to-12o-jobready-by-dypa-tin-paraskefi-16-oktovrioy-dorean-erghastiria-ghia-tin-entaksi-stin-aghora-erghasias" target="_blank" rel="noopener" class="cta-btn">Δήλωσε συμμετοχή →</a>
+  </div>
+
+  <div class="source-box">
+    <strong>Επίσημη πηγή:</strong><br>
+    <a href="https://www.dypa.gov.gr/stin-kerkira-to-12o-jobready-by-dypa-tin-paraskefi-16-oktovrioy-dorean-erghastiria-ghia-tin-entaksi-stin-aghora-erghasias" target="_blank" rel="noopener">dypa.gov.gr — 12ο JobReady by DYPA στην Κέρκυρα</a>
+  </div>
+<section data-enriched="1" class="card"><h2>Τα στοιχεία της εκδήλωσης</h2><ul><li><strong>Τι:</strong> 12ο JobReady by DYPA, δωρεάν εργαστήρια προετοιμασίας για την αγορά εργασίας.</li><li><strong>Πότε:</strong> Παρασκευή 16 Οκτωβρίου 2026, 10:30–18:30.</li><li><strong>Πού:</strong> Περιφέρεια Ιονίων Νήσων, Σαμάρα 13, Κέρκυρα (Τ.Κ. 491 00).</li><li><strong>Κόστος:</strong> η συμμετοχή ήταν δωρεάν, με δήλωση συμμετοχής στην πλατφόρμα της ΔΥΠΑ.</li></ul></section><section class="card"><h2>Τι περιλάμβανε</h2><ul><li>Βελτίωση της σύνταξης και της παρουσίασης του βιογραφικού.</li><li>Προετοιμασία για συνέντευξη εργασίας.</li><li>Ανάδειξη επαγγελματικών και οριζόντιων δεξιοτήτων (soft skills).</li><li>Παρουσιάσεις από στελέχη τμημάτων ανθρώπινου δυναμικού (HR) επιχειρήσεων για το πώς γίνεται στην πράξη η επιλογή προσωπικού.</li><li>Εμπειρίες επιχειρηματιών από τις υπηρεσίες συμβουλευτικής και τα προγράμματα Νέων Ελεύθερων Επαγγελματιών της ΔΥΠΑ.</li></ul><p class="note">Η εκδήλωση πραγματοποιήθηκε στις 16 Οκτωβρίου 2026. Για επόμενες εκδηλώσεις JobReady δείτε τις ανακοινώσεις της ΔΥΠΑ.</p></section>
+</main>
+
+<!-- SEO-DES-EPISIS -->
+<nav aria-label="Δες επίσης" style="max-width:860px;margin:28px auto;padding:18px 20px;background:#151e33;border:1px solid #26324f;border-radius:14px;font-family:'Segoe UI',Arial,sans-serif;line-height:1.45;text-align:left"><h2 style="margin:0 0 8px;font-size:18px;color:#f5a623">Δες επίσης</h2><ul style="list-style:none;margin:0;padding:0"><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/vreis-voitheia-konta-sou" style="color:#fff;text-decoration:none;font-weight:600">Βρες Βοήθεια Κοντά σου – Κοινωνικές δομές σε 66 δήμους Αττικής</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">6/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/epidoma-a21-oktovrios-2026" style="color:#fff;text-decoration:none;font-weight:600">Επίδομα Παιδιού Α21: Άνοιξε η πλατφόρμα – Έκτακτη πληρωμή 9 Οκτωβρίου</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/syntakseis-noemvriou-2026" style="color:#fff;text-decoration:none;font-weight:600">Συντάξεις Νοεμβρίου 2026: Πότε μπαίνουν τα χρήματα λόγω 28ης Οκτωβρίου</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/ensima-prin-1993-syntaxi" style="color:#fff;text-decoration:none;font-weight:600">Συντάξεις: Έχει σημασία η πρώτη ασφάλιση πριν από το 1993 – Τι ισχύει πραγματικά</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/proypologismos-2027-proschedio" style="color:#fff;text-decoration:none;font-weight:600">Κατατέθηκε στη Βουλή το Προσχέδιο Κρατικού Προϋπολογισμού 2027</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/paideias-apostasi-ekpaideutikon-stereaa" style="color:#fff;text-decoration:none;font-weight:600">Υπ. Παιδείας: Αιτήσεις απόσπασης εκπαιδευτικών ως Συντονιστών Εκπαίδευσης Προσφύγων στα Οινόφυτα</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li></ul><p style="margin:12px 0 0"><a href="/#arthra" style="color:#f5a623;font-weight:700;text-decoration:none">Όλα τα άρθρα →</a></p></nav>
+<!-- /SEO-DES-EPISIS -->
+<footer>
+  © 2026 Επιδόματα Τώρα — epidomatatora.gr &nbsp;|&nbsp; Όλες οι πληροφορίες βασίζονται σε επίσημες κυβερνητικές πηγές
+</footer>
+<script src="/consent.js" defer></script>
+</body>
+</html>
