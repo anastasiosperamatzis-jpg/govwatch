@@ -964,13 +964,22 @@ const EPIDOMATA = [
     pos: "Η αίτηση γίνεται από την επιχείρηση που θα σας προσλάβει. Ενημερώστε τον εργοδότη ότι υπάρχει το πρόγραμμα.",
     official: "https://www.dypa.gov.gr/active-employment-policies?open=1", officialName: "dypa.gov.gr",
     source: "https://www.proson.gr/ergasia/92428_dypa-anoigoyn-pano-apo-27000-theseis-ergasias-gia-anergoys-ola-ta-programmata", checked: "2026-10-01" },
-  { id: "ergastiria", slug: "dorean-ergastiria-dypa-oktovriou", title: "Δωρεάν εργαστήρια ΔΥΠΑ Οκτωβρίου", foreas: "ΔΥΠΑ", eidos: "Πρόγραμμα", cat: "ergasia", tags: ["katartisi"], status: "open",
+  { id: "e-ergastiria-dek", slug: "e-ergastiria-dypa-dekemvriou-2026", title: "Δωρεάν e-εργαστήρια ΔΥΠΑ Δεκεμβρίου 2026", foreas: "ΔΥΠΑ", eidos: "Πρόγραμμα", cat: "ergasia", tags: ["katartisi"], status: "open",
+    sum: "Δωρεάν διαδικτυακά εργαστήρια ομαδικής συμβουλευτικής για βιογραφικό, συνέντευξη εργασίας, δεξιότητες και επιχειρηματική ιδέα, από 14 έως 21 Δεκεμβρίου 2026.",
+    poso: "Δωρεάν", pote: "14 έως 21 Δεκεμβρίου 2026 (διαδικτυακά, 09:00-11:00 ή 11:30-13:30)",
+    prothesmia: "Οι αιτήσεις κλείνουν ανά εργαστήριο, από 10/12/2026 έως 17/12/2026, όπως αναγράφεται σε κάθε εργαστήριο.",
+    aitisi: "Ναι, ηλεκτρονικά στη σελίδα e-εργαστηρίων της ΔΥΠΑ",
+    dikaiouxoi: ["Όλοι οι πολίτες που θέλουν να βελτιώσουν τις δεξιότητες αναζήτησης εργασίας"],
+    pos: "Επιλέξτε εργαστήριο στη σελίδα e-εργαστηρίων της ΔΥΠΑ και πατήστε «Υποβολή αίτησης». Τον σύνδεσμο παρακολούθησης τον λαμβάνετε με e-mail πριν από την ημέρα του εργαστηρίου.",
+    official: "https://www.dypa.gov.gr/workshops", officialName: "dypa.gov.gr",
+    source: "https://www.dypa.gov.gr/workshops", checked: "2026-12-12" },
+  { id: "ergastiria", slug: "dorean-ergastiria-dypa-oktovriou", title: "Δωρεάν εργαστήρια ΔΥΠΑ Οκτωβρίου", foreas: "ΔΥΠΑ", eidos: "Πρόγραμμα", cat: "ergasia", tags: ["katartisi"], status: "past",
     sum: "103 εργαστήρια για βιογραφικό, συνέντευξη, αναζήτηση εργασίας και χρήση Τεχνητής Νοημοσύνης.",
-    poso: "Δωρεάν", pote: "Όλο τον Οκτώβριο 2026", aitisi: "Ναι, μέχρι να συμπληρωθούν οι θέσεις",
+    poso: "Δωρεάν", pote: "Όλο τον Οκτώβριο 2026 (ο κύκλος ολοκληρώθηκε)", prothesmia: "Ο κύκλος Οκτωβρίου 2026 έχει λήξει.", aitisi: "Όχι, ο κύκλος έκλεισε",
     dikaiouxoi: ["Άνεργοι", "Εργαζόμενοι που θέλουν αλλαγή καριέρας"],
     pos: "Για τα δια ζώσης εργαστήρια επικοινωνήστε με το ΚΠΑ της περιοχής σας. Για τα διαδικτυακά, εγγραφείτε στη σελίδα εργαστηρίων της ΔΥΠΑ.",
     official: "https://www.dypa.gov.gr/workshops", officialName: "dypa.gov.gr",
-    source: "https://www.newmoney.gr/roh/ergasiaka/dipa-o-oktovrios-2026-ferni-103-ergastiria-gia-viografiko-sinentefxis-ke-techniti-noimosini/", checked: "2026-10-01" },
+    source: "https://www.newmoney.gr/roh/ergasiaka/dipa-o-oktovrios-2026-ferni-103-ergastiria-gia-viografiko-sinentefxis-ke-techniti-noimosini/", checked: "2026-12-12" },
   { id: "imera-karieras", slug: "imera-karieras-dypa-athina", title: "58η Ημέρα Καριέρας ΔΥΠΑ στην Αθήνα", foreas: "ΔΥΠΑ", eidos: "Πρόγραμμα", cat: "ergasia", tags: ["apasxolisi"], status: "open",
     sum: "Εκδήλωση όπου άνεργοι και εργαζόμενοι γνωρίζουν επιχειρήσεις που προσλαμβάνουν.",
     poso: "Δωρεάν συμμετοχή", pote: "10 Οκτωβρίου 2026", aitisi: "Δείτε την επίσημη σελίδα",
@@ -1286,7 +1295,7 @@ function viewHome() {
   const popular = POPULAR.map(benefit).filter(Boolean);
   const topical = popular.length ? popular.slice(0, 3)
     : EPIDOMATA.map(b => ({ b, d: nextDateOf(b) })).sort((x, y) => x.d - y.d).slice(0, 3).map(x => x.b);
-  const programs = EPIDOMATA.filter(b => b.eidos === "Πρόγραμμα").slice(0, 3);
+  const programs = EPIDOMATA.filter(b => b.eidos === "Πρόγραμμα" && b.status !== "past").slice(0, 3);
   app.innerHTML = `<div class="wrap">
     <section class="top-banner" aria-label="Επιδόματα Τώρα: πληρωμές και επιδόματα κάθε μέρα από επίσημες πηγές"><video autoplay muted loop playsinline preload="auto" poster="/img/banner-poster.jpg" width="1280" height="720" aria-hidden="true"><source src="/img/banner-v2.mp4" type="video/mp4"></video><button class="banner-sound" type="button" aria-pressed="false" onclick="var v=this.parentNode.querySelector('video');v.muted=!v.muted;if(!v.muted){v.play();}this.textContent=v.muted?'🔇 Ενεργοποίηση ήχου':'🔊 Σίγαση';this.setAttribute('aria-pressed',String(!v.muted));">🔇 Ενεργοποίηση ήχου</button></section>
     <section class="hero" aria-labelledby="hero-h">
