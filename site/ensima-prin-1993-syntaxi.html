@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Συντάξεις: Έχει σημασία πρώτη ασφάλιση πριν | Επιδόματα Τώρα</title>
+<meta name="description" content="Όσοι ασφαλίστηκαν για πρώτη φορά πριν από την 1η Ιανουαρίου 1993 ανήκουν στην κατηγορία των «παλαιών ασφαλισμένων». Αυτό μπορεί, ανάλογα με την περίπτωση, να επηρεάζει τις συνταξιοδοτικές προϋποθέσεις.">
+<style>
+  :root {
+    --bg: #0f1b2d;
+    --card: rgba(255,255,255,0.06);
+    --border: rgba(255,255,255,0.12);
+    --accent: #3b82f6;
+    --accent2: #60a5fa;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+    --green: #22c55e;
+    --tag-bg: rgba(59,130,246,0.15);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: linear-gradient(135deg, #0f1b2d 0%, #1a2744 50%, #0f1b2d 100%);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    min-height: 100vh; line-height: 1.75;
+  }
+  header {
+    background: rgba(15,27,45,0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    position: sticky; top: 0; z-index: 100;
+    padding: 14px 24px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  header a { color: var(--accent2); text-decoration: none; font-weight: 700; font-size: 1.1rem; }
+  .back { font-size: 0.85rem; color: var(--muted); }
+  .back:hover { color: var(--text); }
+  main { max-width: 780px; margin: 0 auto; padding: 40px 20px 60px; }
+  .tag {
+    display: inline-block;
+    background: var(--tag-bg);
+    border: 1px solid rgba(59,130,246,0.3);
+    color: var(--accent2);
+    font-size: 0.75rem; font-weight: 600;
+    padding: 4px 10px; border-radius: 20px;
+    margin-bottom: 16px;
+    letter-spacing: 0.05em; text-transform: uppercase;
+  }
+  h1 {
+    font-size: clamp(1.4rem, 3vw, 1.95rem);
+    font-weight: 800; line-height: 1.3;
+    margin-bottom: 12px; color: #fff;
+  }
+  .subtitle {
+    font-size: 1rem; color: var(--muted);
+    margin-bottom: 18px; line-height: 1.6;
+  }
+  .meta { color: var(--muted); font-size: 0.82rem; margin-bottom: 28px; }
+  .meta span { margin-right: 16px; }
+
+  /* Key distinction box */
+  .distinction-box {
+    background: linear-gradient(135deg, rgba(59,130,246,0.12), rgba(96,165,250,0.06));
+    border: 1px solid rgba(59,130,246,0.35);
+    border-radius: 14px;
+    padding: 22px 24px;
+    margin-bottom: 28px;
+  }
+  .distinction-box h2 { font-size: 1rem; font-weight: 700; color: var(--accent2); margin-bottom: 12px; }
+  .distinction-row {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+    margin-top: 12px;
+  }
+  .distinction-col {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--border);
+    border-radius: 10px; padding: 14px 16px;
+  }
+  .distinction-col .col-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 6px; }
+  .distinction-col .col-val { font-size: 0.92rem; font-weight: 700; color: #fff; }
+  .distinction-col .col-desc { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
+  .distinction-col.old .col-val { color: var(--accent2); }
+  .distinction-col.new .col-val { color: var(--muted); }
+
+  /* Warning box */
+  .warning-box {
+    background: rgba(239,68,68,0.08);
+    border: 2px solid rgba(239,68,68,0.35);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-bottom: 28px;
+  }
+  .warning-box .w-title { color: var(--danger); font-weight: 800; font-size: 0.95rem; margin-bottom: 8px; }
+  .warning-box p { font-size: 0.9rem; color: #fecaca; line-height: 1.65; }
+  .warning-box ul { margin-top: 10px; padding-left: 0; list-style: none; }
+  .warning-box ul li { font-size: 0.88rem; color: #fecaca; padding: 4px 0 4px 20px; position: relative; }
+  .warning-box ul li::before { content: '✗'; position: absolute; left: 0; color: var(--danger); font-weight: 700; }
+
+  /* Card */
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px; margin-bottom: 22px;
+  }
+  .card h2 { font-size: 1.05rem; font-weight: 700; color: var(--accent2); margin-bottom: 14px; }
+  .card p { color: var(--text); font-size: 0.95rem; margin-bottom: 10px; }
+  .card p:last-child { margin-bottom: 0; }
+
+  /* General limits table */
+  .limits-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px;
+  }
+  .limit-tile {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--border);
+    border-radius: 10px; padding: 16px 18px;
+    text-align: center;
+  }
+  .limit-tile .age { font-size: 2rem; font-weight: 900; color: var(--accent2); line-height: 1; }
+  .limit-tile .years { font-size: 0.85rem; color: #fff; font-weight: 600; margin-top: 6px; }
+  .limit-tile .type { font-size: 0.75rem; color: var(--muted); margin-top: 4px; }
+
+  /* Special cases list */
+  ul.special-list { list-style: none; padding: 0; }
+  ul.special-list li {
+    padding: 11px 0 11px 24px;
+    position: relative; color: var(--text); font-size: 0.93rem;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    line-height: 1.6;
+  }
+  ul.special-list li:last-child { border-bottom: none; }
+  ul.special-list li::before { content: '▸'; position: absolute; left: 0; color: var(--accent); font-size: 0.85rem; top: 13px; }
+  ul.special-list li strong { color: #fff; }
+
+  /* Caution box */
+  .caution-box {
+    background: rgba(245,158,11,0.08);
+    border: 2px solid rgba(245,158,11,0.35);
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin: 28px 0;
+  }
+  .caution-box .c-title { color: var(--warning); font-weight: 800; font-size: 1rem; margin-bottom: 10px; }
+  .caution-box p { font-size: 0.9rem; color: #fde68a; line-height: 1.65; margin-bottom: 8px; }
+  .caution-box p:last-child { margin-bottom: 0; }
+
+  /* Source box */
+  .source-box {
+    margin-top: 28px; padding: 16px 20px;
+    background: rgba(255,255,255,0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.82rem; color: var(--muted);
+  }
+  .source-box strong { color: var(--text); display: block; margin-bottom: 8px; }
+  .source-box ul { list-style: none; padding: 0; }
+  .source-box ul li { padding: 3px 0; }
+  .source-box a { color: var(--accent2); text-decoration: none; }
+  .source-box a:hover { text-decoration: underline; }
+
+  /* Verification badge */
+  .verify-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: rgba(34,197,94,0.1);
+    border: 1px solid rgba(34,197,94,0.3);
+    border-radius: 20px; padding: 4px 12px;
+    font-size: 0.75rem; color: var(--green); font-weight: 600;
+    margin-bottom: 24px;
+  }
+
+  footer {
+    text-align: center; padding: 30px 20px;
+    color: var(--muted); font-size: 0.8rem;
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+  }
+
+  @media (max-width: 480px) {
+    .distinction-row { grid-template-columns: 1fr; }
+    .limits-grid { grid-template-columns: 1fr; }
+  }
+</style>
+<!-- SEO-META -->
+<link rel="canonical" href="https://epidomatatora.gr/ensima-prin-1993-syntaxi">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Επιδόματα Τώρα">
+<meta property="og:locale" content="el_GR">
+<meta property="og:title" content="Συντάξεις: Έχει σημασία η πρώτη ασφάλιση πριν από το 1993 – Τι ισχύει πραγματικά">
+<meta property="og:description" content="Όσοι ασφαλίστηκαν για πρώτη φορά πριν από την 1η Ιανουαρίου 1993 ανήκουν στην κατηγορία των «παλαιών ασφαλισμένων». Αυτό μπορεί, ανάλογα με την περίπτωση, να επηρεάζει τις συνταξιοδοτικές προϋποθέσεις.">
+<meta property="og:url" content="https://epidomatatora.gr/ensima-prin-1993-syntaxi">
+<meta property="og:image" content="https://epidomatatora.gr/og-ensima-prin-1993-syntaxi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Συντάξεις: Έχει σημασία η πρώτη ασφάλιση πριν από το 1993 – Τι ισχύει πραγματικά">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Συντάξεις: Έχει σημασία η πρώτη ασφάλιση πριν από το 1993 – Τι ισχύει πραγματικά">
+<meta name="twitter:description" content="Όσοι ασφαλίστηκαν για πρώτη φορά πριν από την 1η Ιανουαρίου 1993 ανήκουν στην κατηγορία των «παλαιών ασφαλισμένων». Αυτό μπορεί, ανάλογα με την περίπτωση, να επηρεάζει τις συνταξιοδοτικές προϋποθέσεις.">
+<meta name="twitter:image" content="https://epidomatatora.gr/og-ensima-prin-1993-syntaxi.jpg">
+<meta property="article:published_time" content="2026-10-05T15:29:01+03:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Συντάξεις: Έχει σημασία η πρώτη ασφάλιση πριν από το 1993 – Τι ισχύει πραγματικά", "description": "Όσοι ασφαλίστηκαν για πρώτη φορά πριν από την 1η Ιανουαρίου 1993 ανήκουν στην κατηγορία των «παλαιών ασφαλισμένων». Αυτό μπορεί, ανάλογα με την περίπτωση, να επηρεάζει τις συνταξιοδοτικές προϋποθέσεις.", "image": ["https://epidomatatora.gr/og-ensima-prin-1993-syntaxi.jpg"], "datePublished": "2026-10-05T15:29:01+03:00", "dateModified": "2026-10-05T15:29:01+03:00", "inLanguage": "el", "mainEntityOfPage": "https://epidomatatora.gr/ensima-prin-1993-syntaxi", "author": {"@type": "Organization", "name": "Επιδόματα Τώρα", "url": "https://epidomatatora.gr/"}, "publisher": {"@type": "Organization", "name": "Επιδόματα Τώρα", "url": "https://epidomatatora.gr/", "logo": {"@type": "ImageObject", "url": "https://epidomatatora.gr/apple-touch-icon.png"}}}</script>
+<!-- /SEO-META -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9775334253241160" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <a href="/">📋 Επιδόματα Τώρα</a>
+  <a href="/" class="back">← Πίσω στην αρχική</a>
+</header>
+
+<main>
+  <span class="tag">🏦 Συντάξεις · Ασφαλιστικά · e-ΕΦΚΑ</span>
+  <h1>Συντάξεις: Έχει σημασία η πρώτη ασφάλιση πριν από το 1993 – Τι ισχύει πραγματικά</h1>
+  <p class="subtitle">Όσοι ασφαλίστηκαν για πρώτη φορά πριν από την 1η Ιανουαρίου 1993 ανήκουν στην κατηγορία των «παλαιών ασφαλισμένων». Αυτό μπορεί, ανάλογα με την περίπτωση, να επηρεάζει τις συνταξιοδοτικές προϋποθέσεις.</p>
+  <p class="meta">
+    <span>📅 5 Οκτωβρίου 2026</span>
+    <span>Πηγή: e-ΕΦΚΑ · Υπουργείο Εργασίας</span>
+  </p>
+
+  <div class="verify-badge">✅ Έλεγχος στοιχείων: 5 Οκτωβρίου 2026</div>
+
+  <!-- Τι λέει κυκλοφορεί στα social media vs τι ισχύει -->
+  <div class="warning-box">
+    <div class="w-title">❌ Τι ΔΕΝ ισχύει — και κυκλοφορεί παραπλανητικά</div>
+    <p>Βλέπεις τίτλους όπως «τυχεροί όσοι έχουν έστω ένα ένσημο πριν το 1993» χωρίς καμία διευκρίνιση. <strong>Αυτό είναι παραπλανητικό.</strong></p>
+    <ul>
+      <li>«Ένα ένσημο πριν το 1993 σου δίνει δικαίωμα για νωρίτερη σύνταξη» — <strong>ΛΑΘΟΣ</strong></li>
+      <li>Ένα μόνο ένσημο δεν εξασφαλίζει αυτόματα πρόωρη ή νωρίτερη σύνταξη</li>
+    </ul>
+  </div>
+
+  <!-- Η επίσημη διάκριση -->
+  <div class="distinction-box">
+    <h2>📌 Η επίσημη διάκριση του e-ΕΦΚΑ</h2>
+    <p style="font-size:0.93rem; color:var(--text);">Ο e-ΕΦΚΑ διακρίνει τους ασφαλισμένους σε δύο μεγάλες κατηγορίες, με βάση την ημερομηνία <strong>πρώτης</strong> ασφάλισης:</p>
+    <div class="distinction-row">
+      <div class="distinction-col old">
+        <div class="col-label">Παλαιοί ασφαλισμένοι</div>
+        <div class="col-val">Πριν 1/1/1993</div>
+        <div class="col-desc">Ισχύουν ειδικές και μεταβατικές διατάξεις σε συγκεκριμένες κατηγορίες</div>
+      </div>
+      <div class="distinction-col new">
+        <div class="col-label">Νέοι ασφαλισμένοι</div>
+        <div class="col-val">Από 1/1/1993 και μετά</div>
+        <div class="col-desc">Ισχύουν τα γενικά όρια ηλικίας — 62 ή 67 έτη</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Γενικά όρια σήμερα -->
+  <div class="card">
+    <h2>📊 Τα γενικά όρια συνταξιοδότησης σήμερα (e-ΕΦΚΑ)</h2>
+    <p>Σύμφωνα με τον e-ΕΦΚΑ, τα <strong>γενικά όρια</strong> για πλήρη σύνταξη λόγω γήρατος είναι:</p>
+    <div class="limits-grid">
+      <div class="limit-tile">
+        <div class="age">62</div>
+        <div class="years">40 έτη / 12.000 ημέρες</div>
+        <div class="type">Πλήρης σύνταξη</div>
+      </div>
+      <div class="limit-tile">
+        <div class="age">67</div>
+        <div class="years">15 έτη / 4.500 ημέρες</div>
+        <div class="type">Πλήρης σύνταξη</div>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:0.88rem; color:var(--muted);">Αυτά είναι τα γενικά όρια. Υπάρχουν ειδικές και μεταβατικές διατάξεις που μπορεί να οδηγούν σε διαφορετικά όρια ανάλογα με την περίπτωση.</p>
+  </div>
+
+  <!-- Γιατί μπορεί να έχει σημασία το 1993 -->
+  <div class="card">
+    <h2>✅ Γιατί μπορεί να είναι σημαντικό το «πριν από το 1993»</h2>
+    <p>Υπάρχουν <strong>ειδικές και μεταβατικές διατάξεις</strong> στις οποίες η ημερομηνία πρώτης ασφάλισης αποτελεί βασικό κριτήριο. Ενδεικτικά:</p>
+    <ul class="special-list">
+      <li><strong>Βαρέα και Ανθυγιεινά Επαγγέλματα (ΒΑΕ):</strong> Ορισμένες διατάξεις αφορούν ειδικά ασφαλισμένους μέχρι 31/12/1992 — με χαμηλότερα ηλικιακά όρια</li>
+      <li><strong>Παλαιοί ασφαλισμένοι ΙΚΑ:</strong> Για όσους είχαν θεμελιώσει δικαίωμα έως 31/12/2012, ισχύουν ειδικές μεταβατικές προϋποθέσεις</li>
+      <li><strong>Δημόσιος τομέας:</strong> Υπάλληλοι που διορίστηκαν ή ασφαλίστηκαν πριν το 1993 μπορεί να εμπίπτουν σε διαφορετικά καθεστώτα συνταξιοδότησης</li>
+      <li><strong>Ειδικά ταμεία (πρώην):</strong> Ασφαλισμένοι σε τράπεζες, ΔΕΚΟ, που είχαν ιδιαίτερα συνταξιοδοτικά καθεστώτα πριν την ενοποίηση</li>
+    </ul>
+  </div>
+
+  <!-- Τι πρέπει να ελέγξεις -->
+  <div class="card">
+    <h2>🔍 Τι πρέπει να ελεγχθεί συνολικά</h2>
+    <p>Για να κριθεί αν κάποιος δικαιούται σύνταξη και σε ποια ηλικία, πρέπει να εξεταστούν <strong>συνολικά</strong>:</p>
+    <ul class="special-list">
+      <li>Η <strong>ημερομηνία πρώτης ασφάλισης</strong> — πριν ή μετά την 1/1/1993</li>
+      <li>Ο <strong>συνολικός χρόνος ασφάλισης</strong> και ο αριθμός ημερών/ενσήμων</li>
+      <li>Το <strong>ηλικιακό όριο</strong> που ισχύει για τη συγκεκριμένη κατηγορία</li>
+      <li>Ο <strong>ασφαλιστικός φορέας</strong> (ΙΚΑ, ΟΑΕΕ, δημόσιο, ειδικό ταμείο)</li>
+      <li>Τυχόν <strong>ειδικές ή μεταβατικές διατάξεις</strong> που ισχύουν για την κατηγορία</li>
+    </ul>
+  </div>
+
+  <!-- ΠΡΟΣΟΧΗ box -->
+  <div class="caution-box">
+    <div class="c-title">⚠️ ΠΡΟΣΟΧΗ</div>
+    <p>Η πρώτη ασφάλιση πριν από την <strong>1/1/1993</strong> μπορεί να επηρεάζει το συνταξιοδοτικό καθεστώς, όμως <strong>ένα μόνο ένσημο πριν από το 1993 δεν εξασφαλίζει αυτόματα πρόωρη ή νωρίτερη σύνταξη.</strong></p>
+    <p>Κάθε περίπτωση εξετάζεται ξεχωριστά. Για τη χορήγηση σύνταξης απαιτείται να πληρούνται <strong>όλες</strong> οι νόμιμες προϋποθέσεις: χρόνος ασφάλισης, ηλικία, φορέας και τυχόν ειδικές διατάξεις.</p>
+  </div>
+
+  <!-- Πού να ελέγξεις -->
+  <div class="card">
+    <h2>🏛️ Πού να ελέγξεις επίσημα την περίπτωσή σου</h2>
+    <ul class="special-list">
+      <li>Ηλεκτρονικά στο <strong>efka.gov.gr</strong> — Ατομικός Λογαριασμός Ασφάλισης (για το ιστορικό ενσήμων σου)</li>
+      <li>Στις <strong>υπηρεσίες e-ΕΦΚΑ</strong> της περιοχής σου — για εκτίμηση συνταξιοδοτικού δικαιώματος</li>
+      <li>Στο <strong>Υπουργείο Εργασίας</strong> (minlab.gr) — για νομοθεσία και ειδικές κατηγορίες</li>
+    </ul>
+  </div>
+
+  <!-- Πηγές -->
+  <div class="source-box">
+    <strong>📚 Επίσημες πηγές</strong>
+    <ul>
+      <li>→ <a href="https://www.e-efka.gov.gr/el/syntaxioychoi" target="_blank" rel="noopener">e-ΕΦΚΑ — Συνταξιούχοι (ενότητα συντάξεων)</a></li>
+      <li>→ <a href="https://www.e-efka.gov.gr/el/syntaxioychoi/elektronike-aitese-syntaxiodoteses" target="_blank" rel="noopener">e-ΕΦΚΑ — Ηλεκτρονική αίτηση συνταξιοδότησης</a></li>
+    </ul>
+  </div>
+
+</main>
+
+<!-- SEO-DES-EPISIS -->
+<nav aria-label="Δες επίσης" style="max-width:860px;margin:28px auto;padding:18px 20px;background:#151e33;border:1px solid #26324f;border-radius:14px;font-family:'Segoe UI',Arial,sans-serif;line-height:1.45;text-align:left"><h2 style="margin:0 0 8px;font-size:18px;color:#f5a623">Δες επίσης</h2><ul style="list-style:none;margin:0;padding:0"><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/vreis-voitheia-konta-sou" style="color:#fff;text-decoration:none;font-weight:600">Βρες Βοήθεια Κοντά σου – Κοινωνικές δομές σε 66 δήμους Αττικής</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">6/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/epidoma-a21-oktovrios-2026" style="color:#fff;text-decoration:none;font-weight:600">Επίδομα Παιδιού Α21: Άνοιξε η πλατφόρμα – Έκτακτη πληρωμή 9 Οκτωβρίου</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/syntakseis-noemvriou-2026" style="color:#fff;text-decoration:none;font-weight:600">Συντάξεις Νοεμβρίου 2026: Πότε μπαίνουν τα χρήματα λόγω 28ης Οκτωβρίου</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/proypologismos-2027-proschedio" style="color:#fff;text-decoration:none;font-weight:600">Κατατέθηκε στη Βουλή το Προσχέδιο Κρατικού Προϋπολογισμού 2027</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/paideias-apostasi-ekpaideutikon-stereaa" style="color:#fff;text-decoration:none;font-weight:600">Υπ. Παιδείας: Αιτήσεις απόσπασης εκπαιδευτικών ως Συντονιστών Εκπαίδευσης Προσφύγων στα Οινόφυτα</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/dypa-jobready-kerkyra" style="color:#fff;text-decoration:none;font-weight:600">ΔΥΠΑ: Δωρεάν εργαστήρια JobReady στην Κέρκυρα – 16 Οκτωβρίου 2026</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li></ul><p style="margin:12px 0 0"><a href="/#arthra" style="color:#f5a623;font-weight:700;text-decoration:none">Όλα τα άρθρα →</a></p></nav>
+<!-- /SEO-DES-EPISIS -->
+<footer>
+  © 2026 Επιδόματα Τώρα — epidomatatora.gr &nbsp;|&nbsp; Όλες οι πληροφορίες βασίζονται σε επίσημες κυβερνητικές πηγές
+</footer>
+<script src="/consent.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Επίδομα Παιδιού Α21: Άνοιξε πλατφόρμα – Έκτακτη πληρωμή</title>
+<meta name="description" content="Η πλατφόρμα Α21 του ΟΠΕΚΑ άνοιξε στις 5 Οκτωβρίου 2026. Αιτήσεις έως 13 Νοεμβρίου. Έκτακτη πληρωμή στις 9 Οκτωβρίου για συγκεκριμένες περιπτώσεις.">
+<style>
+  :root {
+    --bg: #0f1b2d;
+    --card: rgba(255,255,255,0.06);
+    --border: rgba(255,255,255,0.12);
+    --accent: #3b82f6;
+    --accent2: #60a5fa;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --warning: #f59e0b;
+    --green: #22c55e;
+    --red: #ef4444;
+    --tag-bg: rgba(59,130,246,0.15);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: linear-gradient(135deg, #0f1b2d 0%, #1a2744 50%, #0f1b2d 100%);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    min-height: 100vh; line-height: 1.7;
+  }
+  header {
+    background: rgba(15,27,45,0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    position: sticky; top: 0; z-index: 100;
+    padding: 14px 24px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  header a { color: var(--accent2); text-decoration: none; font-weight: 700; font-size: 1.1rem; }
+  .back { font-size: 0.85rem; color: var(--muted); }
+  main { max-width: 780px; margin: 0 auto; padding: 40px 20px 60px; }
+
+  .tag {
+    display: inline-block;
+    background: var(--tag-bg);
+    border: 1px solid rgba(59,130,246,0.3);
+    color: var(--accent2);
+    font-size: 0.75rem; font-weight: 600;
+    padding: 4px 10px; border-radius: 20px;
+    margin-bottom: 16px;
+    letter-spacing: 0.05em; text-transform: uppercase;
+  }
+  h1 {
+    font-size: clamp(1.5rem, 3.5vw, 2.1rem);
+    font-weight: 900; line-height: 1.25;
+    margin-bottom: 12px; color: #fff;
+  }
+  .subtitle { font-size: 1rem; color: var(--muted); margin-bottom: 16px; line-height: 1.6; }
+  .meta { color: var(--muted); font-size: 0.82rem; margin-bottom: 28px; }
+
+  /* Big announce */
+  .announce-box {
+    background: linear-gradient(135deg, rgba(34,197,94,0.12), rgba(59,130,246,0.08));
+    border: 2px solid rgba(34,197,94,0.4);
+    border-radius: 16px;
+    padding: 22px 26px;
+    margin-bottom: 28px;
+    text-align: center;
+  }
+  .announce-box .a-title {
+    font-size: 1.3rem; font-weight: 900; color: #fff;
+    margin-bottom: 6px; line-height: 1.3;
+  }
+  .announce-box .a-sub { font-size: 0.95rem; color: #86efac; margin-bottom: 10px; }
+  .announce-box .a-dates {
+    display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 10px;
+  }
+  .a-date-chip {
+    background: rgba(59,130,246,0.2);
+    border: 1px solid rgba(59,130,246,0.4);
+    border-radius: 20px;
+    padding: 5px 14px;
+    font-size: 0.85rem; color: var(--accent2); font-weight: 700;
+  }
+
+  /* Warning box */
+  .warn-box {
+    background: linear-gradient(135deg, rgba(239,68,68,0.12), rgba(245,158,11,0.06));
+    border: 2px solid rgba(239,68,68,0.35);
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin-bottom: 22px;
+  }
+  .warn-box .w-title {
+    font-size: 1rem; font-weight: 800; color: #fca5a5;
+    margin-bottom: 10px;
+  }
+  .warn-box p { font-size: 0.92rem; color: var(--text); line-height: 1.6; }
+  .warn-box p + p { margin-top: 8px; }
+
+  /* Info box */
+  .info-box {
+    background: linear-gradient(135deg, rgba(59,130,246,0.1), rgba(96,165,250,0.05));
+    border: 1px solid rgba(59,130,246,0.3);
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin-bottom: 22px;
+  }
+  .info-box .i-title {
+    font-size: 1rem; font-weight: 800; color: var(--accent2);
+    margin-bottom: 10px;
+  }
+
+  /* Key date */
+  .key-dates {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 14px; margin-bottom: 24px;
+  }
+  .kd-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  .kd-header {
+    padding: 14px 18px 10px;
+    text-align: center;
+  }
+  .kd-header.green { background: linear-gradient(135deg, #15803d, #166534); }
+  .kd-header.orange { background: linear-gradient(135deg, #b45309, #92400e); }
+  .kd-num { font-size: 2rem; font-weight: 900; color: #fff; line-height: 1; }
+  .kd-month { font-size: 0.85rem; font-weight: 700; color: rgba(255,255,255,0.85); margin-top: 2px; }
+  .kd-body { padding: 14px 16px; font-size: 0.88rem; color: var(--text); line-height: 1.6; }
+  .kd-label { font-weight: 700; color: var(--accent2); display: block; margin-bottom: 4px; }
+
+  /* Card */
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 24px; margin-bottom: 22px;
+  }
+  .card h2 { font-size: 1.05rem; font-weight: 700; color: var(--accent2); margin-bottom: 12px; }
+  .card p { font-size: 0.93rem; color: var(--text); margin-bottom: 8px; line-height: 1.65; }
+  .card p:last-child { margin-bottom: 0; }
+
+  /* Info list */
+  ul.info-list { list-style: none; padding: 0; }
+  ul.info-list li {
+    padding: 9px 0 9px 22px;
+    position: relative; font-size: 0.92rem; color: var(--text);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    line-height: 1.55;
+  }
+  ul.info-list li:last-child { border-bottom: none; }
+  ul.info-list li::before { content: '▸'; position: absolute; left: 0; color: var(--accent); }
+
+  /* Source badge */
+  .source-badge {
+    background: rgba(34,197,94,0.1);
+    border: 1px solid rgba(34,197,94,0.3);
+    border-radius: 10px;
+    padding: 12px 18px;
+    text-align: center;
+    font-size: 0.85rem; color: var(--green);
+    font-weight: 600; margin-bottom: 28px;
+  }
+
+  /* Source box */
+  .source-box {
+    margin-top: 28px; padding: 14px 18px;
+    background: rgba(255,255,255,0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.82rem; color: var(--muted);
+  }
+  .source-box strong { color: var(--text); display: block; margin-bottom: 6px; }
+  .source-box a { color: var(--accent2); text-decoration: none; }
+  .source-box a:hover { text-decoration: underline; }
+
+  footer {
+    text-align: center; padding: 30px 20px;
+    color: var(--muted); font-size: 0.8rem;
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+  }
+
+  @media (max-width: 480px) {
+    .key-dates { grid-template-columns: 1fr; }
+  }
+</style>
+<!-- SEO-META -->
+<link rel="canonical" href="https://epidomatatora.gr/epidoma-a21-oktovrios-2026">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Επιδόματα Τώρα">
+<meta property="og:locale" content="el_GR">
+<meta property="og:title" content="Επίδομα Παιδιού Α21: Άνοιξε η πλατφόρμα – Έκτακτη πληρωμή 9 Οκτωβρίου">
+<meta property="og:description" content="Η πλατφόρμα Α21 του ΟΠΕΚΑ άνοιξε στις 5 Οκτωβρίου 2026. Αιτήσεις έως 13 Νοεμβρίου. Έκτακτη πληρωμή στις 9 Οκτωβρίου για συγκεκριμένες περιπτώσεις.">
+<meta property="og:url" content="https://epidomatatora.gr/epidoma-a21-oktovrios-2026">
+<meta property="og:image" content="https://epidomatatora.gr/og-epidoma-a21-oktovrios-2026.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Επίδομα Παιδιού Α21: Άνοιξε η πλατφόρμα – Έκτακτη πληρωμή 9 Οκτωβρίου">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Επίδομα Παιδιού Α21: Άνοιξε η πλατφόρμα – Έκτακτη πληρωμή 9 Οκτωβρίου">
+<meta name="twitter:description" content="Η πλατφόρμα Α21 του ΟΠΕΚΑ άνοιξε στις 5 Οκτωβρίου 2026. Αιτήσεις έως 13 Νοεμβρίου. Έκτακτη πληρωμή στις 9 Οκτωβρίου για συγκεκριμένες περιπτώσεις.">
+<meta name="twitter:image" content="https://epidomatatora.gr/og-epidoma-a21-oktovrios-2026.jpg">
+<meta property="article:published_time" content="2026-10-05T15:46:52+03:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Επίδομα Παιδιού Α21: Άνοιξε η πλατφόρμα – Έκτακτη πληρωμή 9 Οκτωβρίου", "description": "Η πλατφόρμα Α21 του ΟΠΕΚΑ άνοιξε στις 5 Οκτωβρίου 2026. Αιτήσεις έως 13 Νοεμβρίου. Έκτακτη πληρωμή στις 9 Οκτωβρίου για συγκεκριμένες περιπτώσεις.", "image": ["https://epidomatatora.gr/og-epidoma-a21-oktovrios-2026.jpg"], "datePublished": "2026-10-05T15:46:52+03:00", "dateModified": "2026-10-05T15:46:52+03:00", "inLanguage": "el", "mainEntityOfPage": "https://epidomatatora.gr/epidoma-a21-oktovrios-2026", "author": {"@type": "Organization", "name": "Επιδόματα Τώρα", "url": "https://epidomatatora.gr/"}, "publisher": {"@type": "Organization", "name": "Επιδόματα Τώρα", "url": "https://epidomatatora.gr/", "logo": {"@type": "ImageObject", "url": "https://epidomatatora.gr/apple-touch-icon.png"}}}</script>
+<!-- /SEO-META -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9775334253241160" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <a href="/">📋 Επιδόματα Τώρα</a>
+  <a href="/" class="back">← Πίσω στην αρχική</a>
+</header>
+
+<main>
+  <span class="tag">👶 Επίδομα Παιδιού · ΟΠΕΚΑ · Οκτώβριος 2026</span>
+  <h1>Επίδομα Παιδιού Α21: Άνοιξε η πλατφόρμα – Έκτακτη πληρωμή 9 Οκτωβρίου</h1>
+  <p class="subtitle">Από 5 Οκτωβρίου 2026 είναι ανοιχτή ξανά η πλατφόρμα Α21 για νέες αιτήσεις και τροποποιήσεις. Παράλληλα, ο ΟΠΕΚΑ ανακοίνωσε έκτακτη πληρωμή στις 9 Οκτωβρίου — αλλά αφορά συγκεκριμένες περιπτώσεις μόνο.</p>
+  <p class="meta">📅 5 Οκτωβρίου 2026 &nbsp;|&nbsp; Πηγή: ΟΠΕΚΑ – επίσημη ανακοίνωση</p>
+
+  <div class="announce-box">
+    <div class="a-title">✅ ΕΠΙΔΟΜΑ ΠΑΙΔΙΟΥ Α21 – ΑΝΟΙΞΕ Η ΠΛΑΤΦΟΡΜΑ</div>
+    <div class="a-sub">Αιτήσεις και τροποποιήσεις από 5 Οκτωβρίου 2026</div>
+    <div class="a-dates">
+      <span class="a-date-chip">📅 Έναρξη: 5 Οκτωβρίου 2026</span>
+      <span class="a-date-chip">⏰ Λήξη: 13 Νοεμβρίου 2026, 18:00</span>
+      <span class="a-date-chip">💰 Πληρωμή: 9 Οκτωβρίου (ειδικές περιπτώσεις)</span>
+    </div>
+  </div>
+
+  <div class="source-badge">✅ Επίσημη ανακοίνωση ΟΠΕΚΑ — 5 Οκτωβρίου 2026</div>
+
+  <!-- Ημερομηνίες κλειδιά -->
+  <div class="key-dates">
+    <div class="kd-card">
+      <div class="kd-header green">
+        <div class="kd-num">13/11</div>
+        <div class="kd-month">ΠΡΟΘΕΣΜΙΑ ΑΙΤΗΣΕΩΝ</div>
+      </div>
+      <div class="kd-body">
+        <span class="kd-label">Έως 13 Νοεμβρίου 2026</span>
+        Μπορείς να υποβάλεις νέα αίτηση ή να τροποποιήσεις υπάρχουσα έως τις 18:00 της 13ης Νοεμβρίου.
+      </div>
+    </div>
+    <div class="kd-card">
+      <div class="kd-header orange">
+        <div class="kd-num">9/10</div>
+        <div class="kd-month">ΕΚΤΑΚΤΗ ΠΛΗΡΩΜΗ</div>
+      </div>
+      <div class="kd-body">
+        <span class="kd-label">9 Οκτωβρίου 2026</span>
+        Έκτακτη συμπληρωματική πληρωμή μόνο για αιτήσεις με εκκρεμότητα στην εγγραφή παιδιών λόγω τεχνικού προβλήματος.
+      </div>
+    </div>
+  </div>
+
+  <!-- Σημαντική προσοχή -->
+  <div class="warn-box">
+    <div class="w-title">⚠️ ΠΡΟΣΟΧΗ: Η πληρωμή της 9ης Οκτωβρίου δεν αφορά όλους</div>
+    <p>Η έκτακτη συμπληρωματική πληρωμή της <strong>Παρασκευής 9 Οκτωβρίου</strong> αφορά αποκλειστικά αιτήσεις στις οποίες υπήρχε εκκρεμότητα στην ολοκλήρωση της διαδικασίας φοίτησης/εγγραφής παιδιών στην επόμενη τάξη, λόγω τεχνικού προβλήματος.</p>
+    <p><strong>Δεν αφορά όσους κάνουν νέα αίτηση από σήμερα.</strong> Αν υποβάλεις νέα αίτηση τώρα, η πληρωμή γίνεται με τον κανονικό κύκλο πληρωμών — όχι στις 9 Οκτωβρίου.</p>
+  </div>
+
+  <!-- Τι μπορείς να κάνεις τώρα -->
+  <div class="card">
+    <h2>📝 Τι μπορείς να κάνεις τώρα στην πλατφόρμα</h2>
+    <ul class="info-list">
+      <li>Υποβολή <strong>νέας αίτησης</strong> για το Επίδομα Παιδιού Α21</li>
+      <li><strong>Τροποποίηση</strong> υπάρχουσας αίτησης (π.χ. αλλαγή στοιχείων παιδιών)</li>
+      <li>Ενημέρωση στοιχείων σχολικής εγγραφής παιδιών για τη νέα σχολική χρονιά</li>
+      <li>Υποβολή δικαιολογητικών που τυχόν εκκρεμούν</li>
+    </ul>
+  </div>
+
+  <!-- Πώς να κάνεις αίτηση -->
+  <div class="info-box">
+    <div class="i-title">🖥️ Πώς γίνεται η αίτηση</div>
+    <ul class="info-list">
+      <li>Είσοδος στην πλατφόρμα μέσω <strong>a21.opeka.gr</strong></li>
+      <li>Απαιτούνται κωδικοί <strong>TAXISnet</strong></li>
+      <li>Η αίτηση γίνεται αποκλειστικά <strong>ηλεκτρονικά</strong></li>
+      <li>Προθεσμία: <strong>13 Νοεμβρίου 2026 στις 18:00</strong></li>
+    </ul>
+  </div>
+
+  <!-- Ποιοι δικαιούνται -->
+  <div class="card">
+    <h2>👨‍👩‍👧 Ποιοι δικαιούνται το Α21</h2>
+    <p>Το Επίδομα Παιδιού Α21 χορηγείται σε οικογένειες με εισοδηματικά και περιουσιακά κριτήρια. Βασικές προϋποθέσεις:</p>
+    <ul class="info-list">
+      <li>Τουλάχιστον ένα εξαρτώμενο τέκνο κάτω των 18 ετών (ή 24 αν σπουδάζει)</li>
+      <li>Μόνιμη κατοικία στην Ελλάδα</li>
+      <li>Πλήρωση εισοδηματικών ορίων (εξαρτώνται από τη σύνθεση της οικογένειας)</li>
+      <li>Υποβολή φορολογικής δήλωσης</li>
+    </ul>
+    <p>Για τα ακριβή εισοδηματικά όρια και τις προϋποθέσεις, ανατρέξτε στο <strong>a21.opeka.gr</strong>.</p>
+  </div>
+
+  <div class="source-box">
+    <strong>📚 Πηγή</strong>
+    <a href="https://www.opeka.gr" target="_blank" rel="noopener">ΟΠΕΚΑ – opeka.gr (επίσημη ανακοίνωση 5 Οκτωβρίου 2026)</a><br>
+    <a href="https://a21.opeka.gr" target="_blank" rel="noopener">Πλατφόρμα αιτήσεων: a21.opeka.gr</a>
+  </div>
+</main>
+
+<!-- SEO-DES-EPISIS -->
+<nav aria-label="Δες επίσης" style="max-width:860px;margin:28px auto;padding:18px 20px;background:#151e33;border:1px solid #26324f;border-radius:14px;font-family:'Segoe UI',Arial,sans-serif;line-height:1.45;text-align:left"><h2 style="margin:0 0 8px;font-size:18px;color:#f5a623">Δες επίσης</h2><ul style="list-style:none;margin:0;padding:0"><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/vreis-voitheia-konta-sou" style="color:#fff;text-decoration:none;font-weight:600">Βρες Βοήθεια Κοντά σου – Κοινωνικές δομές σε 66 δήμους Αττικής</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">6/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/syntakseis-noemvriou-2026" style="color:#fff;text-decoration:none;font-weight:600">Συντάξεις Νοεμβρίου 2026: Πότε μπαίνουν τα χρήματα λόγω 28ης Οκτωβρίου</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/ensima-prin-1993-syntaxi" style="color:#fff;text-decoration:none;font-weight:600">Συντάξεις: Έχει σημασία η πρώτη ασφάλιση πριν από το 1993 – Τι ισχύει πραγματικά</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/proypologismos-2027-proschedio" style="color:#fff;text-decoration:none;font-weight:600">Κατατέθηκε στη Βουλή το Προσχέδιο Κρατικού Προϋπολογισμού 2027</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/paideias-apostasi-ekpaideutikon-stereaa" style="color:#fff;text-decoration:none;font-weight:600">Υπ. Παιδείας: Αιτήσεις απόσπασης εκπαιδευτικών ως Συντονιστών Εκπαίδευσης Προσφύγων στα Οινόφυτα</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/dypa-jobready-kerkyra" style="color:#fff;text-decoration:none;font-weight:600">ΔΥΠΑ: Δωρεάν εργαστήρια JobReady στην Κέρκυρα – 16 Οκτωβρίου 2026</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li></ul><p style="margin:12px 0 0"><a href="/#arthra" style="color:#f5a623;font-weight:700;text-decoration:none">Όλα τα άρθρα →</a></p></nav>
+<!-- /SEO-DES-EPISIS -->
+<footer>
+  © 2026 Επιδόματα Τώρα — epidomatatora.gr &nbsp;|&nbsp; Όλες οι πληροφορίες βασίζονται σε επίσημες κυβερνητικές πηγές
+</footer>
+<script src="/consent.js" defer></script>
+</body>
+</html>

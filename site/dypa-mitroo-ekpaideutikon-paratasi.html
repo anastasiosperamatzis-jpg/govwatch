@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ΔΥΠΑ: Παράταση αιτήσεων Μητρώου Εκπαιδευτικών</title>
+<meta name="description" content="Η ΔΥΠΑ δίνει παράταση έως 6 Οκτωβρίου 2026 για την 13η Συμπληρωματική Πρόσκληση του Μητρώου Αναπληρωτών και Ωρομίσθιων Εκπαιδευτικών. Αίτηση μέσω gov.gr με TAXISnet.">
+<style>
+  :root {
+    --bg: #0f1b2d;
+    --card: rgba(255,255,255,0.06);
+    --border: rgba(255,255,255,0.12);
+    --accent: #3b82f6;
+    --accent2: #60a5fa;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --warning: #f59e0b;
+    --tag-bg: rgba(59,130,246,0.15);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: linear-gradient(135deg, #0f1b2d 0%, #1a2744 50%, #0f1b2d 100%);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    line-height: 1.7;
+  }
+  header {
+    background: rgba(15,27,45,0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    position: sticky; top: 0; z-index: 100;
+    padding: 14px 24px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  header a { color: var(--accent2); text-decoration: none; font-weight: 700; font-size: 1.1rem; }
+  header a:hover { color: #fff; }
+  .back { font-size: 0.85rem; color: var(--muted); }
+  .back:hover { color: var(--text); }
+  main { max-width: 780px; margin: 0 auto; padding: 40px 20px 60px; }
+  .tag {
+    display: inline-block;
+    background: var(--tag-bg);
+    border: 1px solid rgba(59,130,246,0.3);
+    color: var(--accent2);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  h1 {
+    font-size: clamp(1.4rem, 3vw, 1.9rem);
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 12px;
+    color: #fff;
+  }
+  .meta { color: var(--muted); font-size: 0.85rem; margin-bottom: 28px; }
+  .deadline-box {
+    background: rgba(245,158,11,0.12);
+    border: 2px solid rgba(245,158,11,0.5);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-bottom: 30px;
+    display: flex; align-items: center; gap: 14px;
+  }
+  .deadline-icon { font-size: 1.8rem; flex-shrink: 0; }
+  .deadline-text strong { color: var(--warning); font-size: 1.05rem; display: block; }
+  .deadline-text span { color: var(--text); font-size: 0.9rem; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 22px;
+  }
+  .card h2 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--accent2);
+    margin-bottom: 12px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .card p { color: var(--text); font-size: 0.95rem; margin-bottom: 8px; }
+  ul { list-style: none; padding: 0; }
+  ul li {
+    padding: 7px 0 7px 20px;
+    position: relative;
+    color: var(--text);
+    font-size: 0.95rem;
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+  }
+  ul li:last-child { border-bottom: none; }
+  ul li::before {
+    content: '▸';
+    position: absolute; left: 0;
+    color: var(--accent);
+  }
+  .cta-box {
+    background: linear-gradient(135deg, rgba(59,130,246,0.15), rgba(96,165,250,0.08));
+    border: 1px solid rgba(59,130,246,0.35);
+    border-radius: 14px;
+    padding: 24px;
+    text-align: center;
+    margin-top: 32px;
+  }
+  .cta-box p { color: var(--muted); font-size: 0.9rem; margin-bottom: 14px; }
+  .cta-btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 700;
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: background 0.2s;
+  }
+  .cta-btn:hover { background: #2563eb; }
+  .source-box {
+    margin-top: 28px;
+    padding: 14px 18px;
+    background: rgba(255,255,255,0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  .source-box a { color: var(--accent2); text-decoration: none; }
+  .source-box a:hover { text-decoration: underline; }
+  footer {
+    text-align: center;
+    padding: 30px 20px;
+    color: var(--muted);
+    font-size: 0.8rem;
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+  }
+</style>
+<!-- SEO-META -->
+<link rel="canonical" href="https://epidomatatora.gr/dypa-mitroo-ekpaideutikon-paratasi">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Επιδόματα Τώρα">
+<meta property="og:locale" content="el_GR">
+<meta property="og:title" content="ΔΥΠΑ: Παράταση αιτήσεων Μητρώου Εκπαιδευτικών – 13η Συμπληρωματική Πρόσκληση">
+<meta property="og:description" content="Η ΔΥΠΑ δίνει παράταση έως 6 Οκτωβρίου 2026 για την 13η Συμπληρωματική Πρόσκληση του Μητρώου Αναπληρωτών και Ωρομίσθιων Εκπαιδευτικών. Αίτηση μέσω gov.gr με TAXISnet.">
+<meta property="og:url" content="https://epidomatatora.gr/dypa-mitroo-ekpaideutikon-paratasi">
+<meta property="og:image" content="https://epidomatatora.gr/og-dypa-mitroo-ekpaideutikon-paratasi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ΔΥΠΑ: Παράταση αιτήσεων Μητρώου Εκπαιδευτικών – 13η Συμπληρωματική Πρόσκληση">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ΔΥΠΑ: Παράταση αιτήσεων Μητρώου Εκπαιδευτικών – 13η Συμπληρωματική Πρόσκληση">
+<meta name="twitter:description" content="Η ΔΥΠΑ δίνει παράταση έως 6 Οκτωβρίου 2026 για την 13η Συμπληρωματική Πρόσκληση του Μητρώου Αναπληρωτών και Ωρομίσθιων Εκπαιδευτικών. Αίτηση μέσω gov.gr με TAXISnet.">
+<meta name="twitter:image" content="https://epidomatatora.gr/og-dypa-mitroo-ekpaideutikon-paratasi.jpg">
+<meta property="article:published_time" content="2026-10-05T14:33:47+03:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "ΔΥΠΑ: Παράταση αιτήσεων Μητρώου Εκπαιδευτικών – 13η Συμπληρωματική Πρόσκληση", "description": "Η ΔΥΠΑ δίνει παράταση έως 6 Οκτωβρίου 2026 για την 13η Συμπληρωματική Πρόσκληση του Μητρώου Αναπληρωτών και Ωρομίσθιων Εκπαιδευτικών. Αίτηση μέσω gov.gr με TAXISnet.", "image": ["https://epidomatatora.gr/og-dypa-mitroo-ekpaideutikon-paratasi.jpg"], "datePublished": "2026-10-05T14:33:47+03:00", "dateModified": "2026-10-05T14:33:47+03:00", "inLanguage": "el", "mainEntityOfPage": "https://epidomatatora.gr/dypa-mitroo-ekpaideutikon-paratasi", "author": {"@type": "Organization", "name": "Επιδόματα Τώρα", "url": "https://epidomatatora.gr/"}, "publisher": {"@type": "Organization", "name": "Επιδόματα Τώρα", "url": "https://epidomatatora.gr/", "logo": {"@type": "ImageObject", "url": "https://epidomatatora.gr/apple-touch-icon.png"}}}</script>
+<!-- /SEO-META -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9775334253241160" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <a href="/">📋 Επιδόματα Τώρα</a>
+  <a href="/" class="back">← Πίσω στην αρχική</a>
+</header>
+
+<main>
+  <span class="tag">⚙️ Εργασία · ΔΥΠΑ · Εκπαίδευση</span>
+  <h1>ΔΥΠΑ: Παράταση αιτήσεων για την 13η Συμπληρωματική Πρόσκληση του Μητρώου Εκπαιδευτικών</h1>
+  <p class="meta">📅 5 Οκτωβρίου 2026 &nbsp;|&nbsp; Πηγή: ΔΥΠΑ</p>
+
+  <div class="deadline-box">
+    <div class="deadline-icon">⏰</div>
+    <div class="deadline-text">
+      <strong>Προθεσμία: Τρίτη 6 Οκτωβρίου 2026 – ώρα 23:59</strong>
+      <span>Πρόκειται για παράταση αιτήσεων — εάν ενδιαφέρεσαι, υπόβαλε σήμερα</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>📌 Τι είναι αυτή η πρόσκληση</h2>
+    <p>Η ΔΥΠΑ έδωσε παράταση στην υποβολή αιτήσεων για την <strong>13η Συμπληρωματική Πρόσκληση του Μητρώου Αναπληρωτών και Ωρομίσθιων Εκπαιδευτικών</strong>.</p>
+    <p>Η παράταση αφορά <strong>ειδικότητες και γεωγραφικές περιοχές</strong> όπου έχουν εξαντληθεί οι ισχύοντες πίνακες κατάταξης.</p>
+  </div>
+
+  <div class="card">
+    <h2>🎯 Σκοπός του Μητρώου</h2>
+    <p>Στόχος είναι η ΔΥΠΑ να μπορεί να καλύψει <strong>άμεσα εκπαιδευτικές ανάγκες</strong> στις δομές της, με αναπληρωτές και ωρομίσθιους εκπαιδευτικούς, πλήρους ή μειωμένου ωραρίου, για χρονικό διάστημα έως ένα διδακτικό έτος.</p>
+  </div>
+
+  <div class="card">
+    <h2>📝 Πώς γίνεται η αίτηση</h2>
+    <ul>
+      <li>Ηλεκτρονικά μέσω <strong>gov.gr</strong></li>
+      <li>Απαιτούνται <strong>προσωπικοί κωδικοί TAXISnet</strong></li>
+      <li>Προθεσμία: <strong>6 Οκτωβρίου 2026, ώρα 23:59</strong></li>
+    </ul>
+  </div>
+
+  <div class="cta-box">
+    <p>Υπόβαλε την αίτησή σου ηλεκτρονικά μέσω gov.gr</p>
+    <a href="https://www.gov.gr" target="_blank" rel="noopener" class="cta-btn">Αίτηση μέσω gov.gr →</a>
+  </div>
+
+  <div class="source-box">
+    <strong>Επίσημη πηγή:</strong><br>
+    <a href="https://www.dypa.gov.gr/paratasi-ipovolis-aitiseon-ghia-tin-13i-simpliromatiki-prosklisi-toy-mitrwoy-ekpaideftikwn-tis-dypa" target="_blank" rel="noopener">dypa.gov.gr — Ανακοίνωση παράτασης 13ης Πρόσκλησης Μητρώου Εκπαιδευτικών</a>
+  </div>
+<section data-enriched="1" class="card"><h2>Τι αφορούσε η παράταση</h2><p>Η ΔΥΠΑ παρέτεινε την υποβολή αιτήσεων για την 13η Συμπληρωματική Πρόσκληση του Μητρώου Αναπληρωτών και Ωρομισθίων Εκπαιδευτικών, σε ειδικότητες και περιοχές όπου είχαν εξαντληθεί οι πίνακες κατάταξης.</p><ul><li>Άνοιγμα: Δευτέρα 5 Οκτωβρίου 2026, ώρα 12:00.</li><li>Λήξη: Τρίτη 6 Οκτωβρίου 2026, ώρα 23:59.</li><li>Θέσεις: αναπληρωτές και ωρομίσθιοι, πλήρους ή μειωμένου ωραρίου, για έως ένα διδακτικό έτος.</li></ul><p class="note">Η προθεσμία έληξε στις 6 Οκτωβρίου 2026.</p></section><section class="card"><h2>Πώς γίνεται η αίτηση</h2><p>Οι αιτήσεις υποβάλλονται ηλεκτρονικά στο gov.gr με τους κωδικούς TAXISnet. Διαδρομή: gov.gr → Εκπαίδευση → Επαγγελματίες Εκπαίδευσης → Μητρώο αναπληρωτών και ωρομισθίων εκπαιδευτικών της ΔΥΠΑ.</p></section><section class="card"><h2>Οι σχολές της ΔΥΠΑ</h2><p>Η ΔΥΠΑ είναι ο μεγαλύτερος δημόσιος φορέας Επαγγελματικής Εκπαίδευσης και Κατάρτισης στη χώρα. Το δίκτυό της περιλαμβάνει, μεταξύ άλλων, 50 Επαγγελματικές Σχολές (ΕΠΑΣ) Μαθητείας, 7 Πειραματικές ΕΠΑΣ Μαθητείας, 30 Σχολές Ανώτερης Επαγγελματικής Κατάρτισης (ΣΑΕΚ) και 6 Κέντρα Δια Βίου Μάθησης.</p></section>
+</main>
+
+<!-- SEO-DES-EPISIS -->
+<nav aria-label="Δες επίσης" style="max-width:860px;margin:28px auto;padding:18px 20px;background:#151e33;border:1px solid #26324f;border-radius:14px;font-family:'Segoe UI',Arial,sans-serif;line-height:1.45;text-align:left"><h2 style="margin:0 0 8px;font-size:18px;color:#f5a623">Δες επίσης</h2><ul style="list-style:none;margin:0;padding:0"><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/vreis-voitheia-konta-sou" style="color:#fff;text-decoration:none;font-weight:600">Βρες Βοήθεια Κοντά σου – Κοινωνικές δομές σε 66 δήμους Αττικής</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">6/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/epidoma-a21-oktovrios-2026" style="color:#fff;text-decoration:none;font-weight:600">Επίδομα Παιδιού Α21: Άνοιξε η πλατφόρμα – Έκτακτη πληρωμή 9 Οκτωβρίου</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/syntakseis-noemvriou-2026" style="color:#fff;text-decoration:none;font-weight:600">Συντάξεις Νοεμβρίου 2026: Πότε μπαίνουν τα χρήματα λόγω 28ης Οκτωβρίου</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/ensima-prin-1993-syntaxi" style="color:#fff;text-decoration:none;font-weight:600">Συντάξεις: Έχει σημασία η πρώτη ασφάλιση πριν από το 1993 – Τι ισχύει πραγματικά</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/proypologismos-2027-proschedio" style="color:#fff;text-decoration:none;font-weight:600">Κατατέθηκε στη Βουλή το Προσχέδιο Κρατικού Προϋπολογισμού 2027</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/paideias-apostasi-ekpaideutikon-stereaa" style="color:#fff;text-decoration:none;font-weight:600">Υπ. Παιδείας: Αιτήσεις απόσπασης εκπαιδευτικών ως Συντονιστών Εκπαίδευσης Προσφύγων στα Οινόφυτα</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li></ul><p style="margin:12px 0 0"><a href="/#arthra" style="color:#f5a623;font-weight:700;text-decoration:none">Όλα τα άρθρα →</a></p></nav>
+<!-- /SEO-DES-EPISIS -->
+<footer>
+  © 2026 Επιδόματα Τώρα — epidomatatora.gr &nbsp;|&nbsp; Όλες οι πληροφορίες βασίζονται σε επίσημες κυβερνητικές πηγές
+</footer>
+<script src="/consent.js" defer></script>
+</body>
+</html>

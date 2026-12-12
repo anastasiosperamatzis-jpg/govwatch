@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Συντάξεις Νοεμβρίου 2026: Πότε μπαίνουν χρήματα λόγω 28ης</title>
+<meta name="description" content="Οι συντάξεις Νοεμβρίου 2026 πληρώνονται νωρίτερα λόγω της αργίας της 28ης Οκτωβρίου. Δες πότε μπαίνουν τα χρήματα στον λογαριασμό σου — 23 ή 27 Οκτωβρίου.">
+<style>
+  :root {
+    --bg: #0f1b2d;
+    --card: rgba(255,255,255,0.06);
+    --border: rgba(255,255,255,0.12);
+    --accent: #3b82f6;
+    --accent2: #60a5fa;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --warning: #f59e0b;
+    --green: #22c55e;
+    --red: #ef4444;
+    --tag-bg: rgba(59,130,246,0.15);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: linear-gradient(135deg, #0f1b2d 0%, #1a2744 50%, #0f1b2d 100%);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    min-height: 100vh; line-height: 1.7;
+  }
+  header {
+    background: rgba(15,27,45,0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    position: sticky; top: 0; z-index: 100;
+    padding: 14px 24px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  header a { color: var(--accent2); text-decoration: none; font-weight: 700; font-size: 1.1rem; }
+  .back { font-size: 0.85rem; color: var(--muted); }
+  main { max-width: 780px; margin: 0 auto; padding: 40px 20px 60px; }
+
+  .tag {
+    display: inline-block;
+    background: var(--tag-bg);
+    border: 1px solid rgba(59,130,246,0.3);
+    color: var(--accent2);
+    font-size: 0.75rem; font-weight: 600;
+    padding: 4px 10px; border-radius: 20px;
+    margin-bottom: 16px;
+    letter-spacing: 0.05em; text-transform: uppercase;
+  }
+  h1 {
+    font-size: clamp(1.5rem, 3.5vw, 2.1rem);
+    font-weight: 900; line-height: 1.25;
+    margin-bottom: 12px; color: #fff;
+  }
+  .subtitle { font-size: 1rem; color: var(--muted); margin-bottom: 16px; line-height: 1.6; }
+  .meta { color: var(--muted); font-size: 0.82rem; margin-bottom: 28px; }
+
+  /* Hero image */
+  .hero-img {
+    width: 100%; max-width: 420px;
+    border-radius: 16px;
+    display: block; margin: 0 auto 32px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.5);
+  }
+
+  /* Big announcement */
+  .announce-box {
+    background: linear-gradient(135deg, rgba(239,68,68,0.15), rgba(245,158,11,0.08));
+    border: 2px solid rgba(239,68,68,0.4);
+    border-radius: 16px;
+    padding: 22px 26px;
+    margin-bottom: 28px;
+    text-align: center;
+  }
+  .announce-box .a-title {
+    font-size: 1.3rem; font-weight: 900; color: #fff;
+    margin-bottom: 6px; line-height: 1.3;
+  }
+  .announce-box .a-sub { font-size: 0.95rem; color: #fca5a5; }
+  .announce-box .a-reason {
+    display: inline-block;
+    background: rgba(245,158,11,0.2);
+    border: 1px solid rgba(245,158,11,0.4);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 0.82rem; color: var(--warning); font-weight: 700;
+    margin-top: 10px;
+  }
+
+  /* Date grid */
+  .date-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 16px; margin-bottom: 28px;
+  }
+  .date-card {
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  .date-header {
+    padding: 16px 20px 12px;
+    text-align: center;
+  }
+  .date-header.red { background: linear-gradient(135deg, #dc2626, #b91c1c); }
+  .date-header.blue { background: linear-gradient(135deg, #1d4ed8, #1e40af); }
+  .date-num { font-size: 2.2rem; font-weight: 900; color: #fff; line-height: 1; }
+  .date-month { font-size: 0.9rem; font-weight: 700; color: rgba(255,255,255,0.85); margin-top: 2px; }
+  .date-body {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-top: none;
+    border-radius: 0 0 16px 16px;
+    padding: 16px 18px;
+  }
+  .date-body ul { list-style: none; padding: 0; }
+  .date-body ul li {
+    padding: 6px 0 6px 20px;
+    position: relative;
+    font-size: 0.88rem; color: var(--text);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    line-height: 1.5;
+  }
+  .date-body ul li:last-child { border-bottom: none; }
+  .date-body ul li::before {
+    content: '●'; position: absolute; left: 0;
+    font-size: 0.6rem; top: 9px;
+  }
+  .date-card:first-child .date-body ul li::before { color: #ef4444; }
+  .date-card:last-child .date-body ul li::before { color: var(--accent2); }
+
+  /* Source badge */
+  .source-badge {
+    background: rgba(34,197,94,0.1);
+    border: 1px solid rgba(34,197,94,0.3);
+    border-radius: 10px;
+    padding: 12px 18px;
+    text-align: center;
+    font-size: 0.85rem; color: var(--green);
+    font-weight: 600; margin-bottom: 28px;
+  }
+
+  /* Card */
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 24px; margin-bottom: 22px;
+  }
+  .card h2 { font-size: 1.05rem; font-weight: 700; color: var(--accent2); margin-bottom: 12px; }
+  .card p { font-size: 0.93rem; color: var(--text); margin-bottom: 8px; }
+  .card p:last-child { margin-bottom: 0; }
+
+  /* Info list */
+  ul.info-list { list-style: none; padding: 0; }
+  ul.info-list li {
+    padding: 9px 0 9px 22px;
+    position: relative; font-size: 0.92rem; color: var(--text);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+  ul.info-list li:last-child { border-bottom: none; }
+  ul.info-list li::before { content: '▸'; position: absolute; left: 0; color: var(--accent); }
+
+  /* Source box */
+  .source-box {
+    margin-top: 28px; padding: 14px 18px;
+    background: rgba(255,255,255,0.03);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.82rem; color: var(--muted);
+  }
+  .source-box strong { color: var(--text); display: block; margin-bottom: 6px; }
+  .source-box a { color: var(--accent2); text-decoration: none; }
+  .source-box a:hover { text-decoration: underline; }
+
+  footer {
+    text-align: center; padding: 30px 20px;
+    color: var(--muted); font-size: 0.8rem;
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+  }
+
+  @media (max-width: 480px) {
+    .date-grid { grid-template-columns: 1fr; }
+    .date-num { font-size: 1.8rem; }
+  }
+</style>
+<!-- SEO-META -->
+<link rel="canonical" href="https://epidomatatora.gr/syntakseis-noemvriou-2026">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Επιδόματα Τώρα">
+<meta property="og:locale" content="el_GR">
+<meta property="og:title" content="Συντάξεις Νοεμβρίου 2026: Πότε μπαίνουν τα χρήματα λόγω 28ης Οκτωβρίου">
+<meta property="og:description" content="Οι συντάξεις Νοεμβρίου 2026 πληρώνονται νωρίτερα λόγω της αργίας της 28ης Οκτωβρίου. Δες πότε μπαίνουν τα χρήματα στον λογαριασμό σου — 23 ή 27 Οκτωβρίου.">
+<meta property="og:url" content="https://epidomatatora.gr/syntakseis-noemvriou-2026">
+<meta property="og:image" content="https://epidomatatora.gr/og-syntakseis-noemvriou-2026.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Συντάξεις Νοεμβρίου 2026: Πότε μπαίνουν τα χρήματα λόγω 28ης Οκτωβρίου">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Συντάξεις Νοεμβρίου 2026: Πότε μπαίνουν τα χρήματα λόγω 28ης Οκτωβρίου">
+<meta name="twitter:description" content="Οι συντάξεις Νοεμβρίου 2026 πληρώνονται νωρίτερα λόγω της αργίας της 28ης Οκτωβρίου. Δες πότε μπαίνουν τα χρήματα στον λογαριασμό σου — 23 ή 27 Οκτωβρίου.">
+<meta name="twitter:image" content="https://epidomatatora.gr/og-syntakseis-noemvriou-2026.jpg">
+<meta property="article:published_time" content="2026-10-05T15:41:01+03:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Συντάξεις Νοεμβρίου 2026: Πότε μπαίνουν τα χρήματα λόγω 28ης Οκτωβρίου", "description": "Οι συντάξεις Νοεμβρίου 2026 πληρώνονται νωρίτερα λόγω της αργίας της 28ης Οκτωβρίου. Δες πότε μπαίνουν τα χρήματα στον λογαριασμό σου — 23 ή 27 Οκτωβρίου.", "image": ["https://epidomatatora.gr/og-syntakseis-noemvriou-2026.jpg"], "datePublished": "2026-10-05T15:41:01+03:00", "dateModified": "2026-10-05T15:41:01+03:00", "inLanguage": "el", "mainEntityOfPage": "https://epidomatatora.gr/syntakseis-noemvriou-2026", "author": {"@type": "Organization", "name": "Επιδόματα Τώρα", "url": "https://epidomatatora.gr/"}, "publisher": {"@type": "Organization", "name": "Επιδόματα Τώρα", "url": "https://epidomatatora.gr/", "logo": {"@type": "ImageObject", "url": "https://epidomatatora.gr/apple-touch-icon.png"}}}</script>
+<!-- /SEO-META -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9775334253241160" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <a href="/">📋 Επιδόματα Τώρα</a>
+  <a href="/" class="back">← Πίσω στην αρχική</a>
+</header>
+
+<main>
+  <span class="tag">💰 Συντάξεις · e-ΕΦΚΑ · Νοέμβριος 2026</span>
+  <h1>Συντάξεις Νοεμβρίου 2026: Πότε μπαίνουν τα χρήματα λόγω 28ης Οκτωβρίου</h1>
+  <p class="subtitle">Οι συντάξεις Νοεμβρίου πληρώνονται νωρίτερα φέτος — η αργία της 28ης Οκτωβρίου μετατοπίζει τις ημερομηνίες πληρωμής.</p>
+  <p class="meta">📅 5 Οκτωβρίου 2026 &nbsp;|&nbsp; Πηγή: e-ΕΦΚΑ</p>
+
+  <img src="/img/syntakseis-noemvriou-2026.png" alt="Συντάξεις Νοεμβρίου 2026 – πότε μπαίνουν τα χρήματα" class="hero-img">
+
+  <div class="announce-box">
+    <div class="a-title">🏦 Οι συντάξεις Νοεμβρίου πληρώνονται ΝΩΡΙΤΕΡΑ</div>
+    <div class="a-sub">Η πληρωμή μετατοπίζεται λόγω της αργίας</div>
+    <div class="a-reason">📅 28η Οκτωβρίου — Εθνική Επέτειος</div>
+  </div>
+
+  <div class="source-badge">✅ Σύμφωνα με τον προγραμματισμό του e-ΕΦΚΑ</div>
+
+  <!-- Ημερομηνίες -->
+  <div class="date-grid">
+    <div class="date-card">
+      <div class="date-header red">
+        <div class="date-num">23</div>
+        <div class="date-month">ΟΚΤΩΒΡΙΟΥ</div>
+      </div>
+      <div class="date-body">
+        <ul>
+          <li>Μη μισθωτοί (ΟΑΕΕ, ΟΓΑ, ΕΤΑΑ)</li>
+          <li>Νέες συντάξεις (από 1/1/2017)</li>
+          <li>Επικουρικές Ιδιωτικού τομέα</li>
+        </ul>
+      </div>
+    </div>
+    <div class="date-card">
+      <div class="date-header blue">
+        <div class="date-num">27</div>
+        <div class="date-month">ΟΚΤΩΒΡΙΟΥ</div>
+      </div>
+      <div class="date-body">
+        <ul>
+          <li>Μισθωτοί (ΙΚΑ, Δημόσιο, ΝΑΤ κ.ά.)</li>
+          <li>Κύριες συντάξεις Ιδιωτικού τομέα</li>
+          <li>Συντάξεις Δημοσίου</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Γιατί νωρίτερα -->
+  <div class="card">
+    <h2>❓ Γιατί πληρώνονται νωρίτερα οι συντάξεις Νοεμβρίου;</h2>
+    <p>Κανονικά οι συντάξεις μπαίνουν στους λογαριασμούς στο τέλος του μήνα. Όταν η τελευταία εργάσιμη μέρα πέφτει σε αργία — όπως η <strong>28η Οκτωβρίου</strong> — ο e-ΕΦΚΑ προγραμματίζει την καταβολή για την προηγούμενη εργάσιμη ημέρα.</p>
+    <p>Αυτό σημαίνει ότι τα χρήματα μπαίνουν <strong>μέσα στον Οκτώβριο</strong> αντί στα τέλη Νοεμβρίου — χωρίς να χάσεις μήνα, η επόμενη πληρωμή γίνεται κανονικά τον Νοέμβριο.</p>
+  </div>
+
+  <!-- Τι να προσέξεις -->
+  <div class="card">
+    <h2>📌 Τι να θυμάσαι</h2>
+    <ul class="info-list">
+      <li>Οι ημερομηνίες ισχύουν για την <strong>πληρωμή Νοεμβρίου</strong> που γίνεται νωρίτερα</li>
+      <li>Το ποσό της σύνταξης <strong>δεν αλλάζει</strong> — αλλάζει μόνο η ημερομηνία κατάθεσης</li>
+      <li>Η πίστωση εξαρτάται και από την <strong>τράπεζά σου</strong> — μπορεί να φανεί 1-2 ημέρες αργότερα</li>
+      <li>Αν δεν έχεις δει τα χρήματα μέχρι τις <strong>29 Οκτωβρίου</strong>, επικοινώνησε με τον e-ΕΦΚΑ ή την τράπεζά σου</li>
+    </ul>
+  </div>
+
+  <div class="source-box">
+    <strong>📚 Πηγή</strong>
+    <a href="https://www.efka.gov.gr" target="_blank" rel="noopener">e-ΕΦΚΑ — efka.gov.gr (προγραμματισμός πληρωμών)</a>
+  </div>
+</main>
+
+<!-- SEO-DES-EPISIS -->
+<nav aria-label="Δες επίσης" style="max-width:860px;margin:28px auto;padding:18px 20px;background:#151e33;border:1px solid #26324f;border-radius:14px;font-family:'Segoe UI',Arial,sans-serif;line-height:1.45;text-align:left"><h2 style="margin:0 0 8px;font-size:18px;color:#f5a623">Δες επίσης</h2><ul style="list-style:none;margin:0;padding:0"><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/vreis-voitheia-konta-sou" style="color:#fff;text-decoration:none;font-weight:600">Βρες Βοήθεια Κοντά σου – Κοινωνικές δομές σε 66 δήμους Αττικής</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">6/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/epidoma-a21-oktovrios-2026" style="color:#fff;text-decoration:none;font-weight:600">Επίδομα Παιδιού Α21: Άνοιξε η πλατφόρμα – Έκτακτη πληρωμή 9 Οκτωβρίου</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/ensima-prin-1993-syntaxi" style="color:#fff;text-decoration:none;font-weight:600">Συντάξεις: Έχει σημασία η πρώτη ασφάλιση πριν από το 1993 – Τι ισχύει πραγματικά</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/proypologismos-2027-proschedio" style="color:#fff;text-decoration:none;font-weight:600">Κατατέθηκε στη Βουλή το Προσχέδιο Κρατικού Προϋπολογισμού 2027</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/paideias-apostasi-ekpaideutikon-stereaa" style="color:#fff;text-decoration:none;font-weight:600">Υπ. Παιδείας: Αιτήσεις απόσπασης εκπαιδευτικών ως Συντονιστών Εκπαίδευσης Προσφύγων στα Οινόφυτα</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li><li style="margin:0;padding:10px 0;border-top:1px solid rgba(255,255,255,.12)"><a href="/dypa-jobready-kerkyra" style="color:#fff;text-decoration:none;font-weight:600">ΔΥΠΑ: Δωρεάν εργαστήρια JobReady στην Κέρκυρα – 16 Οκτωβρίου 2026</a><div style="color:#9fb0cc;font-size:13px;margin-top:2px">5/10/2026</div></li></ul><p style="margin:12px 0 0"><a href="/#arthra" style="color:#f5a623;font-weight:700;text-decoration:none">Όλα τα άρθρα →</a></p></nav>
+<!-- /SEO-DES-EPISIS -->
+<footer>
+  © 2026 Επιδόματα Τώρα — epidomatatora.gr &nbsp;|&nbsp; Όλες οι πληροφορίες βασίζονται σε επίσημες κυβερνητικές πηγές
+</footer>
+<script src="/consent.js" defer></script>
+</body>
+</html>
