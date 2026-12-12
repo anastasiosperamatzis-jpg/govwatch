@@ -1,0 +1,82 @@
+name: Restore design once (temporary)
+
+# Προσωρινή ροή: αντιγράφει τα αρχεία του σχεδιασμού (3D λογότυπο, βίντεο, πλαϊνές
+# φωτογραφίες, άρθρα) από την ανάπτυξη Cloudflare Pages 500638f0 (11/12/2026 21:59)
+# σε ξεχωριστό κλάδο restore/design-500638f0, για έλεγχο πριν μπουν στο main.
+# Δεν αγγίζει το main και δεν δημοσιεύει τίποτα. Θα διαγραφεί μετά τη χρήση.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download files from deployment 500638f0
+        run: |
+          set -e
+          python3 - <<'EOF'
+          import os, re, urllib.request
+          BASE = "https://500638f0.epidomata-tora.pages.dev/"
+          files = """
+          index.html vreis-voitheia-konta-sou.html consent.js arthra.json favicon.svg apple-touch-icon.png
+          sitemap.xml robots.txt
+          img/a21-cover.webp img/banner-poster.jpg img/banner-v2.mp4 img/logo-poster.jpg img/logo.mp4 img/logo.webm
+          img/syntakseis-noemvriou-2026.png img/ad-efapax.jpg img/ad-farmakeio.jpg img/ad-prosfora.jpg
+          img/ad-pharmakeia.jpg img/ad-logistiko.jpg
+          anakoinosi-typoy-ypoyrgeion-ethnikis-oikonomias-kai-oikonomikon-kai.html
+          apo-7-oktovrioy-i-anadianomi-sto-programma-dorean-parochis-vivlion-toy.html
+          apopoiisi.html
+          ayli-psifiaki-karta-achaia-pass-2026-2027-chrimatodotisi-680-000.html
+          cookies.html
+          deyteri-katavoli-chrimatikoy-voithimatos-lae-opeka-7-aygoystoy-2026.html
+          domna-michailidoy-mesa-ston-noemvrio-i-deyteri-dosi-gia-tin.html
+          domna-michailidoy-prin-ta-christoygenna-to-proto-voucher-episitistikis.html
+          domna-michailidoy-stis-14-oktovrioy-anoigei-i-platforma-gia-ti.html
+          dypa-jobready-kerkyra.html dypa-mitroo-ekpaideutikon-paratasi.html ekptoseis-anergon-2026.html
+          enarxi-ypovolis-aitiseon-gia-to-programma-dimografikis-anaptyxis.html
+          ensima-prin-1993-syntaxi.html epidoma-a21-oktovrios-2026.html
+          epidoma-thermansis-2026-2027-ayxisi-30-eos-1-560-pote-oi-aitiseis.html
+          epikoinonia.html epochiako-epidoma-2026.html
+          katanomi-97-845-000-eyro-se-ota-gia-apokatastasi-fysikon-katastrofon.html
+          katavoli-tis-sympliromatikis-pliromis-epidomatos-paidioy-a21-ypovoli.html
+          o-chartis-ton-pliromon-apo-e-efka-dypa-gia-tin-periodo-19-oktovrioy.html
+          paideias-apostasi-ekpaideutikon-stereaa.html politiki-diorthoseon.html proypologismos-2027-proschedio.html
+          sygkrisi-timon-reymatos-oktovrios-2026.html syntakseis-noemvriou-2026.html syntaktiki-politiki.html
+          ypotrofia-opeka-1-000-gia-panelladikes-2026-paratasi-aitiseon-eos-16-n.html
+          """.split()
+          def get(p):
+              out = os.path.join("site", p)
+              os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
+              req = urllib.request.Request(BASE + p, headers={"User-Agent": "restore-design"})
+              with urllib.request.urlopen(req, timeout=60) as r:
+                  data = r.read()
+              open(out, "wb").write(data)
+              print(f"OK {p} {len(data)}")
+              return data
+          done = set()
+          for p in files:
+              get(p); done.add(p)
+          # δεύτερο πέρασμα: εικόνες/βίντεο που αναφέρονται σχετικά μέσα στα αρχεία
+          extra = set()
+          for p in list(done):
+              if p.endswith((".html", ".json", ".js")):
+                  t = open(os.path.join("site", p), encoding="utf-8", errors="ignore").read()
+                  for m in re.findall(r'["\'(]/?(img/[\w\-./]+\.(?:webp|jpg|jpeg|png|svg|mp4|webm|gif))', t):
+                      if m not in done: extra.add(m)
+          for p in sorted(extra):
+              try: get(p)
+              except Exception as e: print(f"MISS {p} {e}")
+          EOF
+      - name: Push to review branch
+        run: |
+          git config user.name "restore-design"
+          git config user.email "restore-design@users.noreply.github.com"
+          git checkout -b restore/design-500638f0
+          git add site
+          git commit -m "Αντιγραφή σχεδιασμού από Cloudflare ανάπτυξη 500638f0 (για έλεγχο)"
+          git push -f origin restore/design-500638f0
