@@ -103,7 +103,8 @@ function renderBenefitMain(b) {
     <nav class="breadcrumb" aria-label="Διαδρομή"><a href="/" data-link>Αρχική</a> / <a href="/epidomata" data-link>Επιδόματα</a> / <span aria-current="page">${esc(b.title)}</span></nav>
     <article class="detail-head">
       <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><span class="status">${esc(stLabel)}</span><span class="tag">${esc(b.foreas || "")}</span></div>
-      <h1>${esc(b.title)}</h1>
+      <h1>${esc(b.h1 || b.title)}</h1>
+      ${b.intro ? `<p class="intro">${esc(b.intro)}${b.introSrc ? ` <a href="${esc(b.introSrc)}" target="_blank" rel="noopener">Πηγή: ${esc(b.introSrcName || "επίσημη ανακοίνωση")}</a>` : ""}</p>` : ""}
       <p class="lede">${esc(b.sum || "")}</p>
       <p class="checked">Τελευταία ενημέρωση πληροφορίας: ${fmtNum(b.checked)}</p>
     </article>
@@ -158,7 +159,7 @@ const epidomataDir = path.join(SITE, "epidomata");
 fs.mkdirSync(epidomataDir, { recursive: true });
 for (const b of EPIDOMATA) {
   const hasPoso = confirmed(b, "poso");
-  const title = `${b.title}: δικαιούχοι, ${hasPoso ? "ποσό, " : ""}πληρωμή, αίτηση | Επιδόματα Τώρα`;
+  const title = b.h1 ? `${b.h1} | Επιδόματα Τώρα` : `${b.title}: δικαιούχοι, ${hasPoso ? "ποσό, " : ""}πληρωμή, αίτηση | Επιδόματα Τώρα`;
   const desc = `${b.sum} Ποιοι το δικαιούνται, ${hasPoso ? "ποσό, " : ""}πότε πληρώνεται, πώς γίνεται η αίτηση και επίσημη πηγή.`.slice(0, 160);
   const url = `https://epidomatatora.gr/epidomata/${b.slug}`;
   const html = buildPage({ title, desc, url, mainHtml: renderBenefitMain(b) });

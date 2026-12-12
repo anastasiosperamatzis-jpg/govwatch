@@ -767,6 +767,7 @@ footer.site .bottom { border-top: 1px solid rgba(255,255,255,.14); padding: 16px
     <article class="detail-head">
       <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><span class="status">Σε ισχύ</span><span class="tag">ΔΥΠΑ</span></div>
       <h1>58η Ημέρα Καριέρας ΔΥΠΑ στην Αθήνα</h1>
+      
       <p class="lede">Εκδήλωση όπου άνεργοι και εργαζόμενοι γνωρίζουν επιχειρήσεις που προσλαμβάνουν.</p>
       <p class="checked">Τελευταία ενημέρωση πληροφορίας: 01/10/2026</p>
     </article>
@@ -934,6 +935,9 @@ const EPIDOMATA = [
     official: "https://keaprogram.gr/", officialName: "keaprogram.gr",
     source: "https://opeka.gov.gr/258-869-403-eyro-katavallontai-se-1-008-093-dikaioychoys-tin-tetarti-30-09-2026/", checked: "2026-10-01" },
   { id: "enoikio", slug: "epistrofi-enoikiou", title: "Επιστροφή ενοικίου", foreas: "ΑΑΔΕ", eidos: "Επιστροφή", cat: "stegasi", status: "wait",
+    h1: "Επιστροφή ενοικίου 2026: Χρειάζεται αίτηση; Τι κάνεις αν δεν πληρώθηκες",
+    intro: "Δεν χρειάζεται γενική αίτηση στο gov.gr. Η επιστροφή πιστώνεται αυτόματα στον δηλωμένο IBAN. Αν δεν πληρώθηκες λόγω IBAN, δήλωσέ τον ή διόρθωσέ τον στο myAADE έως 31/12/2026. Σε ειδικές περιπτώσεις υποβάλλεις δικαιολογητικά από «Τα Αιτήματά μου».",
+    introSrc: "https://www.aade.gr/sites/default/files/2026-11/d.t._26.11.2026.pdf#page=3", introSrcName: "ΑΑΔΕ",
     sum: "Επιστροφή ενός ενοικίου τον χρόνο σε ενοικιαστές κύριας κατοικίας και φοιτητικής στέγης.",
     poso: "1/12 του ετήσιου ενοικίου, έως 800 € (+50 € ανά εξαρτώμενο παιδί)", pote: "Εφάπαξ έως το τέλος Νοεμβρίου", aitisi: "Όχι αίτηση· χρειάζεται δηλωμένο IBAN στο myAADE",
     dikaiouxoi: ["Ενοικιαστές κύριας κατοικίας με δηλωμένο μισθωτήριο", "Γονείς ή φοιτητές για φοιτητική κατοικία"],
@@ -1663,7 +1667,8 @@ function viewBenefit(slug) {
           <div class="ph">${photo(BENEFIT_IMG[b.id] || CATS[b.cat].img, 960, 360, { eager: true, sizes: "(max-width: 960px) 100vw, 800px" })}</div>
           <div class="in">
             <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><span class="status ${stClass}">${stLabel}</span>${catTag(b.cat)}<span class="tag">${esc(b.foreas)}</span></div>
-            <h1>${esc(b.title)}</h1>
+            <h1>${esc(b.h1 || b.title)}</h1>
+            ${b.intro ? `<p class="intro">${esc(b.intro)}${b.introSrc ? ` <a href="${esc(b.introSrc)}" target="_blank" rel="noopener">Πηγή: ${esc(b.introSrcName || "επίσημη ανακοίνωση")}</a>` : ""}</p>` : ""}
             <p class="lede">${esc(b.sum)}</p>
             <p class="checked" style="margin-top:10px">Τελευταία ενημέρωση πληροφορίας: ${fmtNum(b.checked)}</p>
           </div>
@@ -1697,7 +1702,7 @@ function viewBenefit(slug) {
     ${related.length ? `<section class="section">${secHead("Δείτε επίσης")}<div class="cards">${related.map(card).join("")}</div></section>` : ""}
   </div>`;
   const cat = isProg ? "Προγράμματα" : "Επιδόματα", catUrl = isProg ? "/programmata" : "/epidomata";
-  setMeta({ title: `${b.title}: δικαιούχοι, ${confirmed(b, "poso") ? "ποσό, " : ""}πληρωμή, αίτηση | Επιδόματα Τώρα`,
+  setMeta({ title: b.h1 ? `${b.h1} | Επιδόματα Τώρα` : `${b.title}: δικαιούχοι, ${confirmed(b, "poso") ? "ποσό, " : ""}πληρωμή, αίτηση | Επιδόματα Τώρα`,
     desc: `${b.sum} Ποιοι το δικαιούνται, ${confirmed(b, "poso") ? "ποσό, " : ""}πότε πληρώνεται, πώς γίνεται η αίτηση και επίσημη πηγή.`.slice(0, 160),
     img: (id => id.startsWith("/") ? "https://epidomatatora.gr" + id : imgURL(id, 1200, 630))(PHOTOS[BENEFIT_IMG[b.id] || CATS[b.cat].img][0]),
     ld: { "@context": "https://schema.org", "@graph": [
