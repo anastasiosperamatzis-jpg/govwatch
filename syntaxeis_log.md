@@ -694,3 +694,5 @@
   https://news.google.com/rss/articles/CBMikgFBVV95cUxNQXI2djVyTjA0b0pGZGN3cDdyVUJ2cnJrZFRnb2N4MHlodkxXS0FiOEpxcDl1NTdLTmZjTnlqSE90dnVaTHRBb0RSYWctbEg2QjhuTUExWmxhb1J5SmFCNUVvNElpSEF1MmdyOGlTb3NLNF9XdG9rWExmXzlPSjZqS21sb1hMSHBFa1J5MkhEeXVqdw?oc=5
 - 12/12/2026 07:14 · **Ειδήσεις: Εφορία** · Ρύθμιση οφειλών: Η πλατφόρμα της ΑΑΔΕ θα παραμείνει ανοιχτή έως τις 30 Ιουνίου 2027 - BriefingNews
   https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc0VrSi1GUTRualNMSVRPN3BnbTBNX2F6YnNkWFYzYzc3bHpOMDhpcDBQUUQyYi1oRWRaRGhkTDcxVVZPVC10clJHaWw4MkdLZDdRTXM0Q21WUjhHUmRDek5FeEVOX2tnLThtdGo3LXJHS1ZKVWNYc3ZyTWs1MWdzOHFtTms0ZUhjeEVKcnZ5dXhsd2tIbGZBRFRyWk93Y1ZiWFRFOE9nWjEzUXB1am55R1Yzc1p6emxkSGR3?oc=5
+- 12/12/2026 09:43 · **Ειδήσεις: Εφορία** · ΑΑΔΕ: Συνταξιούχος πλαστικός χειρουργός διενεργούσε αδήλωτες επεμβάσεις και κατείχε πλαστά Botox σε ιατρεία - dete.gr
+  https://news.google.com/rss/articles/CBMixAFBVV95cUxQQm5NSW83cTd4Y3F6STAzUllBVk1YYnRWUHAxYmZQUHpXNnA3d2NVdWd5REt6WlI0dlp2aHZQZlllbERjTWtyei1EcXN4Yi1QbXNWdUdhT3U2U29WSDJlR29GSndnS0c5SVNUVE9ESHFFLUxiWXFsSjh3TzZkNk9lNk1VM2YwaEpneEpQU1N3Si1WVVEwMkNmdlZxU2MtZXBtcG9iODc2UmszSzVnUm43QTNkNjJ5TWtmQVBSSjFZd3NZQmV3?oc=5
