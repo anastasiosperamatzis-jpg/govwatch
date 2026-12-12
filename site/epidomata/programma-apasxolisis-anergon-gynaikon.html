@@ -767,10 +767,10 @@ footer.site .bottom { border-top: 1px solid rgba(255,255,255,.14); padding: 16px
     <article class="detail-head">
       <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><span class="status">Σε ισχύ</span><span class="tag">ΔΥΠΑ</span></div>
       <h1>Πρόγραμμα απασχόλησης ανέργων γυναικών</h1>
-      
       <p class="lede">Επιδοτούμενες θέσεις πλήρους και μερικής απασχόλησης, με έμφαση σε μητέρες ανήλικων παιδιών.</p>
       <p class="checked">Τελευταία ενημέρωση πληροφορίας: 01/10/2026</p>
     </article>
+    
     <section class="block"><h2>Τι είναι</h2><p>Επιδοτούμενες θέσεις πλήρους και μερικής απασχόλησης, με έμφαση σε μητέρες ανήλικων παιδιών. Αρμόδιος φορέας: ΔΥΠΑ.</p></section>
     <section class="block"><h2>Ποιοι είναι δικαιούχοι</h2><ul><li>Άνεργες γυναίκες εγγεγραμμένες στη ΔΥΠΑ</li><li>Προτεραιότητα σε μητέρες ανήλικων παιδιών</li></ul></section>
     <section class="block"><h2>Προϋποθέσεις</h2><p>Δεν έχουν δημοσιευτεί αναλυτικές προϋποθέσεις. Δείτε την επίσημη πηγή για το σύνολο των προϋποθέσεων.</p></section>
@@ -934,17 +934,21 @@ const EPIDOMATA = [
     pos: "Η αίτηση γίνεται στο keaprogram.gr ή με τη βοήθεια του δήμου.",
     official: "https://keaprogram.gr/", officialName: "keaprogram.gr",
     source: "https://opeka.gov.gr/258-869-403-eyro-katavallontai-se-1-008-093-dikaioychoys-tin-tetarti-30-09-2026/", checked: "2026-10-01" },
-  { id: "enoikio", slug: "epistrofi-enoikiou", title: "Επιστροφή ενοικίου", foreas: "ΑΑΔΕ", eidos: "Επιστροφή", cat: "stegasi", status: "wait",
+  { id: "enoikio", slug: "epistrofi-enoikiou", title: "Επιστροφή ενοικίου", foreas: "ΑΑΔΕ", eidos: "Επιστροφή", cat: "stegasi", status: "open",
     h1: "Επιστροφή ενοικίου 2026: Χρειάζεται αίτηση; Τι κάνεις αν δεν πληρώθηκες",
-    intro: "Δεν χρειάζεται γενική αίτηση στο gov.gr. Η επιστροφή πιστώνεται αυτόματα στον δηλωμένο IBAN. Αν δεν πληρώθηκες λόγω IBAN, δήλωσέ τον ή διόρθωσέ τον στο myAADE έως 31/12/2026. Σε ειδικές περιπτώσεις υποβάλλεις δικαιολογητικά από «Τα Αιτήματά μου».",
-    introSrc: "https://www.aade.gr/sites/default/files/2026-11/d.t._26.11.2026.pdf#page=3", introSrcName: "ΑΑΔΕ",
+    metaDesc: "Χρειάζεται αίτηση στο gov.gr; Δες πότε η επιστροφή ενοικίου γίνεται αυτόματα και τι κάνεις στο myAADE με κωδικούς Taxisnet αν δεν πληρώθηκες.",
+    faq: [
+      ["Χρειάζεται αίτηση;", "Όχι γενική αίτηση. Για τους δικαιούχους η πληρωμή γίνεται αυτόματα στον δηλωμένο IBAN."],
+      ["Δεν πληρώθηκα λόγω IBAN. Τι κάνω;", "Έως 31/12/2026: myAADE → Μητρώο & Επικοινωνία → Δήλωση Λογαριασμού IBAN."],
+      ["Πότε χρειάζονται δικαιολογητικά;", "Μόνο στις ειδικές περιπτώσεις της ΑΑΔΕ, μέσω «Τα Αιτήματά μου» στο myAADE, έως 31/12/2026. Η προθεσμία δεν είναι ημερομηνία πληρωμής."]],
+    faqSrc: "https://www.aade.gr/sites/default/files/2026-11/d.t._26.11.2026.pdf#page=3", faqSrcName: "Ανακοίνωση ΑΑΔΕ 26/11/2026",
     sum: "Επιστροφή ενός ενοικίου τον χρόνο σε ενοικιαστές κύριας κατοικίας και φοιτητικής στέγης.",
-    poso: "1/12 του ετήσιου ενοικίου, έως 800 € (+50 € ανά εξαρτώμενο παιδί)", pote: "Εφάπαξ έως το τέλος Νοεμβρίου", aitisi: "Όχι αίτηση· χρειάζεται δηλωμένο IBAN στο myAADE",
+    poso: "1/12 του ετήσιου ενοικίου, έως 800 € (+50 € ανά εξαρτώμενο παιδί)", pote: "Καταβλήθηκε εφάπαξ τον Νοέμβριο 2026, στον δηλωμένο IBAN", aitisi: "Όχι αίτηση· χρειάζεται δηλωμένο IBAN στο myAADE",
     dikaiouxoi: ["Ενοικιαστές κύριας κατοικίας με δηλωμένο μισθωτήριο", "Γονείς ή φοιτητές για φοιτητική κατοικία"],
     proypotheseis: ["Εισόδημα έως 25.000 € για άγαμο", "Έως 35.000 € για έγγαμους (+5.000 € ανά εξαρτώμενο)", "Έως 39.000 € για μονογονεϊκές οικογένειες (+5.000 € ανά επιπλέον παιδί)", "Για την κύρια κατοικία, ακίνητη περιουσία έως 120.000 € (+20.000 € ανά σύζυγο και εξαρτώμενο)"],
     pos: "Βεβαιωθείτε ότι το μισθωτήριο είναι δηλωμένο στην ΑΑΔΕ και ότι έχετε καταχωρίσει σωστό IBAN στο myAADE.",
     official: "https://stegasi.gov.gr/programs/epistrofi-enoikiou/", officialName: "stegasi.gov.gr",
-    source: "https://stegasi.gov.gr/programs/epistrofi-enoikiou/", checked: "2026-10-01" },
+    source: "https://www.aade.gr/sites/default/files/2026-11/d.t._26.11.2026.pdf#page=3", checked: "2026-12-12" },
   { id: "enoikio-eidiko", slug: "eidiki-epistrofi-enoikiou-ekpaideftikoi-ygeionomikoi", title: "Ειδική επιστροφή ενοικίου για εκπαιδευτικούς και υγειονομικούς", foreas: "ΑΑΔΕ", eidos: "Επιστροφή", cat: "stegasi", status: "open",
     sum: "Επιστροφή δύο ενοικίων σε εκπαιδευτικούς, γιατρούς και νοσηλευτές που υπηρετούν στην περιφέρεια.",
     poso: "Δύο ενοίκια για το 2024 (πληρώθηκαν 25/9)", pote: "", aitisi: "Όχι, αυτόματα",
@@ -1004,7 +1008,7 @@ const PROTHESMIES = [
   { date: "2026-10-10", title: "58η Ημέρα Καριέρας ΔΥΠΑ στην Αθήνα", note: "ΔΥΠΑ", link: "imera-karieras", cat: "ergasia" },
   { date: "2026-11-13", title: "Κλείνει η πλατφόρμα του Α21 (18:00)", note: "Προθεσμία αιτήσεων · ΟΠΕΚΑ", link: "a21", cat: "oikogeneia" },
   { date: "2026-11-30", approx: "Μέσα στον Νοέμβριο", noDay: true, title: "400 € στους συνταξιούχους", note: "Η ακριβής ημέρα θα ανακοινωθεί", link: "400", cat: "syntaxeis" },
-  { date: "2026-11-30", approx: "Έως τέλος Νοεμβρίου", noDay: true, title: "Επιστροφή ενοικίου", note: "Εφάπαξ, στο IBAN του myAADE · ΑΑΔΕ", link: "enoikio", cat: "stegasi" }
+  { date: "2026-11-30", approx: "Νοέμβριος 2026", noDay: true, title: "Επιστροφή ενοικίου", note: "Καταβλήθηκε εφάπαξ στον δηλωμένο IBAN · ΑΑΔΕ", link: "enoikio", cat: "stegasi" }
 ];
 
 /* ========================================================== */
@@ -1668,11 +1672,11 @@ function viewBenefit(slug) {
           <div class="in">
             <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><span class="status ${stClass}">${stLabel}</span>${catTag(b.cat)}<span class="tag">${esc(b.foreas)}</span></div>
             <h1>${esc(b.h1 || b.title)}</h1>
-            ${b.intro ? `<p class="intro">${esc(b.intro)}${b.introSrc ? ` <a href="${esc(b.introSrc)}" target="_blank" rel="noopener">Πηγή: ${esc(b.introSrcName || "επίσημη ανακοίνωση")}</a>` : ""}</p>` : ""}
             <p class="lede">${esc(b.sum)}</p>
             <p class="checked" style="margin-top:10px">Τελευταία ενημέρωση πληροφορίας: ${fmtNum(b.checked)}</p>
           </div>
         </article>
+        ${b.faq ? `<section class="block faq-top"><h2>Γρήγορες απαντήσεις</h2>${b.faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}${b.faqSrc ? `<p class="checked">Πηγή: <a href="${esc(b.faqSrc)}" target="_blank" rel="noopener">${esc(b.faqSrcName || "επίσημη ανακοίνωση")}</a> · Ενημέρωση: ${fmtNum(b.checked)}</p>` : ""}</section>` : ""}
         <section class="block"><h2>Τι είναι</h2><p>${esc(b.sum)} Αρμόδιος φορέας: ${esc(b.foreas)}.</p></section>
         <section class="block"><h2>Ποιοι είναι δικαιούχοι</h2><ul>${b.dikaiouxoi.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section>
         <section class="block"><h2>Προϋποθέσεις</h2>${b.proypotheseis && !unconf(b, "proypotheseis") ? `<ul>${b.proypotheseis.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="pending">${unconf(b, "proypotheseis") ? PENDING + "." : "Δεν έχουν δημοσιευτεί αναλυτικές προϋποθέσεις."} Δείτε την επίσημη πηγή για το σύνολο των προϋποθέσεων.</p>`}</section>
@@ -1703,7 +1707,7 @@ function viewBenefit(slug) {
   </div>`;
   const cat = isProg ? "Προγράμματα" : "Επιδόματα", catUrl = isProg ? "/programmata" : "/epidomata";
   setMeta({ title: b.h1 ? `${b.h1} | Επιδόματα Τώρα` : `${b.title}: δικαιούχοι, ${confirmed(b, "poso") ? "ποσό, " : ""}πληρωμή, αίτηση | Επιδόματα Τώρα`,
-    desc: `${b.sum} Ποιοι το δικαιούνται, ${confirmed(b, "poso") ? "ποσό, " : ""}πότε πληρώνεται, πώς γίνεται η αίτηση και επίσημη πηγή.`.slice(0, 160),
+    desc: b.metaDesc || `${b.sum} Ποιοι το δικαιούνται, ${confirmed(b, "poso") ? "ποσό, " : ""}πότε πληρώνεται, πώς γίνεται η αίτηση και επίσημη πηγή.`.slice(0, 160),
     img: (id => id.startsWith("/") ? "https://epidomatatora.gr" + id : imgURL(id, 1200, 630))(PHOTOS[BENEFIT_IMG[b.id] || CATS[b.cat].img][0]),
     ld: { "@context": "https://schema.org", "@graph": [
       { "@type": "BreadcrumbList", "itemListElement": [
@@ -1712,7 +1716,8 @@ function viewBenefit(slug) {
         { "@type": "ListItem", "position": 3, "name": b.title, "item": SITE + bUrl(b) }] },
       { "@type": "WebPage", "name": b.title, "description": b.sum, "url": SITE + bUrl(b), "dateModified": b.checked, "inLanguage": "el-GR",
         "isPartOf": { "@id": SITE + "/#site" },
-        "about": { "@type": "GovernmentService", "name": b.title, "provider": { "@type": "GovernmentOrganization", "name": b.foreas }, "url": b.official } }] } });
+        "about": { "@type": "GovernmentService", "name": b.title, "provider": { "@type": "GovernmentOrganization", "name": b.foreas }, "url": b.official } },
+      ...(b.faq ? [{ "@type": "FAQPage", "mainEntity": b.faq.map(([q, a]) => ({ "@type": "Question", "name": q, "acceptedAnswer": { "@type": "Answer", "text": a } })) }] : [])] } });
 }
 
 function viewSyn(params) {

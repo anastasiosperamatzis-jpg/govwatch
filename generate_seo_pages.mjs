@@ -104,10 +104,10 @@ function renderBenefitMain(b) {
     <article class="detail-head">
       <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><span class="status">${esc(stLabel)}</span><span class="tag">${esc(b.foreas || "")}</span></div>
       <h1>${esc(b.h1 || b.title)}</h1>
-      ${b.intro ? `<p class="intro">${esc(b.intro)}${b.introSrc ? ` <a href="${esc(b.introSrc)}" target="_blank" rel="noopener">Πηγή: ${esc(b.introSrcName || "επίσημη ανακοίνωση")}</a>` : ""}</p>` : ""}
       <p class="lede">${esc(b.sum || "")}</p>
       <p class="checked">Τελευταία ενημέρωση πληροφορίας: ${fmtNum(b.checked)}</p>
     </article>
+    ${b.faq ? `<section class="block faq-top"><h2>Γρήγορες απαντήσεις</h2>${b.faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}${b.faqSrc ? `<p class="checked">Πηγή: <a href="${esc(b.faqSrc)}" target="_blank" rel="noopener">${esc(b.faqSrcName || "επίσημη ανακοίνωση")}</a> · Ενημέρωση: ${fmtNum(b.checked)}</p>` : ""}</section>` : ""}
     <section class="block"><h2>Τι είναι</h2><p>${esc(b.sum || "")} Αρμόδιος φορέας: ${esc(b.foreas || "")}.</p></section>
     <section class="block"><h2>Ποιοι είναι δικαιούχοι</h2>${
       dikaiouxoi.length
@@ -160,7 +160,7 @@ fs.mkdirSync(epidomataDir, { recursive: true });
 for (const b of EPIDOMATA) {
   const hasPoso = confirmed(b, "poso");
   const title = b.h1 ? `${b.h1} | Επιδόματα Τώρα` : `${b.title}: δικαιούχοι, ${hasPoso ? "ποσό, " : ""}πληρωμή, αίτηση | Επιδόματα Τώρα`;
-  const desc = `${b.sum} Ποιοι το δικαιούνται, ${hasPoso ? "ποσό, " : ""}πότε πληρώνεται, πώς γίνεται η αίτηση και επίσημη πηγή.`.slice(0, 160);
+  const desc = b.metaDesc || `${b.sum} Ποιοι το δικαιούνται, ${hasPoso ? "ποσό, " : ""}πότε πληρώνεται, πώς γίνεται η αίτηση και επίσημη πηγή.`.slice(0, 160);
   const url = `https://epidomatatora.gr/epidomata/${b.slug}`;
   const html = buildPage({ title, desc, url, mainHtml: renderBenefitMain(b) });
   fs.writeFileSync(path.join(epidomataDir, `${b.slug}.html`), html, "utf-8");
