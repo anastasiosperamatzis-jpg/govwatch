@@ -1,5 +1,34 @@
 [
  {
+  "date": "2026-12-15",
+  "ingested_date": "2026-12-15",
+  "foreas": "Κυβερνητικός Εκπρόσωπος (Υπουργικό Συμβούλιο)",
+  "title": "ΚΥΑ Ε/5387/2026 για την οικονομική ενίσχυση των επιχειρήσεων που συνιστούν παρόχους περιεχομένου ψηφιακής τηλεοπτικής ευρυεκπομπής ελεύθερης λήψης περιφερειακής εμβέλειας (Β’ 7454)",
+  "url": "https://media.gov.gr/kya-e-5387-2026-gia-tin-oikonomiki-enischysi-ton-epicheiriseon-pou-synistoun-parochous-periechomenou-psifiakis-tileoptikis-evryekpompis-eleftheris-lipsis-perifereiakis-emveleias-v-7454/",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
+ },
+ {
+  "date": "2026-12-14",
+  "foreas": "Επιδόματα Τώρα",
+  "title": "Συντάξεις: Τελευταίες Ανακοινώσεις e-ΕΦΚΑ",
+  "url": "/syntaxeis-pliromes.html",
+  "text": "Επίσημες ανακοινώσεις του e-ΕΦΚΑ σχετικές με συντάξεις — αιτήσεις, αποφάσεις και εγκύκλιοι. Δεν περιλαμβάνουν πάντα συγκεκριμένη ημερομηνία πληρωμής. Ενημερώνεται αυτόματα. (3 ανακοινώσεις ως τώρα.)",
+  "auto": false,
+  "top": false,
+  "cat": "syntaxeis"
+ },
+ {
+  "date": "2026-12-14",
+  "foreas": "Επιδόματα Τώρα",
+  "title": "Επίδομα Παιδιού Α21 — Νέα & Ανακοινώσεις",
+  "url": "/epidoma-paidiou-a21.html",
+  "text": "Όλες οι επίσημες ανακοινώσεις ΟΠΕΚΑ για το Επίδομα Παιδιού Α21: αιτήσεις, πληρωμές, προθεσμίες. Ενημερώνεται αυτόματα. (2 ανακοινώσεις ως τώρα.)",
+  "auto": false,
+  "top": false,
+  "cat": "paroxes"
+ },
+ {
   "date": "2026-12-14",
   "ingested_date": "2026-12-14",
   "foreas": "Υπουργείο Παιδείας",
@@ -16,26 +45,6 @@
   "url": "https://www.minedu.gov.gr/?view=article&id=71324:14-12-26-chrematodotese-600-000-euro-gia-synchrona-ergasteria-kai-asphaleis-ypodomes-sto-charokopeio-panepistemio&catid=1183",
   "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
   "auto": true
- },
- {
-  "date": "2026-12-13",
-  "foreas": "Επιδόματα Τώρα",
-  "title": "Συντάξεις: Τελευταίες Ανακοινώσεις e-ΕΦΚΑ",
-  "url": "/syntaxeis-pliromes.html",
-  "text": "Επίσημες ανακοινώσεις του e-ΕΦΚΑ σχετικές με συντάξεις — αιτήσεις, αποφάσεις και εγκύκλιοι. Δεν περιλαμβάνουν πάντα συγκεκριμένη ημερομηνία πληρωμής. Ενημερώνεται αυτόματα. (3 ανακοινώσεις ως τώρα.)",
-  "auto": false,
-  "top": false,
-  "cat": "syntaxeis"
- },
- {
-  "date": "2026-12-13",
-  "foreas": "Επιδόματα Τώρα",
-  "title": "Επίδομα Παιδιού Α21 — Νέα & Ανακοινώσεις",
-  "url": "/epidoma-paidiou-a21.html",
-  "text": "Όλες οι επίσημες ανακοινώσεις ΟΠΕΚΑ για το Επίδομα Παιδιού Α21: αιτήσεις, πληρωμές, προθεσμίες. Ενημερώνεται αυτόματα. (2 ανακοινώσεις ως τώρα.)",
-  "auto": false,
-  "top": false,
-  "cat": "paroxes"
  },
  {
   "date": "2026-12-12",
@@ -554,24 +563,6 @@
   "foreas": "Υπουργείο Παιδείας",
   "title": "02-11-26 Χρηματοδότηση 2,15 εκατ. ευρώ για τη συντήρηση και αναβάθμιση των υποδομών του Εθνικού και Καποδιστριακού Πανεπιστημίου Αθηνών",
   "url": "https://www.minedu.gov.gr/?view=article&id=71097:02-11-26-chrematodotese-2-15-ekat-euro-gia-te-synterese-kai-anabathmise-ton-ypodomon-tou-ethnikou-kai-kapodistriakou-panepistemiou-athenon&catid=1183",
-  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
- },
- {
-  "date": "2026-10-30",
-  "ingested_date": "2026-10-30",
-  "foreas": "Υπουργείο Παιδείας",
-  "title": "30-10-26 Ορκίστηκαν οι νέοι Μουφτήδες Κομοτηνής και Ξάνθης, παρουσία της Σοφίας Ζαχαράκη -Ολοκληρώθηκε η διαδικασία ανάδειξης νέων Μουφτήδων με σεβασμό στη θρησκευτική ελευθερία και στις παραδόσεις της μουσουλμανικής μειονότητας Θράκης",
-  "url": "https://www.minedu.gov.gr/deltia-typoy-2/71095-30-10-26-orkistekan-oi-neoi-mouphtedes-komotenes-kai-xanthes-parousia-tes-sophias-zacharake-oloklerotheke-e-diadikasia-anadeixes-neon-mouphtedon-me-sebasmo-ste-threskeutike-eleutheria-kai-stis-paradoseis-tes-mousoulmanikes-meionotetas-thrakes",
-  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
- },
- {
-  "date": "2026-10-30",
-  "ingested_date": "2026-10-30",
-  "foreas": "Υπουργείο Παιδείας",
-  "title": "30-10-26 Πίνακες Κατάταξης υποψηφίων προσωρινών αναπληρωτών/τριών εκπαιδευτικών για πρόσληψη στο Ψηφιακό Φροντιστήριο για το σχολικό έτος 2026–2027",
-  "url": "https://www.minedu.gov.gr/?view=article&id=71092:30-10-26-pinakes-katataxes-ypopsephion-prosorinon-anapleroton-trion-ekpaideutikon-gia-proslepse-sto-psephiako-phrontisterio-gia-to-scholiko-etos-2026-2027&catid=2082",
   "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
   "auto": true
  }
