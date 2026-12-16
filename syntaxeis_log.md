@@ -710,3 +710,7 @@
   https://news.google.com/rss/articles/CBMidEFVX3lxTE9vV3F1X0lsM255LVlqUm9tU1h2aGI0Z2pnR041Q0gxeUtqRjRXY1V2eEZydmUxUVl4LXBHbTdyTjFxMndVTXNLU0Y0V3pQdlF1eHFWVGxRaVN6UFI1UmNyblZ3aXFtb2dmNlBOM3htc3BDT083?oc=5
 - 15/12/2026 09:39 · **Ειδήσεις: Εφορία** · ΑΑΔΕ: Πότε δεν φορολογούνται οι εφάπαξ παροχές από το εξωτερικό - Aridaia365
   https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZVm94MEpUNEhNWXJNTXE1ZkFuQms1V29BTF9jX3Rta3BINmR1YXJkX0Y3d09OVnFybVRPQWZmWE1RdEc3M0U5eG4tVUhJZVFLeUwySjhQMEhGVTFFY1ZRXw?oc=5
+- 16/12/2026 05:12 · **e-ΕΦΚΑ Εγκύκλιοι** · 15 Δεκ 2026 Γενικό Έγγραφο 3926825 - 14.12.2026 Teaser Description Αναβάθμιση της ηλεκτρονικής υπηρεσίας «Χορήγηση Επιδόματος Μητρότητας» στο πλαίσιο μετάβασης στο νέο Ολοκληρωμένο Πληροφοριακό Σύστημα (Ο.Π.Σ.) του e-ΕΦΚΑ – Επέκταση της δυνατότητας ηλεκτρονικής υποβολής αιτήσεων σε ειδικές περιπτώσεις παρένθετης μητρότητας, υιοθεσίας και αναδοχής τέκνου.
+  https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-3926825-14122026
+- 16/12/2026 05:12 · **Ειδήσεις: Εφορία** · ΠΡΙΣΜΑ 90.2: Διονύσης Τουρκάκης | Στην εφορία οι απλήρωτοι λογαριασμοί της ΔΕΥΑΖ μετά τους έξι μήνες με προσαύξηση 50% - zantetimes.gr
+  https://news.google.com/rss/articles/CBMiogFBVV95cUxOLVd2R2pKSTNsN2llMWgzVkZoMlBRc0hXZkMzSWRnSF8yaF9GMzNEbTMyYWQ2Z0NNc2FNZmp5Tmp0Smo1andPSnQ2MHllbDRzdXNZTTQ0b0hmdXdnSldGd0Z4aFdkQjN5R3BqcVl6UERVMGtoQXJuWld6T0FwOXRWVjBjRmo1OGRyRmJWZkItQUNWXzVQeWl5SERfYThYM2owWXc?oc=5
