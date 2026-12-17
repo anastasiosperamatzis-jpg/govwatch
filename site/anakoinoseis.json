@@ -1,6 +1,6 @@
 [
  {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "foreas": "Επιδόματα Τώρα",
   "title": "Συντάξεις: Τελευταίες Ανακοινώσεις e-ΕΦΚΑ",
   "url": "/syntaxeis-pliromes.html",
@@ -10,7 +10,7 @@
   "cat": "syntaxeis"
  },
  {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "foreas": "Επιδόματα Τώρα",
   "title": "Επίδομα Παιδιού Α21 — Νέα & Ανακοινώσεις",
   "url": "/epidoma-paidiou-a21.html",
@@ -18,6 +18,33 @@
   "auto": false,
   "top": false,
   "cat": "paroxes"
+ },
+ {
+  "date": "2026-12-17",
+  "ingested_date": "2026-12-17",
+  "foreas": "Υπουργείο Ανάπτυξης",
+  "title": "Εγκύκλιος – Υπολογισμός μεταβολής τιμών για την εφαρμογή της παρ. 9α του άρθρου 53 του ν. 4412/2016 για παραδόσεις αγαθών που έλαβαν χώρα εντός του μηνός Δεκεμβρίου 2026",
+  "url": "https://www.mindev.gov.gr/%ce%b5%ce%b3%ce%ba%cf%8d%ce%ba%ce%bb%ce%b9%ce%bf%cf%82-%cf%85%cf%80%ce%bf%ce%bb%ce%bf%ce%b3%ce%b9%cf%83%ce%bc%cf%8c%cf%82-%ce%bc%ce%b5%cf%84%ce%b1%ce%b2%ce%bf%ce%bb%ce%ae%cf%82-%cf%84%ce%b9%ce%bc-8/",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
+ },
+ {
+  "date": "2026-12-17",
+  "ingested_date": "2026-12-17",
+  "foreas": "Υπουργείο Παιδείας",
+  "title": "17-12-26 Έξι νέες υποτροφίες αριστείας στο κορυφαίο IE University της Ισπανίας για Έλληνες μαθητές",
+  "url": "https://www.minedu.gov.gr/deltia-typoy-2/71341-17-12-26-exi-nees-ypotrophies-aristeias-sto-koryphaio-ie-university-tes-ispanias-gia-ellenes-mathetes",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
+ },
+ {
+  "date": "2026-12-17",
+  "ingested_date": "2026-12-17",
+  "foreas": "Υπουργείο Παιδείας",
+  "title": "17-12-26 Υποβολή Αίτησης–Δήλωσης για συμμετοχή στις Πανελλαδικές Εξετάσεις των ΓΕΛ ή ΕΠΑΛ έτους 2027. Υπενθύμιση λήξης της προθεσμίας.",
+  "url": "https://www.minedu.gov.gr/?view=article&id=71342:17-12-26-ypobole-aiteses-deloses-gia-symmetoche-stis-panelladikes-exetaseis-ton-gel-e-epal-etous-2027-ypenthymise-lexes-tes-prothesmias&catid=1667",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
  },
  {
   "date": "2026-12-16",
@@ -326,15 +353,6 @@
   "foreas": "Υπουργείο Ανάπτυξης",
   "title": "Ανοιχτή πρόσκληση Στ. Καλαφάτη στις επιχειρήσεις της Βόρειας Ελλάδας να γίνουν «πρώτοι πελάτες» των ελληνικών startups, παράλληλα με φορολογική υπερέκπτωση έως 315%",
   "url": "https://www.mindev.gov.gr/anoikth-prosklhsh-kalafath-stis-epixeirhseis-ths-voreias-elladas/",
-  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
- },
- {
-  "date": "2026-11-18",
-  "ingested_date": "2026-11-18",
-  "foreas": "Υπουργείο Ανάπτυξης",
-  "title": "Εγκύκλιος – Υπολογισμός μεταβολής τιμών για την εφαρμογή της παρ. 9α του άρθρου 53 του ν. 4412/2016 για παραδόσεις αγαθών που έλαβαν χώρα εντός του μηνός Νοεμβρίου 2026",
-  "url": "https://www.mindev.gov.gr/%ce%b5%ce%b3%ce%ba%cf%8d%ce%ba%ce%bb%ce%b9%ce%bf%cf%82-%cf%85%cf%80%ce%bf%ce%bb%ce%bf%ce%b3%ce%b9%cf%83%ce%bc%cf%8c%cf%82-%ce%bc%ce%b5%cf%84%ce%b1%ce%b2%ce%bf%ce%bb%ce%ae%cf%82-%cf%84%ce%b9%ce%bc-7/",
   "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
   "auto": true
  },
