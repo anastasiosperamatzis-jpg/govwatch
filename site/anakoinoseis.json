@@ -1,6 +1,6 @@
 [
  {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "foreas": "Επιδόματα Τώρα",
   "title": "Συντάξεις: Τελευταίες Ανακοινώσεις e-ΕΦΚΑ",
   "url": "/syntaxeis-pliromes.html",
@@ -10,7 +10,7 @@
   "cat": "syntaxeis"
  },
  {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "foreas": "Επιδόματα Τώρα",
   "title": "Επίδομα Παιδιού Α21 — Νέα & Ανακοινώσεις",
   "url": "/epidoma-paidiou-a21.html",
@@ -536,33 +536,6 @@
   "foreas": "Υπουργείο Παιδείας",
   "title": "09-11-26 Σοφία Ζαχαράκη: 2,7 εκατ. ευρώ στο Δημοκρίτειο Πανεπιστήμιο Θράκης για το φοιτητικό στεγαστικό επίδομα",
   "url": "https://www.minedu.gov.gr/deltia-typoy-2/71134-09-11-26-sophia-zacharake-2-7-ekat-euro-sto-demokriteio-panepistemio-thrakes-gia-to-phoitetiko-stegastiko-epidoma",
-  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
- },
- {
-  "date": "2026-11-06",
-  "ingested_date": "2026-11-06",
-  "foreas": "ΟΠΕΚΑ",
-  "title": "ΟΠΕΚΑ: Η διασφάλιση της υγείας των μαθητών είναι αδιαπραγμάτευτη – Κάθε καταγγελία για τα Σχολικά Γεύματα ελέγχεται",
-  "url": "https://opeka.gov.gr/opeka-i-diasfalisi-tis-ygeias-ton-mathiton-einai-adiapragmateyti-kathe-kataggelia-gia-ta-scholika-geymata/",
-  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
- },
- {
-  "date": "2026-11-06",
-  "ingested_date": "2026-11-06",
-  "foreas": "Υπουργείο Ανάπτυξης",
-  "title": "Τάκης Θεοδωρικάκος: «Η καλύτερη κοινωνική πολιτική είναι η δημιουργία νέων θέσεων εργασίας και αυτό κάνουμε»",
-  "url": "https://www.mindev.gov.gr/takis-theodorikakos-h-kalyterh-koinwnikh-politikh-einai-h-dhmiourgia-newn-thesewn-ergasias-kai-auto-kanoume/",
-  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
- },
- {
-  "date": "2026-11-06",
-  "ingested_date": "2026-11-06",
-  "foreas": "Υπουργείο Παιδείας",
-  "title": "06-11-26 ΥΠΟΒΟΛΗ ΑΙΤΗΣΕΩΝ ΥΠΟΨΗΦΙΩΝ ΔΙΔΑΣΚΟΝΤΩΝ ΣΤΗΝ ΕΝΙΣΧΥΤΙΚΗ ΔΙΔΑΣΚΑΛΙΑ ΕΙΔΙΚΩΝ ΜΑΘΗΜΑΤΩΝ 2026-2027",
-  "url": "https://www.minedu.gov.gr/?view=article&id=71123:ypobole-aiteseon-ypopsephion-didaskonton-sten-enischytike-didaskalia-eidikon-mathematon-2026-2027&catid=2082",
   "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
   "auto": true
  }
