@@ -1,6 +1,6 @@
 [
  {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "foreas": "Επιδόματα Τώρα",
   "title": "Συντάξεις: Τελευταίες Ανακοινώσεις e-ΕΦΚΑ",
   "url": "/syntaxeis-pliromes.html",
@@ -10,7 +10,7 @@
   "cat": "syntaxeis"
  },
  {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "foreas": "Επιδόματα Τώρα",
   "title": "Επίδομα Παιδιού Α21 — Νέα & Ανακοινώσεις",
   "url": "/epidoma-paidiou-a21.html",
@@ -18,6 +18,52 @@
   "auto": false,
   "top": false,
   "cat": "paroxes"
+ },
+ {
+  "date": "2026-12-22",
+  "ingested_date": "2026-12-22",
+  "foreas": "e-ΕΦΚΑ Εγκύκλιοι",
+  "title": "22 Δεκ 2026 Γενικό Έγγραφο 4024860/22-12-2026 Teaser Description Μη καταβολή Δώρου Χριστουγέννων οδηγών ταξί, έτους 2026",
+  "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-402486022-12-2026",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
+ },
+ {
+  "date": "2026-12-22",
+  "ingested_date": "2026-12-22",
+  "foreas": "ΟΠΕΚΑ",
+  "title": "Ανοίγει την Τρίτη 22 Δεκεμβρίου η πλατφόρμα Α21-Επίδομα Παιδιού",
+  "url": "https://opeka.gov.gr/anoigei-tin-triti-22-dekemvrioy-i-platforma-a21-epidoma-paidioy/",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true,
+  "source_date": "2026-12-22"
+ },
+ {
+  "date": "2026-12-22",
+  "ingested_date": "2026-12-22",
+  "foreas": "Υπουργείο Ανάπτυξης",
+  "title": "Ρεκόρ ολοκλήρωσης επενδυτικών σχεδίων με 14.000 νέες θέσεις εργασίας – Τάκης Θεοδωρικάκος: Υλοποιούμε με επιμονή το σχέδιό μας για ενίσχυση των παραγωγικών επενδύσεων με καλύτερα αμειβόμενες θέσεις εργασίας",
+  "url": "https://www.mindev.gov.gr/rekor-oloklirosis-ependytikon-schedion-me-14000-nees-theseis-ergasias-takis-theodorikakos-ylopoioume-me-epimoni-to-schedio-mas-gia-enischysi-ton-paragogikon-ependyseon-me-kalytera-ameivomenes-theseis/",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
+ },
+ {
+  "date": "2026-12-22",
+  "ingested_date": "2026-12-22",
+  "foreas": "Υπουργείο Υγείας",
+  "title": "Mέσω ΕΟΠΥΥ η χρηματοδότηση των Μονάδων Ψυχοκοινωνικής Αποκατάστασης από 1η Ιανουαρίου 2027 - Ενιαίοι κανόνες, διαφάνεια και αξιολόγηση της ποιότητας των υπηρεσιών.",
+  "url": "https://www.moh.gov.gr/articles/ministry/grafeio-typoy/press-releases/15055-mesw-eopyy-h-xrhmatodothsh-twn-monadwn-psyxokoinwnikhs-apokatastashs-apo-1h-ianoyarioy-2027-eniaioi-kanones-diafaneia-kai-aksiologhsh-ths-poiothtas-twn-yphresiwn",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
+ },
+ {
+  "date": "2026-12-22",
+  "ingested_date": "2026-12-22",
+  "foreas": "Υπουργείο Παιδείας",
+  "title": "22-12-26 Αποτελέσματα ενστάσεων-αιτήσεων θεραπείας μετεγγραφών/μετακινήσεων ακαδημαϊκού έτους 2026 – 2027",
+  "url": "https://www.minedu.gov.gr/?view=article&id=71361:22-12-26-apotelesmata-enstaseon-aiteseon-therapeias-metengraphon-metakineseon-akademaikou-etous-2026-2027&catid=1261",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
  },
  {
   "date": "2026-12-18",

@@ -726,3 +726,7 @@
   https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR3d1RGhGT0hJSmFLdXZjNGRKSkRfem5CTEJnREZHR0N6Q2lIWFN2ZTlTSzlRN0dqTzdEbjlhMzFzNU8wOW12akZCaWVDR0dMSnR0STNjdGI1aGEzazdKa0NETVhIQV95LXNKWFpiZGUySW1ESjdVRW5WanQ3elZvQTl0Q3lKT0YydDhtTWhTVzVLR2JYaElaaUR3YmNfOFRYT3FrWHA0STRIZ9IBrwFBVV95cUxPaWRsSDREdS1jX2o2YmJSWEZwZjRFZ2FnUGJzeUhpT2pEbWt3TVdHNlh6cTNYRmgxMTlXRC11VzFGcE4xN2FSOElUVjBSbmI3UXV5NnpMM2N5WWpLUWNWbXIyYndwQUZqTUQxYVg0SDkwZ09ZTTJvbTJDYk1PTEpVMlIzMS1qY0pxMXBSUW85dl8xV1pGdmU1RmNMUXFFU3l6SzdLZWxFZzhwNnJkeVhN?oc=5
 - 21/12/2026 11:42 · **Ειδήσεις: Εφορία** · Χιλιάδες κενά στην ΑΑΔΕ και ελεγκτές στα πρόθυρα της συνταξιοδότησης - Dnews
   https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYTAxd2hVM1ZXbDU1NU5XZnpINHpfS2ctTGtiN1BnSXQyb29tVnhqZm9MNkFYbURpV01vOG9vNG1oNHE0VWN6YWw3MFpRcU5UbmVoS3BqV0dWLVh6MmNUTW9Oa1NFRkE1cFBtdGZWa0pwZk1WUTNsWlVGRW8yMzJLRHRnWW5ibWV1bkU2bmJTZk4yeGZJSkZ6ZUFNTUw1dDY4TkI1MkFGdmpFVzZSNjFtWE1oU0w3bmI5?oc=5
+- 22/12/2026 17:45 · **e-ΕΦΚΑ Εγκύκλιοι** · 22 Δεκ 2026 Γενικό Έγγραφο 4024860/22-12-2026 Teaser Description Μη καταβολή Δώρου Χριστουγέννων οδηγών ταξί, έτους 2026
+  https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-402486022-12-2026
+- 22/12/2026 17:45 · **Ειδήσεις: Εφορία** · ΕΝΦΙΑ 2027: Έλεγχος Ε9, ασφαλιστικές εκπτώσεις και απαλλαγές - Business Voice
+  https://news.google.com/rss/articles/CBMijwFBVV95cUxQYjJCUDFCN1M5YzdoSEZNOVE4YVEyRVM0eU5CdExRYm9vV254V211bFVGSTVDZ0dvRFNoSXQtcW9heWVKYWo5UWI3aUZmNmxKV1Z5cjV5SXB1aHdyLVR1cWdkRjZnN1M1YzEtNUFjSUVqMTlKOXNwU1RzQmRfb1B0NTNwbUdubEZVVENrU0hNdw?oc=5
