@@ -1,6 +1,6 @@
 [
  {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "foreas": "Επιδόματα Τώρα",
   "title": "Συντάξεις: Τελευταίες Ανακοινώσεις e-ΕΦΚΑ",
   "url": "/syntaxeis-pliromes.html",
@@ -10,7 +10,7 @@
   "cat": "syntaxeis"
  },
  {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "foreas": "Επιδόματα Τώρα",
   "title": "Επίδομα Παιδιού Α21 — Νέα & Ανακοινώσεις",
   "url": "/epidoma-paidiou-a21.html",
@@ -18,6 +18,24 @@
   "auto": false,
   "top": false,
   "cat": "paroxes"
+ },
+ {
+  "date": "2026-12-24",
+  "ingested_date": "2026-12-24",
+  "foreas": "Υπουργείο Υγείας",
+  "title": "HEALTH-IQ: Παρουσίαση της Εθνικής Ψηφιακής Πλατφόρμας Παρακολούθησης της Ποιότητας των Υπηρεσιών Υγείας (Quality-for-All)",
+  "url": "https://www.moh.gov.gr/articles/ministry/grafeio-typoy/press-releases/15071-health-iq-paroysiash-ths-ethnikhs-pshfiakhs-platformas-parakoloythhshs-ths-poiothtas-twn-yphresiwn-ygeias-quality-for-all",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
+ },
+ {
+  "date": "2026-12-24",
+  "ingested_date": "2026-12-24",
+  "foreas": "Υπουργείο Παιδείας",
+  "title": "24-12-26 Πρόσθετη χρηματοδότηση 1,6 εκατ. ευρώ στο Αρεταίειο και το Αιγινήτειο Νοσοκομείο",
+  "url": "https://www.minedu.gov.gr/?view=article&id=71368:24-12-26-prosthete-chrematodotese-1-6-ekat-euro-sto-aretaieio-kai-to-aigineteio-nosokomeio&catid=1183",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
  },
  {
   "date": "2026-12-23",
