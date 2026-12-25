@@ -1,6 +1,6 @@
 [
  {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "foreas": "Επιδόματα Τώρα",
   "title": "Συντάξεις: Τελευταίες Ανακοινώσεις e-ΕΦΚΑ",
   "url": "/syntaxeis-pliromes.html",
@@ -10,7 +10,7 @@
   "cat": "syntaxeis"
  },
  {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "foreas": "Επιδόματα Τώρα",
   "title": "Επίδομα Παιδιού Α21 — Νέα & Ανακοινώσεις",
   "url": "/epidoma-paidiou-a21.html",
@@ -573,24 +573,6 @@
   "foreas": "Υπουργείο Παιδείας",
   "title": "11-11-26 Τελικός αξιολογικός πίνακας μοριοδότησης προσόντων υποψηφίων, ανά αντικείμενο και Καλλιτεχνικό Σχολείο, για την πρόσληψη ωρομίσθιου προσωπικού, εξειδικευμένου στη διδασκαλία των αντικειμένων των κατευθύνσεων Θεάτρου - Κινηματογράφου και Χορού στα",
   "url": "https://www.minedu.gov.gr/?view=article&id=71148:11-11-26-telikos-axiologikos-pinakas-moriodoteses-prosonton-ypopsephion-ana-antikeimeno-kai-kallitechniko-scholeio-gia-ten-proslepse-oromisthiou-prosopikou-exeidikeumenou-ste-didaskalia-ton-antikeimenon-ton-kateuthynseon-theatrou-kinematographou-kai-chorou-sta&catid=2082",
-  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
- },
- {
-  "date": "2026-11-10",
-  "ingested_date": "2026-11-10",
-  "foreas": "e-ΕΦΚΑ Εγκύκλιοι",
-  "title": "09 Νοε 2026 Εγκύκλιος 24/2026 Teaser Description Εγκύκλιος 24/2026: Έναρξη λειτουργίας της Ηλεκτρονικής Υπηρεσίας Υποβολής Αίτησης - Διακρατική Ασφάλιση",
-  "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/egkyklios-242026",
-  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
- },
- {
-  "date": "2026-11-10",
-  "ingested_date": "2026-11-10",
-  "foreas": "e-ΕΦΚΑ Εγκύκλιοι",
-  "title": "10 Νοε 2026 Γενικό Έγγραφο Teaser Description Ημερομηνία αναζήτησης των 600 ημερών ή δύο (2) ετών ασφάλισης για τη συνταξιοδότηση λόγω αναπηρίας από κοινή νόσο.",
-  "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-1",
   "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
   "auto": true
  }
