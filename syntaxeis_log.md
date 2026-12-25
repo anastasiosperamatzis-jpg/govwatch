@@ -730,3 +730,5 @@
   https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/geniko-eggrafo-402486022-12-2026
 - 22/12/2026 17:45 · **Ειδήσεις: Εφορία** · ΕΝΦΙΑ 2027: Έλεγχος Ε9, ασφαλιστικές εκπτώσεις και απαλλαγές - Business Voice
   https://news.google.com/rss/articles/CBMijwFBVV95cUxQYjJCUDFCN1M5YzdoSEZNOVE4YVEyRVM0eU5CdExRYm9vV254V211bFVGSTVDZ0dvRFNoSXQtcW9heWVKYWo5UWI3aUZmNmxKV1Z5cjV5SXB1aHdyLVR1cWdkRjZnN1M1YzEtNUFjSUVqMTlKOXNwU1RzQmRfb1B0NTNwbUdubEZVVENrU0hNdw?oc=5
+- 25/12/2026 02:31 · **Ειδήσεις: ΔΕΗ** · Συντάξεις Φεβρουαρίου 2027: Πότε μπαίνουν τα χρήματα - Οι ημερομηνίες πληρωμής - AlfaVita
+  https://news.google.com/rss/articles/CBMitwFBVV95cUxQUWF0QURIQVpiZmlWQ0I2Wk5aWVQ3NkZHSDlMUUhyQlM1VVFLVkViM1MtVS1leUtnZEZKT0JUcVBJRUZMTEhLQ3otRnNFQzVFbjZQVTFaMFBEd2M3c0VpYmo0Zks2U25IUkl6WlhzUXhFMm9rRTVNY3g0NlBsTC03bEhEX3FsbXN4NWNzRk1GcnRiRXJxR09tMmljbEtENFB6amQyS1dpZU9oTnVGdU1tUlBEZEhOb28?oc=5
