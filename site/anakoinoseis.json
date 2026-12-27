@@ -1,6 +1,6 @@
 [
  {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "foreas": "Επιδόματα Τώρα",
   "title": "Συντάξεις: Τελευταίες Ανακοινώσεις e-ΕΦΚΑ",
   "url": "/syntaxeis-pliromes.html",
@@ -10,7 +10,7 @@
   "cat": "syntaxeis"
  },
  {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "foreas": "Επιδόματα Τώρα",
   "title": "Επίδομα Παιδιού Α21 — Νέα & Ανακοινώσεις",
   "url": "/epidoma-paidiou-a21.html",
@@ -537,24 +537,6 @@
   "foreas": "Υπουργείο Υγείας",
   "title": "6 εκατ. ευρώ από το ΕΣΠΑ για την περαιτέρω αναβάθμιση υπηρεσιών του Ε.Σ.Υ.",
   "url": "https://www.moh.gov.gr/articles/ministry/grafeio-typoy/press-releases/14938-6-ekat-eyrw-apo-to-espa-gia-thn-peraiterw-anabathmish-yphresiwn-toy-e-s-y",
-  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
- },
- {
-  "date": "2026-11-12",
-  "ingested_date": "2026-11-12",
-  "foreas": "e-ΕΦΚΑ Εγκύκλιοι",
-  "title": "30 Οκτ 2026 Υποβολή αιτήσεων - Αναζήτηση δικαιολογητικών για την απονομή επικουρικής σύνταξης γήρατος και αναπηρίας. Teaser Description Υποβολή αιτήσεων - Αναζήτηση δικαιολογητικών για την απονομή επικουρικής σύνταξης γήρατος και αναπηρίας",
-  "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/ypoboli-aitiseon-anazitisi-dikaiologitikon-gia-tin-aponomi-epikoyrikis",
-  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
- },
- {
-  "date": "2026-11-12",
-  "ingested_date": "2026-11-12",
-  "foreas": "e-ΕΦΚΑ Εγκύκλιοι",
-  "title": "10 Νοε 2026 Έκδοση Αποφάσεων Απονομής Επικουρικής Σύνταξης e-EΦΚΑ Teaser Description Έκδοση Αποφάσεων Απονομής Επικουρικής Σύνταξης e-EΦΚΑ",
-  "url": "https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/ekdosi-apofaseon-aponomis-epikoyrikis-syntaxis-e-efka",
   "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
   "auto": true
  }
