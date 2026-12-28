@@ -746,3 +746,5 @@
   https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/egkyklios-292026
 - 28/12/2026 11:47 · **e-ΕΦΚΑ Εγκύκλιοι** · 28 Δεκ 2026 ΕΓΚΥΚΛΙΟΣ 28/2026 Teaser Description Αναπροσαρμογή από 01.01.2027 των ποσών του εφάπαξ βοηθήματος για έξοδα κηδείας και των επιδομάτων ασθενείας και μητρότητας, που αποδίδει το π. ΙΚΑ-ΕΤΑΜ/e-ΕΦΚΑ
   https://www.e-efka.gov.gr/el/egkyklioi-kai-genika-eggrafa/egkyklios-282026
+- 28/12/2026 22:36 · **Ειδήσεις: Εφορία** · Φοροελαφρύνσεις 2027: Όλες οι αλλαγές σε φόρους, ΕΝΦΙΑ, εισφορές και μισθούς - Aftodioikisi.gr
+  https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnVQZFRzcUEtbWhnb0NfMUNpaktiTnZxQmxMNGU1SlFVc2lmdDBSMXIzV2gtYkp2S290c1Y2WTZHVUswVzBBald5ZXdUSnBUVkZocDkxTmF1RWNvQ3ZpY1lKTW9DQTZlZEVtdC1VODNKcGN2VUsyZEtkdURFeVB1LUZnSWNaWjJZQ2drT1FiZUtPZnBzcTBkUktGODZmWGlfOFhTWURfd0tnZm5kejBtRl9RZw?oc=5
