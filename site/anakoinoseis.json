@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-30",
+  "ingested_date": "2026-12-30",
+  "foreas": "Υπουργείο Παιδείας",
+  "title": "29-12-26 “Teachers’ & school salaries and allowances in Europe, 2024/25”- «Μισθοί και επιδόματα εκπαιδευτικών και διευθυντών σχολείων στην Ευρώπη - 2024/25»",
+  "url": "https://www.minedu.gov.gr/?view=article&id=71377:29-12-26-teachers-school-salaries-and-allowances-in-europe-2024-25-misthoi-kai-epidomata-ekpaideutikon-kai-dieuthynton-scholeion-sten-europe-2024-25&catid=1183",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
+ },
+ {
   "date": "2026-12-29",
   "foreas": "Επιδόματα Τώρα",
   "title": "Επίδομα Παιδιού Α21 — Νέα & Ανακοινώσεις",
@@ -484,15 +493,5 @@
   "auto": false,
   "top": false,
   "cat": "forologia"
- },
- {
-  "date": "2026-11-14",
-  "foreas": "Επιδόματα Τώρα",
-  "title": "Πληρωμές ΔΥΠΑ & e-ΕΦΚΑ — Ημερολόγιο Πληρωμών",
-  "url": "/pliromes-dypa-efka.html",
-  "text": "Όλες οι ανακοινωμένες πληρωμές ΔΥΠΑ και e-ΕΦΚΑ (επιδόματα, παροχές, επιστροφές), με ημερομηνία και επίσημη πηγή. Ενημερώνεται αυτόματα. (2 ανακοινώσεις ως τώρα.)",
-  "auto": false,
-  "top": false,
-  "cat": "pliromes"
  }
 ]
