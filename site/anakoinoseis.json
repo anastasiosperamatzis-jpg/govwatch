@@ -1,15 +1,6 @@
 [
  {
   "date": "2026-12-30",
-  "ingested_date": "2026-12-30",
-  "foreas": "Υπουργείο Παιδείας",
-  "title": "29-12-26 “Teachers’ & school salaries and allowances in Europe, 2024/25”- «Μισθοί και επιδόματα εκπαιδευτικών και διευθυντών σχολείων στην Ευρώπη - 2024/25»",
-  "url": "https://www.minedu.gov.gr/?view=article&id=71377:29-12-26-teachers-school-salaries-and-allowances-in-europe-2024-25-misthoi-kai-epidomata-ekpaideutikon-kai-dieuthynton-scholeion-sten-europe-2024-25&catid=1183",
-  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
-  "auto": true
- },
- {
-  "date": "2026-12-29",
   "foreas": "Επιδόματα Τώρα",
   "title": "Επίδομα Παιδιού Α21 — Νέα & Ανακοινώσεις",
   "url": "/epidoma-paidiou-a21.html",
@@ -17,6 +8,15 @@
   "auto": false,
   "top": false,
   "cat": "paroxes"
+ },
+ {
+  "date": "2026-12-30",
+  "ingested_date": "2026-12-30",
+  "foreas": "Υπουργείο Παιδείας",
+  "title": "29-12-26 “Teachers’ & school salaries and allowances in Europe, 2024/25”- «Μισθοί και επιδόματα εκπαιδευτικών και διευθυντών σχολείων στην Ευρώπη - 2024/25»",
+  "url": "https://www.minedu.gov.gr/?view=article&id=71377:29-12-26-teachers-school-salaries-and-allowances-in-europe-2024-25-misthoi-kai-epidomata-ekpaideutikon-kai-dieuthynton-scholeion-sten-europe-2024-25&catid=1183",
+  "text": "Νέα ανακοίνωση στην επίσημη σελίδα του φορέα. Πάτα «Πηγή» για όλες τις λεπτομέρειες.",
+  "auto": true
  },
  {
   "date": "2026-12-27",
